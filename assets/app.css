@@ -153,12 +153,6 @@ footer{color:var(--muted);line-height:1.7;font-size:14px;margin-top:26px}
 .mountains{position:absolute;left:0;right:0;bottom:16%;width:100%;height:58%}
 .mountains .m-back{fill:rgba(20,48,58,.45)}
 .mountains .m-front{fill:rgba(13,38,44,.72)}
-.river{position:absolute;left:0;right:0;bottom:0;height:17%;
-  background:repeating-linear-gradient(93deg,rgba(190,225,220,.20) 0 26px,transparent 26px 54px),
-             repeating-linear-gradient(88deg,rgba(190,225,220,.11) 0 15px,transparent 15px 36px),
-             linear-gradient(180deg,rgba(24,64,72,.25),rgba(10,34,42,.78));
-  background-size:220px 100%,160px 100%,100% 100%;animation:riverFlow 7s linear infinite}
-@keyframes riverFlow{from{background-position:0 0,0 0,0 0}to{background-position:220px 0,-160px 0,0 0}}
 .petals{position:absolute;inset:0}
 .petals i{position:absolute;top:-4%;border-radius:80% 0 80% 0;background:rgba(246,205,190,.75);
   animation:petalFall linear infinite}
