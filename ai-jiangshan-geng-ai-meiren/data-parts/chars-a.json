@@ -1,0 +1,682 @@
+{
+ "道": {
+  "pinyin": "dào",
+  "hanviet": "đạo",
+  "vi": "kể, nói ra (道不尽: kể không hết); đường, đạo lý",
+  "radical": "辶 — Sước (đi, bước)",
+  "decomp": "首 + 辶",
+  "type": "Hình thanh: 辶 gợi nghĩa đi/đường, 首 (shǒu) gợi âm.",
+  "mnemonic": "Mẹo nhớ: cái đầu (首) bước trên đường (辶) mà nghĩ về đạo lý, kể mãi không hết.",
+  "traditional": "道"
+ },
+ "不": {
+  "pinyin": "bù (biến điệu bú trước thanh 4)",
+  "hanviet": "bất",
+  "vi": "không",
+  "radical": "一 — Nhất (một)",
+  "decomp": "不 (chữ đơn)",
+  "type": "Chữ đơn cổ, cấu tạo gốc không tách rõ thành phần; thận trọng, không gán nguồn gốc chắc chắn.",
+  "mnemonic": "Mẹo nhớ: một vạch ngang chặn ở trên như tấm biển 'không được qua'.",
+  "traditional": "不"
+ },
+ "尽": {
+  "pinyin": "jìn",
+  "hanviet": "tận",
+  "vi": "hết, tận cùng (道不尽: kể không hết)",
+  "radical": "尸 — Thi (thây, xác)",
+  "decomp": "尸 + 二 + 丶",
+  "type": "Giản thể rút gọn của 盡; thành phần hiện tại không gợi nghĩa/âm rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: đi đến tận cùng, chấm cuối cùng (丶) là hết sạch.",
+  "traditional": "盡"
+ },
+ "红": {
+  "pinyin": "hóng",
+  "hanviet": "hồng",
+  "vi": "đỏ (红尘: hồng trần, cõi đời)",
+  "radical": "纟 — Mịch (sợi tơ)",
+  "decomp": "纟 + 工",
+  "type": "Hình thanh: 纟 gợi nghĩa tơ lụa, 工 (gōng) gợi âm.",
+  "mnemonic": "Sợi tơ (纟) nhuộm đỏ treo trong xưởng (工) — màu đỏ của hồng trần.",
+  "traditional": "紅"
+ },
+ "尘": {
+  "pinyin": "chén",
+  "hanviet": "trần",
+  "vi": "bụi; cõi trần (红尘)",
+  "radical": "土 — Thổ (đất)",
+  "decomp": "小 + 土",
+  "type": "Hội ý: hạt nhỏ (小) trên đất (土) là bụi.",
+  "mnemonic": "Bụi là đất (土) vỡ thành hạt nhỏ (小) bay trong cõi trần.",
+  "traditional": "塵"
+ },
+ "奢": {
+  "pinyin": "shē",
+  "hanviet": "xa",
+  "vi": "xa xỉ, phung phí (奢恋: mối tình say đắm, xa hoa)",
+  "radical": "大 — Đại (lớn)",
+  "decomp": "大 + 者",
+  "type": "Hình thanh: 大 gợi nghĩa lớn, 者 (zhě) gợi âm.",
+  "mnemonic": "Mẹo nhớ: người (者) tiêu xài lớn (大) là xa xỉ.",
+  "traditional": "奢"
+ },
+ "恋": {
+  "pinyin": "liàn",
+  "hanviet": "luyến",
+  "vi": "yêu, lưu luyến (奢恋)",
+  "radical": "心 — Tâm (tim)",
+  "decomp": "亦 + 心",
+  "type": "Giản thể rút gọn của 戀; 心 gợi nghĩa tình cảm, 亦 không gợi âm rõ.",
+  "mnemonic": "Mẹo nhớ: trái tim (心) ở dưới giữ chặt mối tình không buông — lưu luyến.",
+  "traditional": "戀"
+ },
+ "诉": {
+  "pinyin": "sù",
+  "hanviet": "tố",
+  "vi": "kể, nói ra (诉不完: kể không hết); tố cáo",
+  "radical": "讠 — Ngôn (lời nói)",
+  "decomp": "讠 + 斥",
+  "type": "Hình thanh: 斥 (chì) gợi âm, 讠 gợi nghĩa lời nói.",
+  "mnemonic": "Có lời (讠) muốn nói ra, kể mãi không hết ân oán.",
+  "traditional": "訴"
+ },
+ "完": {
+  "pinyin": "wán",
+  "hanviet": "hoàn",
+  "vi": "xong, hết (诉不完: kể không hết)",
+  "radical": "宀 — Miên (mái nhà)",
+  "decomp": "宀 + 元",
+  "type": "Hình thanh: 元 (yuán) gợi âm, 宀 gợi nghĩa nhà ở trọn vẹn.",
+  "mnemonic": "Mẹo nhớ: dưới mái nhà (宀) mọi việc đầu mối (元) đã xong xuôi, hoàn tất.",
+  "traditional": "完"
+ },
+ "人": {
+  "pinyin": "rén",
+  "hanviet": "nhân",
+  "vi": "người (人间: nhân gian, cõi người)",
+  "radical": "人 — Nhân (người)",
+  "decomp": "人 (chữ đơn)",
+  "type": "Tượng hình: hai nét như người đứng dang chân.",
+  "mnemonic": "Hình người đứng hai chân — chính là 'người'.",
+  "traditional": "人"
+ },
+ "间": {
+  "pinyin": "jiān",
+  "hanviet": "gian",
+  "vi": "giữa, khoảng (人间: nhân gian); phòng",
+  "radical": "门 — Môn (cửa)",
+  "decomp": "门 + 日",
+  "type": "Hội ý: mặt trời (日) lọt qua khe cửa (门) là khoảng giữa.",
+  "mnemonic": "Nắng (日) xuyên khe cửa (门) — khoảng giữa trong nhân gian.",
+  "traditional": "間"
+ },
+ "恩": {
+  "pinyin": "ēn",
+  "hanviet": "ân",
+  "vi": "ơn, ân tình (恩怨: ân oán)",
+  "radical": "心 — Tâm (tim)",
+  "decomp": "因 + 心",
+  "type": "Hình thanh: 因 (yīn) gợi âm, 心 gợi nghĩa tình cảm.",
+  "mnemonic": "Ân tình ghi trong tim (心) vì một nhân duyên (因) nào đó.",
+  "traditional": "恩"
+ },
+ "怨": {
+  "pinyin": "yuàn",
+  "hanviet": "oán",
+  "vi": "oán hận (恩怨: ân oán)",
+  "radical": "心 — Tâm (tim)",
+  "decomp": "宛 + 心",
+  "type": "Hình thanh: 宛 (wǎn) gợi âm, 心 gợi nghĩa tình cảm.",
+  "mnemonic": "Mẹo nhớ: lòng (心) quặn lại vì oán hận không nói ra.",
+  "traditional": "怨"
+ },
+ "世": {
+  "pinyin": "shì",
+  "hanviet": "thế",
+  "vi": "đời, thế hệ (世代: các thế hệ)",
+  "radical": "一 — Nhất (một)",
+  "decomp": "世 (biến thể của 卅)",
+  "type": "Hội ý cổ: 卅 là ba mươi năm, một đời người; dạng hiện tại đã biến đổi, thận trọng.",
+  "mnemonic": "Mẹo nhớ: ba vạch dọc nối nhau là ba mươi năm — một thế hệ.",
+  "traditional": "世"
+ },
+ "代": {
+  "pinyin": "dài",
+  "hanviet": "đại",
+  "vi": "thay thế; đời, thế hệ (世代)",
+  "radical": "亻 — Nhân (người)",
+  "decomp": "亻 + 弋",
+  "type": "Hình thanh: 弋 (yì) gợi âm, 亻 gợi nghĩa người.",
+  "mnemonic": "Người (亻) này thay người kia, đời nối đời.",
+  "traditional": "代"
+ },
+ "都": {
+  "pinyin": "dōu",
+  "hanviet": "đô",
+  "vi": "đều, tất cả (都是: đều là)",
+  "radical": "阝 — Ấp (thành ấp)",
+  "decomp": "者 + 阝",
+  "type": "Hình thanh: 者 (zhě) gợi âm, 阝 gợi nghĩa thành ấp (nghĩa gốc kinh đô).",
+  "mnemonic": "Mẹo nhớ: đủ mọi người (者) trong thành (阝) — tất cả đều ở đó.",
+  "traditional": "都"
+ },
+ "是": {
+  "pinyin": "shì",
+  "hanviet": "thị",
+  "vi": "là (都是: đều là); đúng",
+  "radical": "日 — Nhật (mặt trời, ngày)",
+  "decomp": "日 + 正",
+  "type": "Hội ý truyền thống: mặt trời (日) và ngay thẳng (正) là đúng, là sự thật; thận trọng.",
+  "mnemonic": "Dưới mặt trời (日), điều ngay thẳng (正) là đúng — 'là' như vậy.",
+  "traditional": "是"
+ },
+ "缘": {
+  "pinyin": "yuán",
+  "hanviet": "duyên",
+  "vi": "duyên phận (都是缘: đều là duyên)",
+  "radical": "纟 — Mịch (sợi tơ)",
+  "decomp": "纟 + 彖",
+  "type": "Hình thanh: 彖 (tuàn) gợi âm, 纟 gợi nghĩa sợi tơ.",
+  "mnemonic": "Sợi tơ hồng (纟) buộc hai người lại — duyên phận.",
+  "traditional": "緣"
+ },
+ "留": {
+  "pinyin": "liú",
+  "hanviet": "lưu",
+  "vi": "giữ lại, còn lại (留着: vẫn giữ)",
+  "radical": "田 — Điền (ruộng)",
+  "decomp": "卯 + 田",
+  "type": "Cấu tạo cổ có 田 gợi nghĩa ruộng đất giữ lại; vai trò gợi âm của phần trên không rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: giữ lại mảnh ruộng (田) của mình, không rời đi.",
+  "traditional": "留"
+ },
+ "着": {
+  "pinyin": "zhe",
+  "hanviet": "trước",
+  "vi": "trợ từ chỉ trạng thái tiếp diễn (留着: vẫn đang giữ)",
+  "radical": "目 — Mục (mắt)",
+  "decomp": "羊 + 目",
+  "type": "Giản thể của 著; thành phần hiện tại không gợi âm/nghĩa rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: mắt (目) cứ dõi theo đàn cừu (羊) — trạng thái vẫn đang tiếp diễn.",
+  "traditional": "著"
+ },
+ "相": {
+  "pinyin": "xiāng",
+  "hanviet": "tương",
+  "vi": "lẫn nhau, cùng (相同: giống nhau); xem, tướng mạo",
+  "radical": "木 — Mộc (cây, gỗ)",
+  "decomp": "木 + 目",
+  "type": "Hội ý: mắt (目) nhìn cây (木) là xem xét, tướng mạo; nghĩa 'lẫn nhau' phát triển về sau.",
+  "mnemonic": "Mắt (目) nhìn cây (木) để xem — hai bên nhìn nhau là 'tương'.",
+  "traditional": "相"
+ },
+ "同": {
+  "pinyin": "tóng",
+  "hanviet": "đồng",
+  "vi": "cùng, giống (相同: giống nhau)",
+  "radical": "口 — Khẩu (miệng)",
+  "decomp": "冂 + 一 + 口",
+  "type": "Hội ý: mọi người một miệng (口) nói như một là cùng; thận trọng.",
+  "mnemonic": "Mọi người chung một miệng (口), một tiếng nói — giống nhau, cùng nhau.",
+  "traditional": "同"
+ },
+ "的": {
+  "pinyin": "de",
+  "hanviet": "đích",
+  "vi": "của (相同的血: dòng máu giống nhau)",
+  "radical": "白 — Bạch (trắng)",
+  "decomp": "白 + 勺",
+  "type": "Hình thanh: 勺 (sháo) gợi âm cổ, 白 gợi nghĩa sáng rõ; vai trò ngữ pháp 'của' là nghĩa phát triển.",
+  "mnemonic": "Mẹo nhớ: chữ 的 xuất hiện rất thường xuyên, gặp vài lần là thuộc.",
+  "traditional": "的"
+ },
+ "血": {
+  "pinyin": "xuè",
+  "hanviet": "huyết",
+  "vi": "máu (相同的血: cùng dòng máu)",
+  "radical": "血 — Huyết (máu)",
+  "decomp": "丿 + 皿",
+  "type": "Hội ý/tượng hình: giọt máu (丿) trong chậu tế (皿).",
+  "mnemonic": "Giọt máu rơi vào chậu (皿) — máu, huyết thống.",
+  "traditional": "血"
+ },
+ "喝": {
+  "pinyin": "hē",
+  "hanviet": "hát",
+  "vi": "uống (喝着同样的水: uống cùng nguồn nước)",
+  "radical": "口 — Khẩu (miệng)",
+  "decomp": "口 + 曷",
+  "type": "Hình thanh: 曷 (hé) gợi âm, 口 gợi nghĩa miệng.",
+  "mnemonic": "Đưa miệng (口) lên uống nước.",
+  "traditional": "喝"
+ },
+ "水": {
+  "pinyin": "shuǐ",
+  "hanviet": "thủy",
+  "vi": "nước",
+  "radical": "水 — Thủy (nước)",
+  "decomp": "水 (chữ đơn)",
+  "type": "Tượng hình: dòng nước chảy ở giữa, tia nước hai bên.",
+  "mnemonic": "Nét giữa là dòng chính, các nét bên là tia nước bắn ra.",
+  "traditional": "水"
+ },
+ "这": {
+  "pinyin": "zhè",
+  "hanviet": "giá",
+  "vi": "này, đây (这条路: con đường này)",
+  "radical": "辶 — Sước (đi, bước)",
+  "decomp": "文 + 辶",
+  "type": "Giản thể rút gọn của 這; 辶 gợi nghĩa đi tới, 文 không gợi âm rõ.",
+  "mnemonic": "Mẹo nhớ: bước tới (辶) vật này đây, ngay trước mặt.",
+  "traditional": "這"
+ },
+ "条": {
+  "pinyin": "tiáo",
+  "hanviet": "điều",
+  "vi": "lượng từ cho vật dài (这条路: con đường này); điều khoản",
+  "radical": "木 — Mộc (cây, gỗ)",
+  "decomp": "夂 + 木",
+  "type": "Giản thể rút gọn của 條; 木 gợi nghĩa cây, cành dài.",
+  "mnemonic": "Mẹo nhớ: cành cây (木) dài thon — đếm đường, sông bằng 条.",
+  "traditional": "條"
+ },
+ "路": {
+  "pinyin": "lù",
+  "hanviet": "lộ",
+  "vi": "đường (这条路)",
+  "radical": "足 — Túc (chân)",
+  "decomp": "足 + 各",
+  "type": "Hình thanh: 各 (gè) gợi âm, 足 gợi nghĩa chân đi.",
+  "mnemonic": "Chân (足) bước đi trên đường đời dài xa.",
+  "traditional": "路"
+ },
+ "漫": {
+  "pinyin": "màn",
+  "hanviet": "mạn",
+  "vi": "tràn, mênh mang (漫漫: dài dằng dặc)",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 曼",
+  "type": "Hình thanh: 曼 (màn) gợi âm, 氵 gợi nghĩa nước.",
+  "mnemonic": "Nước (氵) tràn mênh mang, đường dài dằng dặc không thấy cuối.",
+  "traditional": "漫"
+ },
+ "又": {
+  "pinyin": "yòu",
+  "hanviet": "hựu",
+  "vi": "lại, vừa (漫漫又长远: dài lại xa)",
+  "radical": "又 — Hựu (tay phải)",
+  "decomp": "又 (chữ đơn)",
+  "type": "Tượng hình: bàn tay phải với hai ngón.",
+  "mnemonic": "Mẹo nhớ: bàn tay đưa ra lại lần nữa — 'lại, nữa'.",
+  "traditional": "又"
+ },
+ "长": {
+  "pinyin": "cháng",
+  "hanviet": "trường",
+  "vi": "dài (长远: dài xa)",
+  "radical": "长 — Trường (dài)",
+  "decomp": "长 (chữ đơn)",
+  "type": "Tượng hình cổ: người tóc dài; nghĩa dài/lớn lên phát triển từ đó.",
+  "mnemonic": "Mái tóc dài buông xuống — dài, trường cửu.",
+  "traditional": "長"
+ },
+ "远": {
+  "pinyin": "yuǎn",
+  "hanviet": "viễn",
+  "vi": "xa (长远: dài xa)",
+  "radical": "辶 — Sước (đi, bước)",
+  "decomp": "元 + 辶",
+  "type": "Hình thanh: 元 (yuán) gợi âm, 辶 gợi nghĩa đi.",
+  "mnemonic": "Bước đi (辶) mãi tới nơi xa xôi.",
+  "traditional": "遠"
+ },
+ "花": {
+  "pinyin": "huā",
+  "hanviet": "hoa",
+  "vi": "hoa (红花: hoa đỏ)",
+  "radical": "艹 — Thảo (cỏ)",
+  "decomp": "艹 + 化",
+  "type": "Hình thanh: 化 (huà) gợi âm, 艹 gợi nghĩa cây cỏ.",
+  "mnemonic": "Cây cỏ (艹) biến hóa (化) nở thành hoa.",
+  "traditional": "花"
+ },
+ "当": {
+  "pinyin": "dāng",
+  "hanviet": "đương",
+  "vi": "nên, đáng (当然: đương nhiên); đảm đương",
+  "radical": "⺌ — Tiểu đầu (đầu chữ tiểu)",
+  "decomp": "⺌ + 彐",
+  "type": "Giản thể rút gọn của 當; thành phần hiện tại không gợi nghĩa/âm rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: việc đương nhiên thì cứ đảm đương mà làm.",
+  "traditional": "當"
+ },
+ "然": {
+  "pinyin": "rán",
+  "hanviet": "nhiên",
+  "vi": "như vậy (当然: đương nhiên)",
+  "radical": "灬 — Hỏa (lửa, bốn chấm)",
+  "decomp": "⺼ + 犬 + 灬",
+  "type": "Hội ý gốc: thịt (⺼) chó (犬) nướng trên lửa (灬) là đốt cháy; nghĩa 'như vậy' mượn âm.",
+  "mnemonic": "Mẹo nhớ: lửa (灬) cháy tự nhiên như vậy — đương nhiên.",
+  "traditional": "然"
+ },
+ "配": {
+  "pinyin": "pèi",
+  "hanviet": "phối",
+  "vi": "xứng, phối hợp (红花配绿叶: hoa đỏ xứng lá xanh)",
+  "radical": "酉 — Dậu (bình rượu)",
+  "decomp": "酉 + 己",
+  "type": "Hình thanh: 己 (jǐ) gợi âm, 酉 gợi nghĩa bình rượu (gốc là phối rượu).",
+  "mnemonic": "Mẹo nhớ: hoa đỏ phối với lá xanh như rượu (酉) phối đúng vị.",
+  "traditional": "配"
+ },
+ "绿": {
+  "pinyin": "lǜ",
+  "hanviet": "lục",
+  "vi": "xanh lá (绿叶: lá xanh)",
+  "radical": "纟 — Mịch (sợi tơ)",
+  "decomp": "纟 + 彔",
+  "type": "Hình thanh: 彔 (lù) gợi âm, 纟 gợi nghĩa tơ lụa nhuộm màu.",
+  "mnemonic": "Sợi tơ (纟) nhuộm xanh như lá cây.",
+  "traditional": "綠"
+ },
+ "叶": {
+  "pinyin": "yè",
+  "hanviet": "diệp",
+  "vi": "lá (绿叶: lá xanh)",
+  "radical": "口 — Khẩu (miệng)",
+  "decomp": "口 + 十",
+  "type": "Giản thể rút gọn của 葉; thành phần hiện tại không gợi nghĩa lá, thận trọng.",
+  "mnemonic": "Mẹo nhớ: mười (十) chiếc lá xanh rung như miệng cười trên cành.",
+  "traditional": "葉"
+ },
+ "一": {
+  "pinyin": "yī",
+  "hanviet": "nhất",
+  "vi": "một (一辈子: cả một đời)",
+  "radical": "一 — Nhất (một)",
+  "decomp": "一 (chữ đơn)",
+  "type": "Chỉ sự: một vạch ngang chỉ số một.",
+  "mnemonic": "Một vạch ngang — số một.",
+  "traditional": "一"
+ },
+ "辈": {
+  "pinyin": "bèi",
+  "hanviet": "bối",
+  "vi": "lứa, đời (一辈子: cả đời)",
+  "radical": "车 — Xa (xe)",
+  "decomp": "非 + 车",
+  "type": "Hình thanh: 非 (fēi) gợi âm, 车 gợi nghĩa đoàn xe nối nhau thành hàng, lứa.",
+  "mnemonic": "Mẹo nhớ: đoàn xe (车) nối đuôi nhau như các thế hệ nối lứa.",
+  "traditional": "輩"
+ },
+ "子": {
+  "pinyin": "zǐ",
+  "hanviet": "tử",
+  "vi": "con, đứa trẻ; hậu tố (一辈子)",
+  "radical": "子 — Tử (con)",
+  "decomp": "子 (chữ đơn)",
+  "type": "Tượng hình: trẻ sơ sinh quấn tã, hai tay dang ra.",
+  "mnemonic": "Hình em bé quấn tã — con, đứa trẻ.",
+  "traditional": "子"
+ },
+ "谁": {
+  "pinyin": "shéi",
+  "hanviet": "thùy",
+  "vi": "ai (谁来陪: ai sẽ ở bên) (cũng đọc shuí trong văn viết)",
+  "radical": "讠 — Ngôn (lời nói)",
+  "decomp": "讠 + 隹",
+  "type": "Hình thanh: 隹 (zhuī) gợi âm, 讠 gợi nghĩa lời hỏi.",
+  "mnemonic": "Mở lời (讠) hỏi: ai là người sẽ ở bên ta?",
+  "traditional": "誰"
+ },
+ "来": {
+  "pinyin": "lái",
+  "hanviet": "lai",
+  "vi": "đến (谁来陪: ai đến bầu bạn)",
+  "radical": "木 — Mộc (cây, gỗ)",
+  "decomp": "一 + 米 biến thể",
+  "type": "Tượng hình gốc cây lúa mì, mượn nghĩa 'đến'; dạng hiện tại đã biến đổi, thận trọng.",
+  "mnemonic": "Mẹo nhớ: lúa chín thì người lại đến.",
+  "traditional": "來"
+ },
+ "陪": {
+  "pinyin": "péi",
+  "hanviet": "bồi",
+  "vi": "ở bên, bầu bạn (谁来陪)",
+  "radical": "阝 — Phụ (gò đất)",
+  "decomp": "阝 + 咅",
+  "type": "Hình thanh: 咅 (pǒu) gợi âm, 阝 gợi nghĩa gò đất; nghĩa bầu bạn phát triển về sau.",
+  "mnemonic": "Mẹo nhớ: có người kề bên như gò đất (阝) tựa vào — bầu bạn.",
+  "traditional": "陪"
+ },
+ "渺": {
+  "pinyin": "miǎo",
+  "hanviet": "miểu",
+  "vi": "mênh mông mờ xa (渺茫: mờ mịt bao la)",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 眇",
+  "type": "Hình thanh: 眇 (miǎo) gợi âm và gợi nghĩa nhỏ mờ, 氵 gợi nghĩa nước.",
+  "mnemonic": "Nước (氵) mênh mông, mắt nhìn chỉ thấy mờ xa.",
+  "traditional": "渺"
+ },
+ "茫": {
+  "pinyin": "máng",
+  "hanviet": "mang",
+  "vi": "mờ mịt, bao la (渺茫)",
+  "radical": "艹 — Thảo (cỏ)",
+  "decomp": "艹 + 氵 + 亡",
+  "type": "Hình thanh: 亡 (wáng) gợi âm, 艹 và 氵 gợi cảnh cỏ nước mênh mang.",
+  "mnemonic": "Cỏ (艹) và nước (氵) trải dài mờ mịt không thấy bờ.",
+  "traditional": "茫"
+ },
+ "回": {
+  "pinyin": "huí",
+  "hanviet": "hồi",
+  "vi": "trở về, qua lại (来来回回); lần",
+  "radical": "囗 — Vi (vây quanh)",
+  "decomp": "口 trong 囗",
+  "type": "Hội ý: vòng quanh rồi trở về chỗ cũ.",
+  "mnemonic": "Đi một vòng (囗) rồi quay về điểm đầu.",
+  "traditional": "回"
+ },
+ "往": {
+  "pinyin": "wǎng",
+  "hanviet": "vãng",
+  "vi": "đi về phía; xưa (往日: ngày xưa)",
+  "radical": "彳 — Xích (bước chân)",
+  "decomp": "彳 + 主",
+  "type": "Hình thanh: 主 (zhǔ) gợi âm cổ, 彳 gợi nghĩa bước đi.",
+  "mnemonic": "Bước chân (彳) đi về phía ngày xưa trong ký ức.",
+  "traditional": "往"
+ },
+ "日": {
+  "pinyin": "rì",
+  "hanviet": "nhật",
+  "vi": "ngày, mặt trời (往日: ngày xưa)",
+  "radical": "日 — Nhật (mặt trời, ngày)",
+  "decomp": "囗 + 一",
+  "type": "Tượng hình: mặt trời với một nét ở giữa, cách điệu thành khung chữ nhật.",
+  "mnemonic": "Khung vuông là mặt trời, nét giữa là tâm sáng — ngày.",
+  "traditional": "日"
+ },
+ "情": {
+  "pinyin": "qíng",
+  "hanviet": "tình",
+  "vi": "tình cảm; cảnh tình (情景: cảnh tượng)",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 青",
+  "type": "Hình thanh: 青 (qīng) gợi âm, 忄 gợi nghĩa cảm xúc.",
+  "mnemonic": "Trái tim (忄) rung động trước cảnh xưa — tình cảm.",
+  "traditional": "情"
+ },
+ "景": {
+  "pinyin": "jǐng",
+  "hanviet": "cảnh",
+  "vi": "cảnh, phong cảnh (情景: cảnh tượng)",
+  "radical": "日 — Nhật (mặt trời, ngày)",
+  "decomp": "日 + 京",
+  "type": "Hình thanh: 京 (jīng) gợi âm, 日 gợi nghĩa ánh sáng.",
+  "mnemonic": "Ánh mặt trời (日) chiếu lên cảnh vật — phong cảnh.",
+  "traditional": "景"
+ },
+ "再": {
+  "pinyin": "zài",
+  "hanviet": "tái",
+  "vi": "lại, nữa (再浮现: lại hiện lên)",
+  "radical": "冂 — Quynh (khung, biên)",
+  "decomp": "一 + 冉 biến thể",
+  "type": "Hội ý cổ về sự lặp lại; dạng hiện tại đã biến đổi, thận trọng.",
+  "mnemonic": "Mẹo nhớ: một lần nữa chồng lên lần trước — lại, nữa.",
+  "traditional": "再"
+ },
+ "浮": {
+  "pinyin": "fú",
+  "hanviet": "phù",
+  "vi": "nổi, hiện lên (浮现: hiện lên)",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 孚",
+  "type": "Hình thanh: 孚 (fú) gợi âm, 氵 gợi nghĩa nước.",
+  "mnemonic": "Vật nổi trên mặt nước (氵) — cảnh xưa浮现 trong tâm trí.",
+  "traditional": "浮"
+ },
+ "现": {
+  "pinyin": "xiàn",
+  "hanviet": "hiện",
+  "vi": "hiện ra (浮现: hiện lên)",
+  "radical": "王 — Ngọc (ngọc, dạng 王字旁)",
+  "decomp": "王 + 见",
+  "type": "Hình thanh kiêm hội ý: 见 (jiàn) gợi âm gần và nghĩa nhìn thấy, 王 gợi ngọc sáng rõ.",
+  "mnemonic": "Ngọc (王) hiện ra trước mắt (见) — rõ ràng hiện hữu.",
+  "traditional": "現"
+ },
+ "藕": {
+  "pinyin": "ǒu",
+  "hanviet": "ngẫu",
+  "vi": "ngó sen, củ sen (藕虽断了丝还连)",
+  "radical": "艹 — Thảo (cỏ)",
+  "decomp": "艹 + 耦",
+  "type": "Hình thanh: 耦 (ǒu) gợi âm, 艹 gợi nghĩa cây cỏ.",
+  "mnemonic": "Cây sen (艹) dưới nước, củ sen đứt mà tơ còn nối.",
+  "traditional": "藕"
+ },
+ "虽": {
+  "pinyin": "suī",
+  "hanviet": "tuy",
+  "vi": "tuy, dù (藕虽断了: tuy ngó sen đã đứt)",
+  "radical": "虫 — Trùng (sâu bọ)",
+  "decomp": "口 + 虫",
+  "type": "Giản thể rút gọn của 雖; thành phần hiện tại không gợi nghĩa 'tuy', thận trọng.",
+  "mnemonic": "Mẹo nhớ: tuy đứt rồi mà tơ sen vẫn còn nối.",
+  "traditional": "雖"
+ },
+ "断": {
+  "pinyin": "duàn",
+  "hanviet": "đoạn",
+  "vi": "đứt, cắt đứt (藕虽断了)",
+  "radical": "斤 — Cân (rìu)",
+  "decomp": "米 + 斤 + nét gãy bên trái",
+  "type": "Hội ý/hình thanh: 斤 là rìu chặt đứt, phần trái đã giản lược; thận trọng.",
+  "mnemonic": "Rìu (斤) chặt một nhát là đứt đoạn.",
+  "traditional": "斷"
+ },
+ "了": {
+  "pinyin": "le",
+  "hanviet": "liễu",
+  "vi": "trợ từ chỉ hoàn thành (断了: đã đứt)",
+  "radical": "亅 — Quyết (móc)",
+  "decomp": "丿 + 亅",
+  "type": "Chữ cổ nghĩa kết thúc, xong xuôi; cấu tạo gốc không tách rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: nét móc khép lại — việc đã xong, đã đứt rồi.",
+  "traditional": "了"
+ },
+ "丝": {
+  "pinyin": "sī",
+  "hanviet": "ty",
+  "vi": "tơ, sợi (丝还连: tơ vẫn còn nối)",
+  "radical": "一 — Nhất (một)",
+  "decomp": "丷 + 一 + nét phẩy (dạng rút gọn của 絲)",
+  "type": "Giản thể rút gọn của 絲 (hai sợi tơ nhỏ 幺); dạng hiện tại đã lược nét, thận trọng.",
+  "mnemonic": "Mẹo nhớ: sợi tơ mảnh mà dai, đứt củ sen vẫn còn nối.",
+  "traditional": "絲"
+ },
+ "还": {
+  "pinyin": "hái",
+  "hanviet": "hoàn",
+  "vi": "vẫn, còn (丝还连: tơ vẫn nối)",
+  "radical": "辶 — Sước (đi, bước)",
+  "decomp": "不 + 辶",
+  "type": "Giản thể rút gọn của 還; 辶 gợi nghĩa đi/trở về, 不 không gợi âm hái.",
+  "mnemonic": "Mẹo nhớ: đi mãi (辶) mà vẫn chưa hết — vẫn còn.",
+  "traditional": "還"
+ },
+ "连": {
+  "pinyin": "lián",
+  "hanviet": "liên",
+  "vi": "nối liền, liên kết (丝还连)",
+  "radical": "辶 — Sước (đi, bước)",
+  "decomp": "车 + 辶",
+  "type": "Hội ý: đoàn xe (车) nối nhau đi (辶) thành hàng liên tục; thận trọng về vai trò gợi âm.",
+  "mnemonic": "Xe (车) nối đuôi nhau đi (辶) — liên tục không dứt như tơ sen.",
+  "traditional": "連"
+ },
+ "轻": {
+  "pinyin": "qīng",
+  "hanviet": "khinh",
+  "vi": "nhẹ (轻叹: khẽ thở dài)",
+  "radical": "车 — Xa (xe)",
+  "decomp": "车 + 巠",
+  "type": "Hình thanh: 巠 (jīng) gợi âm, 车 gợi nghĩa xe.",
+  "mnemonic": "Chiếc xe (车) nhẹ lướt đi, nhẹ như tiếng thở dài.",
+  "traditional": "輕"
+ },
+ "叹": {
+  "pinyin": "tàn",
+  "hanviet": "thán",
+  "vi": "thở dài (轻叹: khẽ thở dài)",
+  "radical": "口 — Khẩu (miệng)",
+  "decomp": "口 + 又",
+  "type": "Giản thể rút gọn của 嘆; 口 gợi nghĩa miệng thở ra.",
+  "mnemonic": "Miệng (口) khẽ thở dài trước cảnh đời đổi thay.",
+  "traditional": "嘆"
+ },
+ "事": {
+  "pinyin": "shì",
+  "hanviet": "sự",
+  "vi": "việc, chuyện (世事: việc đời)",
+  "radical": "亅 — Quyết (móc)",
+  "decomp": "事 (chữ đơn)",
+  "type": "Hội ý cổ liên quan đến việc ghi chép, cầm thẻ; dạng hiện tại không tách rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: việc đời (世事) nhiều biến đổi, ghi mãi không hết.",
+  "traditional": "事"
+ },
+ "多": {
+  "pinyin": "duō",
+  "hanviet": "đa",
+  "vi": "nhiều (多变迁: nhiều biến đổi)",
+  "radical": "夕 — Tịch (chiều tối)",
+  "decomp": "夕 + 夕",
+  "type": "Hội ý: hai buổi tối (夕) chồng lên nhau là nhiều.",
+  "mnemonic": "Tối này qua tối khác (夕 + 夕) — nhiều, đa.",
+  "traditional": "多"
+ },
+ "变": {
+  "pinyin": "biàn",
+  "hanviet": "biến",
+  "vi": "thay đổi, biến đổi (变迁: biến thiên)",
+  "radical": "夂 — Truy (đi chậm, đến sau)",
+  "decomp": "亦 biến thể + 夂",
+  "type": "Giản thể rút gọn của 變; thành phần hiện tại không gợi nghĩa/âm rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: mọi thứ dần đổi khác theo thời gian — biến đổi.",
+  "traditional": "變"
+ },
+ "迁": {
+  "pinyin": "qiān",
+  "hanviet": "thiên",
+  "vi": "dời, chuyển (变迁: thay đổi theo thời gian)",
+  "radical": "辶 — Sước (đi, bước)",
+  "decomp": "千 + 辶",
+  "type": "Hình thanh: 千 (qiān) gợi âm, 辶 gợi nghĩa di chuyển.",
+  "mnemonic": "Bước đi (辶) dời sang nơi khác — biến thiên, đổi dời.",
+  "traditional": "遷"
+ }
+}

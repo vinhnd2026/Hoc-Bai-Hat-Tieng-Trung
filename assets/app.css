@@ -1,0 +1,215 @@
+:root{
+  --paper:#f7f1e3; --paper2:#fffaf0; --ink:#22303a; --muted:#6b7a80;
+  --teal:#14555a; --teal2:#0d3d42; --gold:#b98a2f; --red:#b3402e;
+  --line:#e2d5ba; --card:#fffdf7; --shadow:0 10px 30px rgba(34,48,58,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif;color:var(--ink);
+  background:
+    radial-gradient(900px 420px at 85% -80px, rgba(185,138,47,.20), transparent 60%),
+    radial-gradient(700px 500px at -10% 30%, rgba(20,85,90,.13), transparent 60%),
+    linear-gradient(180deg,var(--paper),#efe4cd);
+  min-height:100vh}
+a{color:var(--teal)}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 110px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.brand{font-weight:800;letter-spacing:.04em;color:var(--teal2);text-decoration:none}
+.brand small{display:block;font-weight:600;color:var(--muted);letter-spacing:.18em;text-transform:uppercase;font-size:11px}
+.hero{position:relative;overflow:hidden;border-radius:24px;padding:34px 30px;color:#f6ecd7;
+  background:linear-gradient(150deg,#0d3d42 0%,#14555a 55%,#1d6a63 100%);box-shadow:var(--shadow)}
+.hero::after{content:"江山 · 美人";position:absolute;right:14px;bottom:-18px;font-family:"Noto Serif SC","Songti SC",serif;
+  font-size:96px;font-weight:700;color:rgba(246,236,215,.08);letter-spacing:.08em;white-space:nowrap;pointer-events:none}
+.hero .kicker{letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:#e5c87e;font-weight:700}
+.hero h1{font-family:"Noto Serif SC","Songti SC",serif;font-size:clamp(38px,7vw,64px);margin:10px 0 4px;letter-spacing:.06em}
+.hero .vn-title{font-size:clamp(20px,3.4vw,28px);font-weight:700;color:#fff}
+.hero .meta{margin-top:12px;color:#d8e4dd;line-height:1.65;max-width:680px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
+.badge{border:1px solid rgba(246,236,215,.35);border-radius:999px;padding:6px 12px;font-size:13px;background:rgba(255,255,255,.07)}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.step b{color:var(--red);letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+.step h2{margin:6px 0 6px;font-size:21px}
+.step p{margin:0;color:var(--muted);line-height:1.55}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow);margin:18px 0}
+.card>h2{margin:0 0 4px;font-size:26px}
+.card>.sub{color:var(--muted);margin:0 0 18px;line-height:1.55}
+.stage-tag{display:inline-block;background:var(--red);color:#fff;border-radius:6px;padding:3px 9px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+/* player */
+.player{background:linear-gradient(160deg,#10262b,#14555a);border-radius:20px;color:#f3ead6;padding:22px;position:relative;overflow:hidden}
+.now-section{color:#e5c87e;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:center}
+.now-zh{font-family:"Noto Serif SC","Songti SC",serif;font-size:clamp(30px,6vw,46px);text-align:center;margin:14px 0 4px;letter-spacing:.05em;min-height:1.25em}
+.now-py{text-align:center;color:#bfe0d8;font-size:clamp(16px,3vw,20px);min-height:1.4em}
+.now-hv{text-align:center;color:#cdbb93;font-size:15px;min-height:1.3em}
+.now-vi{text-align:center;color:#f0dfba;font-size:17px;font-style:italic;min-height:1.4em;margin-top:2px}
+.progress-wrap{margin:20px 0 6px}
+input[type=range].progress{width:100%;accent-color:var(--gold);height:28px;cursor:pointer}
+.time-row{display:flex;justify-content:space-between;color:#c9d8d2;font-size:13px;font-variant-numeric:tabular-nums}
+.controls{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;align-items:center;margin-top:14px}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--gold);transform:translateY(-1px)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff;font-size:16px;padding:11px 26px}
+.btn.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.player .btn{background:rgba(255,255,255,.09);border-color:rgba(246,236,215,.35);color:#f6ecd7}
+.player .btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.player .btn.on{background:var(--gold);border-color:var(--gold);color:#22303a}
+.sections{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:14px}
+.sections button{border:1px solid rgba(246,236,215,.28);background:transparent;color:#d8e4dd;border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.sections button:hover{border-color:#e5c87e;color:#fff}
+.toggles{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+/* lyrics list */
+.lyrics{margin-top:8px}
+.lyric{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;
+  background:transparent;border:0;border-bottom:1px dashed var(--line);padding:11px 8px;cursor:pointer;border-radius:10px;font:inherit;color:inherit}
+.lyric:hover{background:#fbf3df}
+.lyric.active{background:#eef4ec;box-shadow:inset 3px 0 0 var(--teal)}
+.lyric .t{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.lyric .z{font-family:"Noto Serif SC","Songti SC",serif;font-size:21px;letter-spacing:.04em}
+.lyric .p{color:var(--teal);font-size:14.5px;margin-top:1px}
+.lyric .v{color:var(--muted);font-size:14px;font-style:italic}
+.lyric .n{color:var(--gold);font-weight:800;font-size:13px}
+body.hide-py .lyric .p,body.hide-py .now-py{display:none}
+body.hide-vi .lyric .v,body.hide-vi .now-vi{display:none}
+body.hide-hv .now-hv{display:none}
+/* study */
+.study-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.study-progress{height:10px;background:#eadfc6;border-radius:999px;overflow:hidden;margin:14px 0 6px}
+.study-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));width:0;transition:width .3s}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}
+.jump button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700;color:var(--muted)}
+.jump button.cur{background:var(--red);border-color:var(--red);color:#fff}
+.jump button.done{background:#e3efe4;border-color:#9dbfa4;color:var(--teal2)}
+.sentence{background:linear-gradient(165deg,#fffdf7,#fbf2dc);border:1px solid var(--line);border-radius:20px;padding:26px 22px;text-align:center}
+.sentence .no{color:var(--red);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+.big-zh{font-family:"Noto Serif SC","Songti SC",serif;font-size:clamp(34px,7vw,54px);letter-spacing:.06em;margin:12px 0 4px;line-height:1.3}
+.big-zh .ch{cursor:pointer;border-radius:8px;padding:0 1px}
+.big-zh .ch:hover{background:#f3e2b8;color:var(--red)}
+.big-py{color:var(--teal);font-size:clamp(17px,3.4vw,22px)}
+.big-hv{color:#9a7b3f;margin-top:3px}
+.big-vi{font-size:clamp(18px,3.6vw,23px);font-weight:700;margin-top:14px;line-height:1.5}
+.literal{color:var(--muted);font-style:italic;margin-top:6px;line-height:1.55}
+.hint{color:var(--muted);font-size:13.5px;margin-top:14px}
+.study-controls{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:18px 0 4px}
+h3.block{margin:26px 0 10px;font-size:19px;color:var(--teal2)}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:11px}
+.word{border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.word:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.word .wz{font-family:"Noto Serif SC","Songti SC",serif;font-size:27px;letter-spacing:.05em}
+.word .wp{color:var(--teal);font-size:14px;margin-top:2px}
+.word .wh{color:#9a7b3f;font-size:13px}
+.word .wpos{display:inline-block;background:#eef4ec;color:var(--teal2);border-radius:5px;padding:1px 7px;font-size:12px;font-weight:700;margin:7px 0 5px}
+.word .wv{font-weight:700;line-height:1.45}
+.word .wn{color:var(--muted);font-size:13.5px;line-height:1.55;margin-top:5px}
+.grammar{border-left:4px solid var(--gold);background:#fdf6e3;border-radius:0 14px 14px 0;padding:15px 18px;margin:11px 0}
+.grammar .pat{font-family:"Noto Serif SC","Songti SC",serif;font-size:20px;color:var(--red);font-weight:700}
+.grammar h4{margin:4px 0 6px;font-size:16.5px}
+.grammar p{margin:5px 0;line-height:1.65}
+.grammar .ex{color:var(--teal2)}
+.culture{border:1px dashed #c9a86a;background:#fffaf0;border-radius:14px;padding:15px 18px;line-height:1.7;margin:11px 0}
+.culture b{color:var(--red)}
+/* char panel */
+.char-panel{border:2px solid var(--teal);border-radius:18px;padding:20px;margin-top:16px;background:#f4f8f3;display:none}
+.char-panel.show{display:block}
+.char-panel h3{margin:0 0 12px;color:var(--teal2)}
+.char-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.char-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.char-card .cz{font-family:"Noto Serif SC","Songti SC",serif;font-size:46px;line-height:1.1}
+.char-card .cz small{font-size:17px;color:var(--muted)}
+.char-card .cp{color:var(--teal);font-weight:700}
+.char-card dl{margin:10px 0 0;font-size:14px;line-height:1.6}
+.char-card dt{font-weight:800;color:var(--red);margin-top:8px}
+.char-card dd{margin:0}
+footer{color:var(--muted);line-height:1.7;font-size:14px;margin-top:26px}
+.catalog{display:grid;gap:16px;margin-top:20px}
+.song-card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow);transition:.15s}
+.song-card:hover{transform:translateY(-2px);border-color:var(--gold)}
+.song-card .cz{font-family:"Noto Serif SC","Songti SC",serif;font-size:34px;letter-spacing:.05em}
+.song-card .cv{font-size:19px;font-weight:800;color:var(--red);margin-top:4px}
+.song-card p{color:var(--muted);line-height:1.6;margin:8px 0 0}
+@media(max-width:640px){
+  .wrap{padding:18px 12px 90px}
+  .steps{grid-template-columns:1fr}
+  .card{padding:18px 14px}
+  .hero{padding:26px 20px}
+  .lyric{grid-template-columns:44px 1fr}
+  .lyric .n{display:none}
+  .player{padding:18px 14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== Khung phát như video (karaoke) ===== */
+.video-stage{aspect-ratio:16/9;min-height:520px;padding:0;display:flex;flex-direction:column;cursor:pointer;
+  background:linear-gradient(180deg,#1b3a4b 0%,#2a5d63 45%,#7d9b76 78%,#3d5c4a 100%);transition:background 1.2s}
+.video-stage[data-scene="verse"]{background:linear-gradient(180deg,#274b63 0%,#3d7a7c 45%,#a8b47c 78%,#49654c 100%)}
+.video-stage[data-scene="chorus"]{background:linear-gradient(180deg,#3a2c50 0%,#8a4a52 42%,#d98a4e 72%,#5c4038 100%)}
+.video-stage[data-scene="tail"]{background:linear-gradient(180deg,#101c33 0%,#24365c 45%,#4a5d7d 78%,#26364a 100%)}
+.video-stage:fullscreen{aspect-ratio:auto;height:100%;border-radius:0}
+.scene{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.moon{position:absolute;top:9%;right:11%;width:74px;height:74px;border-radius:50%;
+  background:radial-gradient(circle at 38% 35%,#fff8e0,#f3dfae 70%,#e8cd8d);
+  box-shadow:0 0 60px 18px rgba(243,223,174,.45);animation:moonGlow 6s ease-in-out infinite alternate}
+@keyframes moonGlow{from{box-shadow:0 0 44px 12px rgba(243,223,174,.35)}to{box-shadow:0 0 72px 24px rgba(243,223,174,.55)}}
+.mountains{position:absolute;left:0;right:0;bottom:16%;width:100%;height:58%}
+.mountains .m-back{fill:rgba(20,48,58,.45)}
+.mountains .m-front{fill:rgba(13,38,44,.72)}
+.river{position:absolute;left:0;right:0;bottom:0;height:17%;
+  background:repeating-linear-gradient(93deg,rgba(190,225,220,.20) 0 26px,transparent 26px 54px),
+             repeating-linear-gradient(88deg,rgba(190,225,220,.11) 0 15px,transparent 15px 36px),
+             linear-gradient(180deg,rgba(24,64,72,.25),rgba(10,34,42,.78));
+  background-size:220px 100%,160px 100%,100% 100%;animation:riverFlow 7s linear infinite}
+@keyframes riverFlow{from{background-position:0 0,0 0,0 0}to{background-position:220px 0,-160px 0,0 0}}
+.petals{position:absolute;inset:0}
+.petals i{position:absolute;top:-4%;border-radius:80% 0 80% 0;background:rgba(246,205,190,.75);
+  animation:petalFall linear infinite}
+@keyframes petalFall{0%{transform:translate3d(0,-5vh,0) rotate(0)}100%{transform:translate3d(-9vw,105%,0) rotate(340deg)}}
+.vignette{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 42%,transparent 55%,rgba(5,18,22,.5))}
+.stage-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 22px 0}
+.stage-title{font-family:"Noto Serif SC","Songti SC",serif;font-size:21px;letter-spacing:.06em;color:#fdf6e0;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.stage-title span{font-family:inherit;font-size:14px;color:#e8dcc0}
+.video-stage .now-section{background:rgba(10,30,36,.45);border:1px solid rgba(246,236,215,.35);border-radius:999px;padding:5px 13px}
+.big-play{position:absolute;z-index:3;left:50%;top:42%;transform:translate(-50%,-50%);
+  width:92px;height:92px;border-radius:50%;border:2px solid rgba(255,248,224,.85);cursor:pointer;
+  background:rgba(179,64,46,.92);color:#fff;font-size:38px;padding-left:7px;
+  box-shadow:0 14px 44px rgba(0,0,0,.45);transition:.2s}
+.big-play:hover{transform:translate(-50%,-50%) scale(1.06)}
+.video-stage.playing .big-play{opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.8)}
+.subtitle-zone{position:relative;z-index:2;margin-top:auto;text-align:center;padding:0 18px 6px}
+.video-stage .now-zh{margin:0;font-size:clamp(34px,6.4vw,58px);line-height:1.5;text-shadow:0 3px 16px rgba(0,0,0,.65)}
+.now-zh .kch{display:inline-block;margin:0 .04em;color:rgba(253,246,224,.92);transition:color .18s,transform .18s}
+.now-zh .kch .kpy{display:block;font-family:-apple-system,"Segoe UI",sans-serif;font-size:.30em;letter-spacing:0;
+  color:#ffe9a8;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.now-zh .kch.sung{color:#ffd76e}
+.now-zh .kch.sung .kpy{color:#ffd76e}
+.now-zh .kch.current{color:#fff2c4;transform:scale(1.14)}
+body.hide-py .now-zh .kpy{display:none}
+.video-stage .now-py{display:none}
+.video-stage .now-hv{color:#e8d9b8;text-shadow:0 2px 8px rgba(0,0,0,.7);margin-top:2px}
+.video-stage .now-vi{color:#fdf0d0;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.stage-controls{position:relative;z-index:2;padding:4px 20px 16px;background:linear-gradient(180deg,transparent,rgba(6,22,27,.72) 38%)}
+.stage-controls .progress-wrap{margin:8px 0 0}
+.stage-controls input[type=range].progress{accent-color:#e0523d;height:22px}
+.stage-controls .controls{margin-top:2px;justify-content:center}
+.time-inline{color:#e8dcc0;font-size:13.5px;font-variant-numeric:tabular-nums;padding:0 4px}
+.stage-controls .sections{margin-top:9px}
+@media(max-width:640px){
+  .video-stage{min-height:560px;aspect-ratio:auto}
+  .stage-title{font-size:17px}
+  .moon{width:52px;height:52px}
+  .big-play{width:78px;height:78px;font-size:32px}
+}
+@media(prefers-reduced-motion:reduce){.petals i,.river,.moon{animation:none}}
+/* karaoke trong khung học từng câu */
+.big-zh .ch.sung{color:var(--gold)}
+.big-zh .ch.current{color:var(--red);background:#f7e7bd;transform:scale(1.12);display:inline-block}
+@media(max-width:640px){
+  .video-stage .now-section{white-space:nowrap;font-size:11px;padding:4px 9px}
+  .stage-title span{display:none}
+  .subtitle-zone{padding-bottom:2px}
+}
+/* video YouTube nhúng làm nền khung phát */
+.yt-wrap{position:absolute;inset:0;display:none}
+.yt-wrap iframe{width:100%;height:100%;border:0;pointer-events:none}
+body.yt-mode .yt-wrap{display:block}
+body.yt-mode .mountains,body.yt-mode .moon,body.yt-mode .river{display:none}
+body.yt-mode .video-stage{background:#0a1a20}

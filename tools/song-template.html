@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d3d42">
+<title>爱江山更爱美人 — Yêu Giang Sơn Càng Yêu Mỹ Nhân | Học tiếng Trung qua bài hát</title>
+<meta name="description" content="Học tiếng Trung qua bài hát 爱江山更爱美人 (Lý Lệ Phân): nghe trọn bài với phụ đề pinyin chạy theo, rồi học từng câu — giải nghĩa từ, ngữ pháp, chiết tự từng chữ.">
+<link rel="stylesheet" href="../../assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="../../index.html">🎵 Học bài hát tiếng Trung<small>Song · 学中文歌曲</small></a>
+    <a href="../../index.html">← Tất cả bài hát</a>
+  </div>
+
+  <header class="hero">
+    <div class="kicker">Học tiếng Trung qua bài hát</div>
+    <h1>爱江山更爱美人</h1>
+    <div class="vn-title">Yêu Giang Sơn Càng Yêu Mỹ Nhân</div>
+    <p class="meta">Ca sĩ: 李丽芬 (Lý Lệ Phân) · Nhạc và lời: 小虫 (Tiểu Trùng) · Bài hát cuối phim
+    《倚天屠龙记》 (Ỷ Thiên Đồ Long Ký) bản 1994. Anh hùng yêu giang sơn, nhưng càng yêu mỹ nhân —
+    một bài hát cổ phong về duyên, về đời người ngắn ngủi và cách sống khoáng đạt.</p>
+    <div class="badges">
+      <span class="badge">23 câu để học</span>
+      <span class="badge">118 chữ Hán có chiết tự</span>
+      <span class="badge">Nghe trọn bài → học từng câu</span>
+      <span class="badge">Pinyin · Hán Việt · dịch nghĩa</span>
+    </div>
+  </header>
+
+  <div class="steps">
+    <div class="step"><b>Giai đoạn 1</b><h2>🎧 Nghe trọn bài</h2>
+      <p>Nghe hết bài một lượt, phụ đề chữ Hán + pinyin chạy theo giọng hát. Chưa cần hiểu hết — cứ để giai điệu và mặt chữ quen dần.</p></div>
+    <div class="step"><b>Giai đoạn 2</b><h2>📖 Học từng câu</h2>
+      <p>Nghe lại từng câu, xem giải nghĩa từng từ, điểm ngữ pháp, hình ảnh văn hoá. Bấm vào chữ hoặc từ để xem chiết tự, bộ thủ, cách nhớ.</p></div>
+  </div>
+
+  <section class="card" id="stage1">
+    <span class="stage-tag">Giai đoạn 1</span>
+    <h2>Nghe trọn bài với phụ đề pinyin</h2>
+    <p class="sub">Bấm ▶ như xem video: cảnh nền, phụ đề karaoke chạy từng chữ theo giọng hát, pinyin nằm trên từng chữ. Bấm vào khung hình để tạm dừng, ⛶ để xem toàn màn hình. Danh sách câu bên dưới để nhảy nhanh.</p>
+
+    <div class="player video-stage" id="video-stage" data-scene="intro">
+      <div class="scene" aria-hidden="true">
+        <div class="yt-wrap" id="yt-wrap"><div id="yt-player"></div></div>
+        <div class="moon"></div>
+        <svg class="mountains" viewBox="0 0 1200 420" preserveAspectRatio="none">
+          <path class="m-back" d="M0 300 L140 150 L260 250 L400 110 L560 260 L700 140 L860 270 L1010 130 L1200 280 L1200 420 L0 420 Z"/>
+          <path class="m-front" d="M0 360 L180 240 L340 340 L520 220 L700 350 L880 240 L1040 340 L1200 260 L1200 420 L0 420 Z"/>
+        </svg>
+        <div class="river"></div>
+        <div class="petals" id="petals"></div>
+        <div class="vignette"></div>
+      </div>
+      <div class="stage-top">
+        <div class="stage-title">爱江山更爱美人 <span>· Lý Lệ Phân</span></div>
+        <div class="now-section" id="now-section">Dạo đầu</div>
+      </div>
+      <button class="big-play" id="big-play" aria-label="Phát bài hát">▶</button>
+      <div class="subtitle-zone">
+        <div class="now-zh" id="now-zh">♪</div>
+        <div class="now-py" id="now-py"></div>
+        <div class="now-hv" id="now-hv"></div>
+        <div class="now-vi" id="now-vi"></div>
+      </div>
+      <div class="stage-controls">
+        <div class="progress-wrap">
+          <input type="range" class="progress" id="progress" min="0" max="1000" value="0" aria-label="Tiến độ bài hát">
+        </div>
+        <div class="controls">
+          <button class="btn" id="btn-prev-line" title="Câu trước">⏮</button>
+          <button class="btn primary" id="btn-play">▶ Nghe trọn bài</button>
+          <button class="btn" id="btn-replay-line" title="Nghe lại câu này">↺ Câu này</button>
+          <button class="btn" id="btn-next-line" title="Câu sau">⏭</button>
+          <span class="time-inline"><span id="time-cur">0:00</span> / <span id="time-dur">0:00</span></span>
+          <button class="btn" id="btn-speed">1×</button>
+          <button class="btn" id="btn-full" title="Toàn màn hình">⛶ Toàn màn hình</button>
+        </div>
+        <div class="sections" id="sections"></div>
+      </div>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+
+    <div class="toggles">
+      <button class="btn on" id="tog-py">Pinyin</button>
+      <button class="btn on" id="tog-hv">Hán Việt</button>
+      <button class="btn on" id="tog-vi">Dịch nghĩa</button>
+      <button class="btn on" id="follow">Tự cuộn theo câu đang hát</button>
+    </div>
+    <div class="lyrics" id="lyrics"></div>
+  </section>
+
+  <section class="card" id="stage2">
+    <span class="stage-tag">Giai đoạn 2</span>
+    <div class="study-head">
+      <h2 style="margin:0">Học từng câu</h2>
+      <span id="study-count" style="color:var(--muted)"></span>
+    </div>
+    <div class="study-progress"><i id="study-bar"></i></div>
+    <div class="jump" id="jump"></div>
+
+    <div class="sentence">
+      <div class="no" id="study-no"></div>
+      <div class="big-zh" id="study-zh"></div>
+      <div class="big-py" id="study-py"></div>
+      <div class="big-hv" id="study-hv"></div>
+      <div class="big-vi" id="study-vi"></div>
+      <div class="literal" id="study-literal"></div>
+      <div class="hint">Bấm vào từng chữ Hán, hoặc vào thẻ từ bên dưới, để xem chiết tự · bộ thủ · cách nhớ.</div>
+      <div class="study-controls">
+        <button class="btn" id="btn-study-prev">← Câu trước</button>
+        <button class="btn primary" id="btn-sentence">▶ Nghe câu này</button>
+        <button class="btn" id="btn-loop">🔁 Lặp câu này</button>
+        <button class="btn" id="btn-study-next">Câu sau →</button>
+      </div>
+      <div class="study-controls">
+        <button class="btn" id="btn-learned">Đánh dấu đã thuộc câu này</button>
+      </div>
+    </div>
+
+    <div class="char-panel" id="char-panel"></div>
+
+    <h3 class="block">Từ vựng trong câu</h3>
+    <div class="vocab" id="vocab"></div>
+
+    <h3 class="block">Ngữ pháp</h3>
+    <div id="grammar"></div>
+
+    <div id="culture"></div>
+  </section>
+
+  <footer>
+    <p><strong>Nguồn video:</strong> nhúng trực tiếp từ <a href="https://www.youtube.com/watch?v=9oJoVtKoCzA" target="_blank" rel="noopener">MV chính thức trên YouTube của Rock Records (滾石唱片)</a> — 李麗芬《愛江山更愛美人》, nhạc và lời: 小虫. Trang tự bỏ qua đoạn thoại phim ở đầu MV, vào thẳng phần nhạc. Mốc thời gian từng câu được đo từ chính bản thu này.</p>
+    <p><strong>Lưu ý lời hát:</strong> trang dùng chữ giản thể. Bản chính thức viết 留着相同的血 và 红尘奢恋; một số trang lời nhạc ghi 流着 / 舍恋. Phần chiết tự: cách nhớ là mẹo ghi nhớ dựa trên thành phần chữ, không phải nguồn gốc lịch sử của chữ.</p>
+    <p>Trang học tập phi thương mại. Bản quyền bài hát thuộc về tác giả và hãng đĩa.</p>
+  </footer>
+</div>
+<script>window.SONG_DATA = /*__SONG_DATA__*/;</script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

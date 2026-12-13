@@ -1,0 +1,620 @@
+[
+ {
+  "culture": "江山 (giang sơn) là hình ảnh quen thuộc trong văn hóa Trung Hoa để chỉ đất nước, thiên hạ, quyền lực. Đặt 江山 đối lập với 美人 (mỹ nhân) là mô-típ kinh điển: anh hùng đứng giữa sự nghiệp lớn và tình yêu, và câu hát tuyên bố chọn tình yêu cao hơn.",
+  "grammar": [
+   {
+    "exampleVi": "Tôi thích trà, càng thích cà phê hơn.",
+    "exampleZh": "我喜欢茶，更喜欢咖啡。",
+    "explain": "更 (gèng) là phó từ chỉ mức độ tăng thêm, thường đứng trước động từ hoặc tính từ. Trong câu này cấu trúc là 爱江山，更爱美人: yêu cái này, nhưng càng yêu cái kia, tức cái sau được đặt cao hơn.",
+    "pattern": "A，更 B",
+    "title": "更: càng, hơn nữa"
+   }
+  ],
+  "hanviet": "ái giang sơn cánh ái mỹ nhân",
+  "id": 13,
+  "literal": "Yêu giang sơn, càng yêu người đẹp",
+  "pinyin": "Ài jiāngshān gèng ài měirén",
+  "vi": "Yêu giang sơn, càng yêu mỹ nhân",
+  "vocab": [
+   {
+    "hanviet": "ái",
+    "note": "Ở đây là yêu, quyến luyến; lặp lại hai lần để so sánh hai đối tượng.",
+    "pinyin": "ài",
+    "pos": "động từ",
+    "vi": "yêu, thích",
+    "zh": "爱"
+   },
+   {
+    "hanviet": "giang sơn",
+    "note": "Nghĩa đen sông và núi; nghĩa bóng là đất nước, quyền lực, sự nghiệp lớn.",
+    "pinyin": "jiāngshān",
+    "pos": "danh từ",
+    "vi": "giang sơn, đất nước",
+    "zh": "江山"
+   },
+   {
+    "hanviet": "cánh",
+    "note": "Đứng trước động từ thứ hai, cho thấy mức độ yêu mỹ nhân còn cao hơn.",
+    "pinyin": "gèng",
+    "pos": "phó từ",
+    "vi": "càng, hơn nữa",
+    "zh": "更"
+   },
+   {
+    "hanviet": "ái",
+    "note": "Động từ lặp lại sau 更 để nhấn mạnh lựa chọn.",
+    "pinyin": "ài",
+    "pos": "động từ",
+    "vi": "yêu",
+    "zh": "爱"
+   },
+   {
+    "hanviet": "mỹ nhân",
+    "note": "Chỉ người phụ nữ đẹp, cũng là người thương trong bài hát.",
+    "pinyin": "měirén",
+    "pos": "danh từ",
+    "vi": "mỹ nhân, người đẹp",
+    "zh": "美人"
+   }
+  ],
+  "zh": "爱江山更爱美人"
+ },
+ {
+  "culture": "英雄好汉 (anh hùng hảo hán) là hình tượng người đàn ông lý tưởng trong truyện hiệp nghĩa: dũng cảm, trọng nghĩa. Câu hát lật lại hình tượng ấy một cách dí dỏm: đến anh hùng cũng không muốn sống cô đơn, cũng cần có người thương bên cạnh.",
+  "grammar": [
+   {
+    "exampleVi": "Bạn thích thành phố nào?",
+    "exampleZh": "你喜欢哪个城市？",
+    "explain": "哪 (nǎ) là từ để hỏi 'nào', thường kết hợp với lượng từ: 哪个 (nǎge) người/cái nào, 哪本 (nǎ běn) quyển nào. Trong bài hát đây là câu hỏi tu từ, ngụ ý phủ định: chẳng anh hùng nào muốn cô đơn cả.",
+    "pattern": "哪个 + danh từ",
+    "title": "哪个: cái nào, người nào"
+   },
+   {
+    "exampleVi": "Anh ấy thà đi bộ chứ không đi xe.",
+    "exampleZh": "他宁愿走路，也不坐车。",
+    "explain": "宁愿 (nìngyuàn) diễn tả sự lựa chọn bất đắc dĩ: thà làm/chịu điều này. Dạng đầy đủ thường là 宁愿 A，也不 B (thà A chứ không B). Ở câu hát chỉ nêu vế đầu, phần còn lại để người nghe tự hiểu.",
+    "pattern": "宁愿 + động từ/tính từ",
+    "title": "宁愿: thà, cam chịu"
+   }
+  ],
+  "hanviet": "na cá anh hùng hảo hán ninh nguyện cô đơn",
+  "id": 14,
+  "literal": "Anh hùng hảo hán nào thà chịu cô đơn",
+  "pinyin": "Nǎge yīngxióng hǎohàn nìngyuàn gūdān",
+  "vi": "Anh hùng hảo hán nào lại cam chịu cô đơn",
+  "vocab": [
+   {
+    "hanviet": "na cá",
+    "note": "哪 (nǎ) + lượng từ 个 (gè, đọc nhẹ thành ge). Ở đây hỏi tu từ: có ai đâu.",
+    "pinyin": "nǎge",
+    "pos": "đại từ nghi vấn",
+    "vi": "nào, cái nào, người nào",
+    "zh": "哪个"
+   },
+   {
+    "hanviet": "anh hùng",
+    "note": "Người có tài năng, khí phách hơn người.",
+    "pinyin": "yīngxióng",
+    "pos": "danh từ",
+    "vi": "anh hùng",
+    "zh": "英雄"
+   },
+   {
+    "hanviet": "hảo hán",
+    "note": "好 ở đây đọc hǎo; hảo hán là người gan dạ, trọng nghĩa khí.",
+    "pinyin": "hǎohàn",
+    "pos": "danh từ",
+    "vi": "hảo hán, người đàn ông dũng cảm",
+    "zh": "好汉"
+   },
+   {
+    "hanviet": "ninh nguyện",
+    "note": "宁 (nìng) nguyện: thà chọn một điều không mong muốn. Thường đi với 也/也不 ở vế sau.",
+    "pinyin": "nìngyuàn",
+    "pos": "động từ",
+    "vi": "thà, cam chịu, sẵn lòng",
+    "zh": "宁愿"
+   },
+   {
+    "hanviet": "cô đơn",
+    "note": "Cảm giác một mình, không có người bên cạnh.",
+    "pinyin": "gūdān",
+    "pos": "tính từ",
+    "vi": "cô đơn, lẻ loi",
+    "zh": "孤单"
+   }
+  ],
+  "zh": "哪个英雄好汉宁愿孤单"
+ },
+ {
+  "culture": "Trong quan niệm truyền thống Trung Hoa, 胆 (mật) là nơi chứa dũng khí, giống tiếng Việt nói 'gan dạ', 'to gan'. Nói một người 浑身是胆 (khắp mình toàn gan) là cách khen phóng đại lòng can đảm, thường dùng trong truyện hiệp nghĩa và ca khúc hào sảng.",
+  "grammar": [
+   {
+    "exampleVi": "Anh ấy chạy bộ xong, khắp người toàn mồ hôi.",
+    "exampleZh": "他跑完步，浑身是汗。",
+    "explain": "Cấu trúc 浑身是胆 dùng 是 để khẳng định và phóng đại: khắp người đều là gan (dũng khí). Mẫu 浑身是... rất hay gặp: 浑身是汗 (khắp người toàn mồ hôi), 浑身是劲 (khắp người tràn đầy sức lực).",
+    "pattern": "浑身是 + danh từ",
+    "title": "是 nhấn mạnh: khắp người toàn là..."
+   }
+  ],
+  "hanviet": "hảo nhi lang hồn thân thị đảm",
+  "id": 15,
+  "literal": "Chàng trai tốt, khắp người đều là mật (gan)",
+  "pinyin": "Hǎo érláng húnshēn shì dǎn",
+  "vi": "Trai tốt khắp mình toàn là gan dạ",
+  "vocab": [
+   {
+    "hanviet": "hảo nhi lang",
+    "note": "儿郎 (érláng) là chàng trai trẻ; 好儿郎 là cách gọi khen ngợi, mang màu sắc văn chương, ca khúc.",
+    "pinyin": "hǎo érláng",
+    "pos": "cụm danh từ",
+    "vi": "trai tốt, chàng trai giỏi giang",
+    "zh": "好儿郎"
+   },
+   {
+    "hanviet": "hồn thân",
+    "note": "浑 (hún) là toàn bộ; 浑身 thường làm chủ ngữ hoặc trạng ngữ: khắp mình.",
+    "pinyin": "húnshēn",
+    "pos": "danh từ",
+    "vi": "khắp người, toàn thân",
+    "zh": "浑身"
+   },
+   {
+    "hanviet": "thị",
+    "note": "Ở đây không chỉ là 'là' mà còn mang nghĩa nhấn mạnh: khắp người chỗ nào cũng là...",
+    "pinyin": "shì",
+    "pos": "động từ",
+    "vi": "là",
+    "zh": "是"
+   },
+   {
+    "hanviet": "đảm",
+    "note": "Nghĩa đen là túi mật; trong văn hóa Hán, mật gắn với sự can đảm, nên 胆 còn nghĩa là gan, dũng khí (胆量 dǎnliàng).",
+    "pinyin": "dǎn",
+    "pos": "danh từ",
+    "vi": "mật; gan dạ, dũng khí",
+    "zh": "胆"
+   }
+  ],
+  "zh": "好儿郎浑身是胆"
+ },
+ {
+  "culture": "四海 (tứ hải, bốn biển) xuất phát từ quan niệm cổ: đất Trung Hoa được bốn biển bao quanh, nên 'bốn biển' nghĩa là khắp thiên hạ. Các thành ngữ như 四海为家 (bốn biển là nhà), 名扬四海 (danh vang bốn biển) đều dùng hình ảnh này để nói phạm vi rộng khắp.",
+  "grammar": [
+   {
+    "exampleVi": "Tên tuổi của ông ấy vang khắp bốn biển (nổi tiếng khắp nơi).",
+    "exampleZh": "他的名字名扬四海。",
+    "explain": "Trật tự thông thường là 名扬四海 (míngyáng sìhǎi: danh vang khắp bốn biển) hoặc 名扬远方. Câu hát đảo thành 四海远名扬 để hợp vần và nhịp điệu, đưa nơi chốn (四海) và chữ 远 lên trước. Khi học nên nhớ dạng chuẩn 名扬四海 để dùng trong văn nói, văn viết.",
+    "pattern": "四海远名扬 (trật tự thơ)",
+    "title": "Đảo trật tự trong thơ ca"
+   }
+  ],
+  "hanviet": "tráng chí hào tình tứ hải viễn danh dương",
+  "id": 16,
+  "literal": "Chí hùng tráng, tình hào sảng, bốn biển xa danh tiếng bay xa",
+  "pinyin": "Zhuàngzhì háoqíng sìhǎi yuǎn míngyáng",
+  "vi": "Chí lớn hào tình, danh vang khắp bốn biển xa",
+  "vocab": [
+   {
+    "hanviet": "tráng chí",
+    "note": "壮 (zhuàng) hùng tráng, mạnh mẽ; 志 (zhì) chí hướng.",
+    "pinyin": "zhuàngzhì",
+    "pos": "danh từ",
+    "vi": "chí lớn, hoài bão lớn",
+    "zh": "壮志"
+   },
+   {
+    "hanviet": "hào tình",
+    "note": "Tình cảm, khí phách phóng khoáng, mạnh mẽ của người anh hùng.",
+    "pinyin": "háoqíng",
+    "pos": "danh từ",
+    "vi": "hào tình, khí thế hào sảng",
+    "zh": "豪情"
+   },
+   {
+    "hanviet": "tứ hải",
+    "note": "Chỉ bốn phương, khắp nơi trong thiên hạ, không phải bốn vùng biển cụ thể.",
+    "pinyin": "sìhǎi",
+    "pos": "danh từ",
+    "vi": "bốn biển, khắp thiên hạ",
+    "zh": "四海"
+   },
+   {
+    "hanviet": "viễn",
+    "note": "Ở đây bổ nghĩa cho danh tiếng lan xa; trật tự thơ đảo lên trước 名扬.",
+    "pinyin": "yuǎn",
+    "pos": "tính từ",
+    "vi": "xa",
+    "zh": "远"
+   },
+   {
+    "hanviet": "danh dương",
+    "note": "名 (míng) danh tiếng, 扬 (yáng) lan truyền, bay lên. Thành ngữ thường gặp là 名扬四海 (danh vang bốn biển).",
+    "pinyin": "míngyáng",
+    "pos": "cụm động từ",
+    "vi": "danh tiếng vang xa, nổi danh",
+    "zh": "名扬"
+   }
+  ],
+  "zh": "壮志豪情四海远名扬"
+ },
+ {
+  "culture": "Mùa thu trong thơ ca Trung Hoa thường gắn với sự tàn phai, chia ly và cảm thức thời gian ngắn ngủi. Đếm đời người bằng 'mấy mùa thu' là cách nói văn chương: đời người chỉ có vài chục mùa thu, nên phải sống cho trọn, vui cho hết.",
+  "grammar": [
+   {
+    "exampleVi": "Chúng ta mấy năm rồi chưa gặp nhau?",
+    "exampleZh": "我们几年没见了？",
+    "explain": "几 (jǐ) dùng để hỏi hoặc nói số lượng ít: 几个 (mấy cái), 几天 (mấy ngày), 几年 (mấy năm). Trong thơ ca, 秋 (mùa thu) được dùng thay cho 年 (năm) vì mỗi năm một mùa thu, gợi cảm giác thời gian trôi và sự tàn phai. 几个秋 nghĩa là 'được mấy năm đâu'.",
+    "pattern": "几个 + danh từ chỉ thời gian",
+    "title": "几个秋: đếm năm tháng bằng mùa thu"
+   }
+  ],
+  "hanviet": "nhân sinh đoản đoản kỷ cá thu a",
+  "id": 17,
+  "literal": "Đời người ngắn ngắn, mấy mùa thu a",
+  "pinyin": "Rénshēng duǎnduǎn jǐge qiū a",
+  "vi": "Đời người ngắn ngủi, được mấy mùa thu đâu",
+  "vocab": [
+   {
+    "hanviet": "nhân sinh",
+    "note": "人 (rén) người, 生 (shēng) sống, sinh. Nhân sinh là cả cuộc đời con người.",
+    "pinyin": "rénshēng",
+    "pos": "danh từ",
+    "vi": "đời người, cuộc đời",
+    "zh": "人生"
+   },
+   {
+    "hanviet": "đoản đoản",
+    "note": "Lặp lại 短 (duǎn, ngắn) để nhấn mạnh sự ngắn ngủi, cách nói giàu cảm xúc trong thơ ca.",
+    "pinyin": "duǎnduǎn",
+    "pos": "tính từ láy",
+    "vi": "ngắn ngủi",
+    "zh": "短短"
+   },
+   {
+    "hanviet": "kỷ cá",
+    "note": "几 (jǐ) hỏi số lượng nhỏ (thường dưới mười); 个 (gè) là lượng từ, đọc nhẹ thành ge.",
+    "pinyin": "jǐge",
+    "pos": "cụm số lượng",
+    "vi": "mấy, vài",
+    "zh": "几个"
+   },
+   {
+    "hanviet": "thu",
+    "note": "Ở đây một mùa thu đại diện cho một năm, vì mỗi năm chỉ có một mùa thu.",
+    "pinyin": "qiū",
+    "pos": "danh từ",
+    "vi": "mùa thu; năm",
+    "zh": "秋"
+   },
+   {
+    "hanviet": "a",
+    "note": "Đặt cuối câu để kéo dài cảm xúc, than thở; trong hát thường ngân dài.",
+    "pinyin": "a",
+    "pos": "trợ từ ngữ khí",
+    "vi": "a, à (tiếng cảm thán)",
+    "zh": "啊"
+   }
+  ],
+  "zh": "人生短短几个秋啊"
+ },
+ {
+  "culture": "Rượu trong văn hóa Trung Hoa gắn với tình bạn, sự hào sảng và tinh thần 'uống cho thỏa'. Câu 不醉不罢休 (không say không thôi) thể hiện thái độ sống hết mình, tạm gác lo âu, rất hợp với không khí anh hùng hảo hán của bài hát.",
+  "grammar": [
+   {
+    "exampleVi": "Ngày mai tám giờ, không gặp không về nhé.",
+    "exampleZh": "明天八点，不见不散。",
+    "explain": "Cấu trúc cố định 不 A 不 B diễn tả điều kiện và quyết tâm: chưa đạt A thì chưa B. 不醉不罢休: chưa say thì chưa thôi. Mẫu này còn gặp trong 不见不散 (bú jiàn bú sàn: không gặp không về), 不达目的不罢休 (chưa đạt mục đích chưa thôi). Lưu ý 不 biến điệu thành bú khi đứng trước thanh 4.",
+    "pattern": "不 A 不 B",
+    "title": "不...不...: không... thì không..."
+   }
+  ],
+  "hanviet": "bất tuý bất bãi hưu",
+  "id": 18,
+  "literal": "Không say thì không dừng lại",
+  "pinyin": "Bú zuì bú bàxiū",
+  "vi": "Không say không thôi",
+  "vocab": [
+   {
+    "hanviet": "bất",
+    "note": "不 vốn đọc bù (thanh 4), nhưng đứng trước âm thanh 4 (醉 zuì) thì biến điệu thành bú (thanh 2).",
+    "pinyin": "bú",
+    "pos": "phó từ phủ định",
+    "vi": "không",
+    "zh": "不"
+   },
+   {
+    "hanviet": "tuý",
+    "note": "Say rượu; cũng dùng bóng như 陶醉 (táozuì, say mê).",
+    "pinyin": "zuì",
+    "pos": "tính từ/động từ",
+    "vi": "say (rượu)",
+    "zh": "醉"
+   },
+   {
+    "hanviet": "bất",
+    "note": "Đứng trước 罢 (bà, thanh 4) nên cũng biến điệu thành bú.",
+    "pinyin": "bú",
+    "pos": "phó từ phủ định",
+    "vi": "không",
+    "zh": "不"
+   },
+   {
+    "hanviet": "bãi hưu",
+    "note": "罢 (bà) dừng, 休 (xiū) nghỉ. 罢休 thường dùng trong câu phủ định: 不罢休 là không chịu thôi.",
+    "pinyin": "bàxiū",
+    "pos": "động từ",
+    "vi": "thôi, dừng lại, bỏ cuộc",
+    "zh": "罢休"
+   }
+  ],
+  "zh": "不醉不罢休"
+ },
+ {
+  "culture": "Câu này đối xứng với câu sau 西边黄河流 (phía tây sông Hoàng Hà chảy): một bên là mỹ nhân (tình yêu), một bên là sông núi (giang sơn). Cách đặt đông - tây đối nhau là lối đối xứng quen thuộc trong thơ ca, gợi không gian rộng lớn bao quanh nhân vật.",
+  "grammar": [
+   {
+    "exampleVi": "Đây là điện thoại của tôi.",
+    "exampleZh": "这是我的手机。",
+    "explain": "的 (de) đặt sau đại từ hoặc danh từ để chỉ sở hữu: 我的书 (sách của tôi), 我的朋友 (bạn của tôi). Câu hát rút gọn, chỉ gọi tên 'mỹ nhân của ta' ở phía đông, không có động từ, tạo cảm giác gọi vọng.",
+    "pattern": "我的 + danh từ",
+    "title": "的: của, sở hữu"
+   }
+  ],
+  "hanviet": "đông biên ngã đích mỹ nhân na",
+  "id": 19,
+  "literal": "Phía đông, người đẹp của tôi ơi",
+  "pinyin": "Dōngbian wǒ de měirén na",
+  "vi": "Phía đông, mỹ nhân của ta ơi",
+  "vocab": [
+   {
+    "hanviet": "đông biên",
+    "note": "东 (dōng) đông, 边 (biān, ở đây đọc nhẹ bian) bên, phía.",
+    "pinyin": "dōngbian",
+    "pos": "danh từ chỉ phương hướng",
+    "vi": "phía đông, bên đông",
+    "zh": "东边"
+   },
+   {
+    "hanviet": "ngã",
+    "note": "Ngôi thứ nhất; trong bài hát dịch 'ta' cho hợp giọng anh hùng.",
+    "pinyin": "wǒ",
+    "pos": "đại từ nhân xưng",
+    "vi": "tôi, ta",
+    "zh": "我"
+   },
+   {
+    "hanviet": "đích",
+    "note": "的 nối người sở hữu với vật/người thuộc về: 我的美人 mỹ nhân của ta.",
+    "pinyin": "de",
+    "pos": "trợ từ",
+    "vi": "của",
+    "zh": "的"
+   },
+   {
+    "hanviet": "mỹ nhân",
+    "note": "Người thương của nhân vật trong bài hát.",
+    "pinyin": "měirén",
+    "pos": "danh từ",
+    "vi": "mỹ nhân, người đẹp",
+    "zh": "美人"
+   },
+   {
+    "hanviet": "na",
+    "note": "Ở cuối câu này 哪 đọc nhẹ na, là trợ từ cảm thán giống 啊, không phải 哪 (nǎ, nào) để hỏi.",
+    "pinyin": "na",
+    "pos": "trợ từ ngữ khí",
+    "vi": "ơi, a (tiếng gọi, cảm thán)",
+    "zh": "哪"
+   }
+  ],
+  "zh": "东边我的美人哪"
+ },
+ {
+  "culture": "黄河 (Hoàng Hà) là con sông lớn ở miền bắc Trung Quốc, được coi là cái nôi của văn minh Trung Hoa, thường gọi là 'sông mẹ'. Đưa Hoàng Hà vào câu hát là đưa cả giang sơn, quê hương vào, đối xứng với mỹ nhân ở phía đông: một bên tình, một bên nước non.",
+  "grammar": [],
+  "hanviet": "tây biên hoàng hà lưu",
+  "id": 20,
+  "literal": "Phía tây, Hoàng Hà chảy",
+  "pinyin": "Xībian Huáng Hé liú",
+  "vi": "Phía tây, sông Hoàng Hà chảy",
+  "vocab": [
+   {
+    "hanviet": "tây biên",
+    "note": "西 (xī) tây, 边 (bian) bên, phía. Đối với 东边 (phía đông) ở câu trước.",
+    "pinyin": "xībian",
+    "pos": "danh từ chỉ phương hướng",
+    "vi": "phía tây, bên tây",
+    "zh": "西边"
+   },
+   {
+    "hanviet": "hoàng hà",
+    "note": "黄 (huáng) vàng, 河 (hé) sông. Tên riêng nên viết hoa pinyin: Huáng Hé.",
+    "pinyin": "Huáng Hé",
+    "pos": "danh từ riêng",
+    "vi": "sông Hoàng Hà",
+    "zh": "黄河"
+   },
+   {
+    "hanviet": "lưu",
+    "note": "Nước chảy; cũng dùng trong 流水 (liúshuǐ, dòng nước chảy), 流泪 (liúlèi, chảy nước mắt).",
+    "pinyin": "liú",
+    "pos": "động từ",
+    "vi": "chảy",
+    "zh": "流"
+   }
+  ],
+  "zh": "西边黄河流"
+ },
+ {
+  "culture": "Tiếng gọi rượu 来呀来个酒啊 mang không khí quán rượu, bạn bè tụ họp của giới hào kiệt: gọi rượu to tiếng, uống hết mình. Rượu ở đây là biểu tượng của sự phóng khoáng và tình nghĩa, nối tiếp câu 'không say không thôi'.",
+  "grammar": [
+   {
+    "exampleVi": "Ông chủ, cho một phần cơm chiên.",
+    "exampleZh": "老板，来个炒饭。",
+    "explain": "Trong khẩu ngữ, 来 (lái) không chỉ là 'đến' mà còn dùng khi gọi món, đặt yêu cầu: 来个... nghĩa là 'cho tôi một...'. Mẫu này rất đời thường khi đi ăn uống.",
+    "pattern": "来个 + danh từ",
+    "title": "来个...: cho một..., mang ra một..."
+   }
+  ],
+  "hanviet": "lai nha lai cá tửu a",
+  "id": 21,
+  "literal": "Đến đây nào, một bầu rượu nào",
+  "pinyin": "Lái ya lái gè jiǔ a",
+  "vi": "Nào, mang rượu ra đây",
+  "vocab": [
+   {
+    "hanviet": "lai nha",
+    "note": "来 (lái) đến, lại đây; 呀 (ya) trợ từ giục giã, rủ rê. 来呀 là tiếng gọi hào hứng: nào nào!",
+    "pinyin": "lái ya",
+    "pos": "cụm khẩu ngữ",
+    "vi": "nào, đến đây nào",
+    "zh": "来呀"
+   },
+   {
+    "hanviet": "lai cá",
+    "note": "来 + 个 + danh từ là cách nói khẩu ngữ khi gọi món, yêu cầu mang ra: 来个酒 cho một (bầu/chén) rượu.",
+    "pinyin": "lái ge",
+    "pos": "cụm khẩu ngữ",
+    "vi": "cho một..., mang một... ra",
+    "zh": "来个"
+   },
+   {
+    "hanviet": "tửu",
+    "note": "Rượu nói chung; 喝酒 (hējiǔ) là uống rượu.",
+    "pinyin": "jiǔ",
+    "pos": "danh từ",
+    "vi": "rượu",
+    "zh": "酒"
+   },
+   {
+    "hanviet": "a",
+    "note": "Cuối câu tăng không khí rộn ràng, trong hát ngân dài.",
+    "pinyin": "a",
+    "pos": "trợ từ ngữ khí",
+    "vi": "a, nào (tiếng giục, cảm thán)",
+    "zh": "啊"
+   }
+  ],
+  "zh": "来呀来个酒啊"
+ },
+ {
+  "culture": "Rượu trong văn hóa Trung Hoa gắn với tình bạn, sự hào sảng và tinh thần 'uống cho thỏa'. Câu 不醉不罢休 (không say không thôi) lặp lại lần hai sau tiếng gọi rượu, đẩy không khí hào sảng lên cao: đã nâng chén là uống đến cùng.",
+  "grammar": [
+   {
+    "exampleVi": "Ngày mai tám giờ, không gặp không về nhé.",
+    "exampleZh": "明天八点，不见不散。",
+    "explain": "Cấu trúc cố định 不 A 不 B diễn tả điều kiện và quyết tâm: chưa đạt A thì chưa B. 不醉不罢休: chưa say thì chưa thôi. Câu này lặp lại nguyên văn câu 18, như điệp khúc nhấn mạnh quyết tâm uống cho thỏa. Lưu ý 不 biến điệu thành bú khi đứng trước thanh 4.",
+    "pattern": "不 A 不 B",
+    "title": "不...不...: không... thì không..."
+   }
+  ],
+  "hanviet": "bất tuý bất bãi hưu",
+  "id": 22,
+  "literal": "Không say thì không dừng lại",
+  "pinyin": "Bú zuì bú bàxiū",
+  "vi": "Không say không thôi",
+  "vocab": [
+   {
+    "hanviet": "bất",
+    "note": "不 vốn đọc bù (thanh 4), nhưng đứng trước âm thanh 4 (醉 zuì) thì biến điệu thành bú (thanh 2).",
+    "pinyin": "bú",
+    "pos": "phó từ phủ định",
+    "vi": "không",
+    "zh": "不"
+   },
+   {
+    "hanviet": "tuý",
+    "note": "Say rượu; cũng dùng bóng như 陶醉 (táozuì, say mê).",
+    "pinyin": "zuì",
+    "pos": "tính từ/động từ",
+    "vi": "say (rượu)",
+    "zh": "醉"
+   },
+   {
+    "hanviet": "bất",
+    "note": "Đứng trước 罢 (bà, thanh 4) nên cũng biến điệu thành bú.",
+    "pinyin": "bú",
+    "pos": "phó từ phủ định",
+    "vi": "không",
+    "zh": "不"
+   },
+   {
+    "hanviet": "bãi hưu",
+    "note": "罢 (bà) dừng, 休 (xiū) nghỉ. 罢休 thường dùng trong câu phủ định: 不罢休 là không chịu thôi.",
+    "pinyin": "bàxiū",
+    "pos": "động từ",
+    "vi": "thôi, dừng lại, bỏ cuộc",
+    "zh": "罢休"
+   }
+  ],
+  "zh": "不醉不罢休"
+ },
+ {
+  "culture": "Câu kết của đoạn khuyên buông bỏ sầu muộn: đời ngắn, rượu ngon, mỹ nhân bên cạnh thì đừng để phiền não trong lòng. Đây là triết lý sống phóng khoáng thường gặp trong thơ rượu và ca khúc hào sảng Trung Hoa: tận hưởng hiện tại, gác lại lo âu.",
+  "grammar": [
+   {
+    "exampleVi": "Đừng lo, tôi giúp bạn.",
+    "exampleZh": "别担心，我来帮你。",
+    "explain": "别 (bié) đứng trước động từ để khuyên ngăn hoặc cấm: 别去 (đừng đi), 别担心 (đừng lo). Trong câu hát, 别放心头 là lời khuyên: đừng để nỗi sầu trong lòng.",
+    "pattern": "别 + động từ",
+    "title": "别: đừng, chớ"
+   },
+   {
+    "exampleVi": "Anh ấy để chuyện này trong lòng (rất bận tâm).",
+    "exampleZh": "他把这件事放在心上。",
+    "explain": "放 (fàng) là đặt, để; 放在心上 (fàng zài xīnshang) nghĩa đen 'đặt trên tim', nghĩa bóng là để trong lòng, bận tâm, ghi nhớ. Câu hát rút gọn thành 放心头 cho gọn nhịp: 别放心头 đừng bận lòng. Lưu ý phân biệt với 放心 (fàngxīn: yên tâm).",
+    "pattern": "放在心上 / 放心头",
+    "title": "Để trong lòng"
+   }
+  ],
+  "hanviet": "sầu tình phiền sự biệt phóng tâm đầu",
+  "id": 23,
+  "literal": "Nỗi sầu, việc phiền, đừng đặt lên đầu tim",
+  "pinyin": "Chóuqíng fánshì bié fàng xīntóu",
+  "vi": "Sầu tình phiền sự, đừng để trong lòng",
+  "vocab": [
+   {
+    "hanviet": "sầu tình",
+    "note": "愁 (chóu) lo buồn, 情 (qíng) tình cảm. 愁情 là nỗi buồn trong lòng.",
+    "pinyin": "chóuqíng",
+    "pos": "danh từ",
+    "vi": "nỗi sầu, tâm trạng u buồn",
+    "zh": "愁情"
+   },
+   {
+    "hanviet": "phiền sự",
+    "note": "烦 (fán) phiền, bực; 事 (shì) việc, chuyện.",
+    "pinyin": "fánshì",
+    "pos": "danh từ",
+    "vi": "việc phiền não, chuyện bực mình",
+    "zh": "烦事"
+   },
+   {
+    "hanviet": "biệt",
+    "note": "别 + động từ là câu khuyên ngăn, cấm đoán nhẹ nhàng: đừng làm việc gì.",
+    "pinyin": "bié",
+    "pos": "phó từ",
+    "vi": "đừng, chớ",
+    "zh": "别"
+   },
+   {
+    "hanviet": "phóng",
+    "note": "Ở đây là để (trong lòng); dạng đầy đủ thường là 放在... (đặt ở...).",
+    "pinyin": "fàng",
+    "pos": "động từ",
+    "vi": "đặt, để",
+    "zh": "放"
+   },
+   {
+    "hanviet": "tâm đầu",
+    "note": "心 (xīn) tim, lòng; 头 (tóu) đầu. 放心头 là để trong lòng, bận tâm; cách nói thường gặp là 放在心上 (để trong lòng, ghi nhớ).",
+    "pinyin": "xīntóu",
+    "pos": "danh từ",
+    "vi": "trong lòng, đầu tim",
+    "zh": "心头"
+   }
+  ],
+  "zh": "愁情烦事别放心头"
+ }
+]
