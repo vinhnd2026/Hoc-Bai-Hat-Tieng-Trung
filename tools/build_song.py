@@ -75,6 +75,7 @@ def main():
         "chars": chars,
         "occurrences": occurrences(),
         "sections": SECTIONS,
+        "voiceFiles": sorted(p.name for p in (OUT / "voice").glob("*.mp3")) if (OUT / "voice").exists() else [],
     }
     OUT.mkdir(parents=True, exist_ok=True)
 

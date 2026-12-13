@@ -263,7 +263,11 @@ function buildScenes(l){
       <div class="s-py">${esc(l.pinyin)}</div>
       <div class="s-vi">${esc(l.vi)}</div>
       <div class="s-note">Chuẩn bị nghe lại câu hát…</div>`, final:true});
-  list.forEach(sc=>{ sc.duration = Math.max(4.5, Math.min(13, sc.narration.length/15)); });
+  list.forEach((sc,si)=>{
+    sc.duration = Math.max(4.5, Math.min(13, sc.narration.length/15));
+    const vf = `cau-${String(l.id).padStart(2,"0")}-canh-${String(si+1).padStart(2,"0")}.mp3`;
+    sc.voice = (S.voiceFiles||[]).includes(vf) ? "voice/"+vf : null;
+  });
   return list;
 }
 function renderScene(){
@@ -273,6 +277,9 @@ function renderScene(){
   body.innerHTML=sc.html;
   body.style.animation="none"; void body.offsetWidth; body.style.animation="";
   $("narration").textContent=sc.narration;
+  const va=$("voice-audio");
+  va.pause(); va.removeAttribute("src"); va.load();
+  if(sc.voice && lessonPlaying){ va.src=sc.voice; va.play().catch(()=>{}); }
   const prog=$("scene-progress");
   prog.innerHTML=scenes.map((_,i)=>`<i class="${i<sceneIdx?"done":""}"><b></b></i>`).join("");
   sceneElapsed=0;
@@ -280,7 +287,12 @@ function renderScene(){
 function lessonTick(){
   if(!lessonPlaying || $("view-study").hidden) return;
   const sc=scenes[sceneIdx]; if(!sc) return;
-  sceneElapsed += 0.1;
+  const va=$("voice-audio");
+  if(sc.voice && va.duration){
+    sceneElapsed = va.currentTime;
+    sc.duration = va.duration;
+    if(va.ended) sceneElapsed = sc.duration;
+  } else sceneElapsed += 0.1;
   const bar=$("scene-progress").children[sceneIdx];
   if(bar) bar.firstChild.style.width=Math.min(100, sceneElapsed/sc.duration*100)+"%";
   if(sceneElapsed >= sc.duration){
@@ -290,11 +302,17 @@ function lessonTick(){
 }
 function startLesson(){
   lessonPlaying=true;
+  const sc=scenes[sceneIdx], va=$("voice-audio");
+  if(sc && sc.voice && $("view-study").hidden===false){
+    if(!va.src) va.src=sc.voice;
+    va.play().catch(()=>{});
+  }
   $("btn-lesson-play").textContent="⏸ Tạm dừng bài học";
   if(!sceneTimer) sceneTimer=setInterval(lessonTick,100);
 }
 function stopLesson(){
   lessonPlaying=false;
+  $("voice-audio").pause();
   $("btn-lesson-play").textContent="▶ Xem bài học";
 }
 function showStudy(i, keepScene){
