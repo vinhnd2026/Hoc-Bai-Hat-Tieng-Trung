@@ -95,18 +95,6 @@ function paintKaraoke(container, frac){
 })();
 
 /* ---------- Stage 1: whole song ---------- */
-const lyricsEl = $("lyrics");
-occ.forEach((o,i)=>{
-  const l = linesById[o.line];
-  const b = document.createElement("button");
-  b.className = "lyric"; b.dataset.i = i;
-  b.innerHTML = `<span class="t">${fmt(o.start)}</span>
-    <span><span class="z">${esc(l.zh)}</span><div class="p">${esc(l.pinyin)}</div><div class="v">${esc(l.vi)}</div></span>
-    <span class="n">Câu ${l.id}</span>`;
-  b.addEventListener("click", ()=>{ seekPlay(Math.max(0,o.start-0.15)); });
-  lyricsEl.appendChild(b);
-});
-const lyricEls = [...lyricsEl.children];
 
 const secEl = $("sections");
 S.sections.forEach(sec=>{
@@ -137,15 +125,12 @@ function updateNow(){
   for(let i=0;i<occ.length;i++){ if(t>=occ[i].start && t<occ[i].end){ idx=i; break; } }
   if(idx !== curOcc){
     curOcc = idx;
-    lyricEls.forEach((el,i)=>el.classList.toggle("active", i===idx));
     if(idx>=0){
       const l = linesById[occ[idx].line];
       $("now-zh").innerHTML = karaokeHTML(l);
       $("now-py").textContent = l.pinyin;
       $("now-hv").textContent = l.hanviet;
       $("now-vi").textContent = l.vi;
-      if($("follow").classList.contains("on"))
-        lyricEls[idx].scrollIntoView({block:"nearest", behavior:"smooth"});
     }else{
       $("now-zh").textContent = "♪";
       $("now-py").textContent = t < occ[0].start ? "Dạo đầu — chuẩn bị nghe câu đầu tiên" : "Đoạn nhạc dạo";
@@ -176,7 +161,8 @@ if(!useYT){
 }
 $("big-play").addEventListener("click", e=>{ e.stopPropagation(); stopAt=null; pPlay(); });
 $("video-stage").addEventListener("click", e=>{
-  if(e.target.closest("button, input, .sections")) return;
+  if(e.target.closest("button, input, .sections, .mode-tabs, .study-panel, .study-actions, .jump, .study-return")) return;
+  if(!$("view-study").hidden) return;
   if(pPaused()){ stopAt=null; pPlay(); } else pPause();
 });
 $("btn-full").addEventListener("click", ()=>{
@@ -216,15 +202,31 @@ $("btn-speed").addEventListener("click", ()=>{
     $(id).classList.toggle("on", !document.body.classList.contains(cls));
   });
 });
-$("follow").addEventListener("click", ()=>$("follow").classList.toggle("on"));
 
+/* ---------- Chuyển khung: nghe trọn bài <-> học từng câu (trong cùng khung video) ---------- */
+let studyPlay = false;
+function showView(name){
+  $("view-listen").hidden = name !== "listen";
+  $("view-study").hidden = name !== "study";
+  $("tab-listen").classList.toggle("on", name === "listen");
+  $("tab-study").classList.toggle("on", name === "study");
+  if(name === "study") pPause();
+}
+$("tab-listen").addEventListener("click", ()=>{ studyPlay=false; $("study-return").hidden=true; showView("listen"); });
+$("tab-study").addEventListener("click", ()=>showView("study"));
+$("btn-back-study").addEventListener("click", ()=>{ studyPlay=false; $("study-return").hidden=true; showView("study"); });
+$("btn-next-after").addEventListener("click", ()=>{
+  studyPlay=false; $("study-return").hidden=true;
+  showStudy(Math.min(S.lines.length-1, studyIdx+1), false);
+  showView("study");
+});
 /* ---------- Stage 2: sentence by sentence ---------- */
 function firstOcc(lineId){ return occ.find(o=>o.line===lineId); }
 const jumpEl=$("jump");
 S.lines.forEach((l,i)=>{
   const b=document.createElement("button");
   b.textContent=l.id; b.title=l.zh;
-  b.addEventListener("click", ()=>showStudy(i,true));
+  b.addEventListener("click", ()=>showStudy(i,false));
   jumpEl.appendChild(b);
 });
 function charCard(ch){
@@ -283,7 +285,7 @@ function showStudy(i, scroll){
   $("culture").innerHTML = l.culture
     ? `<div class="culture"><b>Hình ảnh &amp; văn hoá:</b> ${esc(l.culture)}</div>` : "";
   $("char-panel").classList.remove("show");
-  $("btn-learned").textContent = learned.has(l.id) ? "✓ Đã thuộc — bấm để bỏ đánh dấu" : "Đánh dấu đã thuộc câu này";
+  $("btn-learned").textContent = learned.has(l.id) ? "✓ Đã thuộc" : "Đã thuộc";
   $("btn-learned").classList.toggle("on", learned.has(l.id));
   [...jumpEl.children].forEach((b,bi)=>{
     b.classList.toggle("cur", bi===studyIdx);
@@ -291,10 +293,14 @@ function showStudy(i, scroll){
   });
   $("study-bar").style.width = Math.round(learned.size/S.lines.length*100)+"%";
   $("study-count").textContent = `Đã thuộc ${learned.size}/${S.lines.length} câu`;
-  if(scroll) $("stage2").scrollIntoView({behavior:"smooth"});
+  const panel=$("study-panel"); if(panel) panel.scrollTop = 0;
 }
 function playSentence(){
   const l=S.lines[studyIdx], o=firstOcc(l.id);
+  studyPlay = true;
+  showView("listen");
+  $("study-return-label").textContent = "Câu " + l.id + " · " + l.zh;
+  $("study-return").hidden = false;
   stopAt=o.end+0.25;
   pSeek(Math.max(0,o.start-0.15));
   pPlay();
