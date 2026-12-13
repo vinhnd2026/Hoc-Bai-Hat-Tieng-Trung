@@ -205,8 +205,9 @@ body.hide-py .now-zh .kpy{display:none}
 .yt-wrap{position:absolute;inset:0;display:none}
 .yt-wrap iframe{width:100%;height:100%;border:0;pointer-events:none}
 body.yt-mode .yt-wrap{display:block}
-body.yt-mode .mountains,body.yt-mode .moon{display:none}
-body.yt-mode .video-stage{background:#0a1a20}
+/* không hiện hình video (video có phụ đề riêng gây rối):
+   chỉ lấy tiếng từ YouTube, hình là cảnh núi/trăng của mình */
+body.yt-mode .yt-wrap{opacity:0}
 
 /* ===== v3: tất cả trong khung video ===== */
 .app-body{background:linear-gradient(180deg,#0d242c,#12343c)}
