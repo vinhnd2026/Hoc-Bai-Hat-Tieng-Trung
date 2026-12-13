@@ -70,15 +70,6 @@ function karaokeHTML(line){
   return [...line.zh].map(ch =>
     `<span class="kch"><span class="kpy">${esc(charPinyin(line,ch))}</span>${esc(ch)}</span>`).join("");
 }
-function paintKaraoke(container, frac){
-  const els = container.querySelectorAll(".kch, .ch");
-  if(!els.length) return;
-  const pos = Math.max(0, Math.min(1, frac)) * els.length;
-  els.forEach((el,i)=>{
-    el.classList.toggle("sung", i < Math.floor(pos));
-    el.classList.toggle("current", i === Math.floor(pos) && pos < els.length);
-  });
-}
 /* cánh hoa rơi trong khung video */
 (function petals(){
   const box = $("petals"); if(!box) return;
@@ -137,12 +128,6 @@ function updateNow(){
       $("now-hv").textContent = "";
       $("now-vi").textContent = "";
     }
-  }
-  if(curOcc >= 0){
-    const o = occ[curOcc];
-    paintKaraoke($("now-zh"), (t-o.start)/(o.end-o.start));
-    if(o.line === S.lines[studyIdx].id)
-      paintKaraoke($("study-zh"), (t-o.start)/(o.end-o.start));
   }
   if(stopAt !== null && t >= stopAt){
     if(loopSentence){

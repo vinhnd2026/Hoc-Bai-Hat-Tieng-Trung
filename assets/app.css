@@ -170,12 +170,9 @@ footer{color:var(--muted);line-height:1.7;font-size:14px;margin-top:26px}
 .video-stage.playing .big-play{opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.8)}
 .subtitle-zone{position:relative;z-index:2;margin-top:auto;text-align:center;padding:0 18px 6px}
 .video-stage .now-zh{margin:0;font-size:clamp(34px,6.4vw,58px);line-height:1.5;text-shadow:0 3px 16px rgba(0,0,0,.65)}
-.now-zh .kch{display:inline-block;margin:0 .04em;color:rgba(253,246,224,.92);transition:color .18s,transform .18s}
+.now-zh .kch{display:inline-block;margin:0 .04em;color:rgba(253,246,224,.92);}
 .now-zh .kch .kpy{display:block;font-family:-apple-system,"Segoe UI",sans-serif;font-size:.30em;letter-spacing:0;
   color:#ffe9a8;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.7)}
-.now-zh .kch.sung{color:#ffd76e}
-.now-zh .kch.sung .kpy{color:#ffd76e}
-.now-zh .kch.current{color:#fff2c4;transform:scale(1.14)}
 body.hide-py .now-zh .kpy{display:none}
 .video-stage .now-py{display:none}
 .video-stage .now-hv{color:#e8d9b8;text-shadow:0 2px 8px rgba(0,0,0,.7);margin-top:2px}
@@ -193,9 +190,6 @@ body.hide-py .now-zh .kpy{display:none}
   .big-play{width:78px;height:78px;font-size:32px}
 }
 @media(prefers-reduced-motion:reduce){.petals i,.moon{animation:none}}
-/* karaoke trong khung học từng câu */
-.big-zh .ch.sung{color:var(--gold)}
-.big-zh .ch.current{color:var(--red);background:#f7e7bd;transform:scale(1.12);display:inline-block}
 @media(max-width:640px){
   .video-stage .now-section{white-space:nowrap;font-size:11px;padding:4px 9px}
   .stage-title span{display:none}
