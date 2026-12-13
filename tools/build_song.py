@@ -77,6 +77,27 @@ def main():
         "sections": SECTIONS,
     }
     OUT.mkdir(parents=True, exist_ok=True)
+
+    # Kịch bản lời thuyết minh từng cảnh — sẵn sàng tạo voice ElevenLabs sau này.
+    narration = []
+    for l in lines:
+        scenes = [f"Câu {l['id']}. {l['zh']}, đọc là {l['pinyin']}. Nghĩa là: {l['vi']}. Bây giờ mình học từng từ trong câu nhé."]
+        for w in l["vocab"]:
+            scenes.append(f"{w['zh']}, đọc là {w['pinyin']}, Hán Việt là {w['hanviet']}. Đây là {w['pos']}, nghĩa là {w['vi']}. {w.get('note','')}".strip())
+        for g in l.get("grammar") or []:
+            scenes.append(f"Ngữ pháp. {g['title']}. Mẫu câu: {g['pattern']}. {g['explain']} " +
+                          (f"Ví dụ: {g['exampleZh']}, nghĩa là {g['exampleVi']}." if g.get("exampleZh") else ""))
+        if l.get("culture"):
+            scenes.append(f"Hình ảnh và văn hoá. {l['culture']}")
+        scenes.append(f"Đã học xong các từ của câu {l['id']}. Bây giờ nghe lại câu hát nhé.")
+        for si, text in enumerate(scenes, 1):
+            narration.append({"line": l["id"], "scene": si,
+                              "voiceFile": f"voice/cau-{l['id']:02d}-canh-{si:02d}.mp3",
+                              "text": text})
+    (OUT / "narration.json").write_text(json.dumps(narration, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "narration.txt").write_text(
+        "\n\n".join(f"[{n['voiceFile']}]\n{n['text']}" for n in narration), encoding="utf-8")
+    print(f"Lời thuyết minh: {len(narration)} cảnh, {sum(len(n['text']) for n in narration)} ký tự")
     (OUT / "song.json").write_text(json.dumps(song, ensure_ascii=False, indent=1), encoding="utf-8")
 
     template = (ROOT / "tools" / "song-template.html").read_text(encoding="utf-8")

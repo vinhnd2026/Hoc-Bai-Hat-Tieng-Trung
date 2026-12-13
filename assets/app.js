@@ -146,7 +146,7 @@ if(!useYT){
 }
 $("big-play").addEventListener("click", e=>{ e.stopPropagation(); stopAt=null; pPlay(); });
 $("video-stage").addEventListener("click", e=>{
-  if(e.target.closest("button, input, .sections, .mode-tabs, .study-panel, .study-actions, .jump, .study-return")) return;
+  if(e.target.closest("button, input, .sections, .mode-tabs, .study-actions, .jump, .study-return")) return;
   if(!$("view-study").hidden) return;
   if(pPaused()){ stopAt=null; pPlay(); } else pPause();
 });
@@ -195,14 +195,15 @@ function showView(name){
   $("view-study").hidden = name !== "study";
   $("tab-listen").classList.toggle("on", name === "listen");
   $("tab-study").classList.toggle("on", name === "study");
-  if(name === "study") pPause();
+  document.querySelector(".stage-controls").style.display = name === "study" ? "none" : "";
+  if(name === "study"){ pPause(); startLesson(); } else stopLesson();
 }
 $("tab-listen").addEventListener("click", ()=>{ studyPlay=false; $("study-return").hidden=true; showView("listen"); });
 $("tab-study").addEventListener("click", ()=>showView("study"));
 $("btn-back-study").addEventListener("click", ()=>{ studyPlay=false; $("study-return").hidden=true; showView("study"); });
 $("btn-next-after").addEventListener("click", ()=>{
   studyPlay=false; $("study-return").hidden=true;
-  showStudy(Math.min(S.lines.length-1, studyIdx+1), false);
+  showStudy(Math.min(S.lines.length-1, studyIdx+1));
   showView("study");
 });
 /* ---------- Stage 2: sentence by sentence ---------- */
@@ -211,75 +212,115 @@ const jumpEl=$("jump");
 S.lines.forEach((l,i)=>{
   const b=document.createElement("button");
   b.textContent=l.id; b.title=l.zh;
-  b.addEventListener("click", ()=>showStudy(i,false));
+  b.addEventListener("click", ()=>showStudy(i));
   jumpEl.appendChild(b);
 });
-function charCard(ch){
-  const c=S.chars[ch];
-  if(!c) return `<div class="char-card"><div class="cz">${esc(ch)}</div><p>Chưa có dữ liệu chiết tự.</p></div>`;
-  const trad = c.traditional && c.traditional!==ch ? ` <small>phồn thể ${esc(c.traditional)}</small>` : "";
-  return `<div class="char-card">
-    <div class="cz">${esc(ch)}${trad}</div>
-    <div class="cp">${esc(c.pinyin)} · ${esc(c.hanviet)}</div>
-    <div>${esc(c.vi)}</div>
-    <dl>
-      <dt>Bộ thủ</dt><dd>${esc(c.radical)}</dd>
-      <dt>Chiết tự</dt><dd>${esc(c.decomp)}</dd>
-      <dt>Cấu tạo</dt><dd>${esc(c.type)}</dd>
-      <dt>Cách nhớ</dt><dd>${esc(c.mnemonic)}</dd>
-    </dl></div>`;
+/* ---------- Bài học như video: cảnh tự chạy ----------
+   Mỗi câu là một chuỗi cảnh: giới thiệu câu -> từng từ -> ngữ pháp ->
+   văn hoá -> nghe lại câu hát. Người học chỉ xem/nghe, không vuốt màn hình.
+   Lời thuyết minh (narration) của từng cảnh đã soạn sẵn: sau này gắn file
+   voice ElevenLabs vào scene.voice là cảnh tự chạy theo độ dài file voice,
+   hiện tại cảnh chạy theo thời gian ước tính từ độ dài lời thuyết minh. */
+let scenes = [], sceneIdx = 0, lessonPlaying = false, sceneElapsed = 0, sceneTimer = null;
+function buildScenes(l){
+  const list = [];
+  list.push({kind:"Câu hát", narration:
+    `Câu ${l.id}. ${l.zh}, đọc là ${l.pinyin}. Nghĩa là: ${l.vi}. Bây giờ mình học từng từ trong câu nhé.`,
+    html:`<div class="s-zh">${esc(l.zh)}</div>
+      <div class="s-py">${esc(l.pinyin)}</div>
+      <div class="s-hv">Hán Việt: ${esc(l.hanviet)}</div>
+      <div class="s-vi">${esc(l.vi)}</div>
+      ${l.literal?`<div class="s-note">Dịch sát: ${esc(l.literal)}</div>`:""}`});
+  l.vocab.forEach((w,wi)=>{
+    const chars=[...w.zh].map(ch=>{
+      const c=S.chars[ch]; if(!c) return "";
+      return `<div class="s-char"><b>${esc(ch)}</b><span>${esc(c.pinyin)} · ${esc(c.hanviet)} · bộ ${esc(c.radical)}</span><span>Chiết tự: ${esc(c.decomp)}</span><span>Cách nhớ: ${esc(c.mnemonic)}</span></div>`;
+    }).join("");
+    list.push({kind:`Từ ${wi+1}/${l.vocab.length}`, narration:
+      `${w.zh}, đọc là ${w.pinyin}, Hán Việt là ${w.hanviet}. Đây là ${w.pos}, nghĩa là ${w.vi}. ${w.note||""}`,
+      html:`<div class="s-sentence">${esc(l.zh).replace(esc(w.zh), `<span class="hl">${esc(w.zh)}</span>`)}</div>
+        <div class="s-zh">${esc(w.zh)}</div>
+        <div class="s-py">${esc(w.pinyin)} · Hán Việt: ${esc(w.hanviet)}</div>
+        <div><span class="s-pos">${esc(w.pos)}</span></div>
+        <div class="s-vi">${esc(w.vi)}</div>
+        ${w.note?`<div class="s-note">${esc(w.note)}</div>`:""}
+        <div class="s-chars">${chars}</div>`});
+  });
+  (l.grammar||[]).forEach(g=>{
+    list.push({kind:"Ngữ pháp", narration:
+      `Ngữ pháp. ${g.title}. Mẫu câu: ${g.pattern}. ${g.explain} ${g.exampleZh?`Ví dụ: ${g.exampleZh}, nghĩa là ${g.exampleVi}.`:""}`,
+      html:`<div class="s-pattern">${esc(g.pattern)}</div>
+        <div class="s-vi">${esc(g.title)}</div>
+        <div class="s-note">${esc(g.explain)}</div>
+        ${g.exampleZh?`<div class="s-example">${esc(g.exampleZh)}</div><div class="s-note">${esc(g.exampleVi)}</div>`:""}`});
+  });
+  if(l.culture) list.push({kind:"Văn hoá", narration:`Hình ảnh và văn hoá. ${l.culture}`,
+    html:`<div class="s-zh" style="font-size:clamp(30px,4.6vw,46px)">${esc(l.zh)}</div>
+      <div class="s-note" style="font-size:18px">${esc(l.culture)}</div>`});
+  list.push({kind:"Nghe lại câu", narration:
+    `Đã học xong các từ của câu ${l.id}. Bây giờ nghe lại câu hát nhé.`,
+    html:`<div class="s-zh">${esc(l.zh)}</div>
+      <div class="s-py">${esc(l.pinyin)}</div>
+      <div class="s-vi">${esc(l.vi)}</div>
+      <div class="s-note">Chuẩn bị nghe lại câu hát…</div>`, final:true});
+  list.forEach(sc=>{ sc.duration = Math.max(4.5, Math.min(13, sc.narration.length/15)); });
+  return list;
 }
-function showChars(text, title){
-  const panel=$("char-panel");
-  panel.innerHTML=`<h3>Chiết tự — ${esc(title)}</h3><div class="char-grid">${[...text].map(charCard).join("")}</div>`;
-  panel.classList.add("show");
-  panel.scrollIntoView({block:"nearest", behavior:"smooth"});
+function renderScene(){
+  const sc=scenes[sceneIdx]; if(!sc) return;
+  $("scene-kind").textContent = sc.kind;
+  const body=$("scene-body");
+  body.innerHTML=sc.html;
+  body.style.animation="none"; void body.offsetWidth; body.style.animation="";
+  $("narration").textContent=sc.narration;
+  const prog=$("scene-progress");
+  prog.innerHTML=scenes.map((_,i)=>`<i class="${i<sceneIdx?"done":""}"><b></b></i>`).join("");
+  sceneElapsed=0;
 }
-function showStudy(i, scroll){
+function lessonTick(){
+  if(!lessonPlaying || $("view-study").hidden) return;
+  const sc=scenes[sceneIdx]; if(!sc) return;
+  sceneElapsed += 0.1;
+  const bar=$("scene-progress").children[sceneIdx];
+  if(bar) bar.firstChild.style.width=Math.min(100, sceneElapsed/sc.duration*100)+"%";
+  if(sceneElapsed >= sc.duration){
+    if(sc.final){ stopLesson(); playSentence(); }
+    else { sceneIdx++; renderScene(); }
+  }
+}
+function startLesson(){
+  lessonPlaying=true;
+  $("btn-lesson-play").textContent="⏸ Tạm dừng bài học";
+  if(!sceneTimer) sceneTimer=setInterval(lessonTick,100);
+}
+function stopLesson(){
+  lessonPlaying=false;
+  $("btn-lesson-play").textContent="▶ Xem bài học";
+}
+function showStudy(i, keepScene){
   studyIdx=Math.max(0,Math.min(S.lines.length-1,i));
   const l=S.lines[studyIdx];
   $("study-no").textContent=`Câu ${l.id} / ${S.lines.length}` + (learned.has(l.id)?" · đã thuộc ✓":"");
-  $("study-zh").innerHTML=[...l.zh].map(ch=>`<span class="ch" data-ch="${esc(ch)}" title="Bấm xem chiết tự">${esc(ch)}</span>`).join("");
-  $("study-zh").querySelectorAll(".ch").forEach(el=>
-    el.addEventListener("click", ()=>showChars(el.dataset.ch, el.dataset.ch)));
-  $("study-py").textContent=l.pinyin;
-  $("study-hv").textContent=l.hanviet;
-  $("study-vi").textContent=l.vi;
-  $("study-literal").textContent=l.literal ? "Dịch sát: "+l.literal : "";
-  $("vocab").innerHTML=l.vocab.map((w,wi)=>`
-    <button class="word" data-w="${wi}">
-      <span class="wz">${esc(w.zh)}</span>
-      <div class="wp">${esc(w.pinyin)}</div>
-      <div class="wh">${esc(w.hanviet)}</div>
-      <span class="wpos">${esc(w.pos)}</span>
-      <div class="wv">${esc(w.vi)}</div>
-      ${w.note?`<div class="wn">${esc(w.note)}</div>`:""}
-    </button>`).join("");
-  $("vocab").querySelectorAll(".word").forEach(el=>
-    el.addEventListener("click", ()=>{
-      const w=l.vocab[+el.dataset.w];
-      showChars(w.zh, w.zh+" · "+w.pinyin);
-    }));
-  $("grammar").innerHTML = l.grammar && l.grammar.length
-    ? l.grammar.map(g=>`<div class="grammar">
-        <div class="pat">${esc(g.pattern)}</div><h4>${esc(g.title)}</h4>
-        <p>${esc(g.explain)}</p>
-        ${g.exampleZh?`<p class="ex">Ví dụ: ${esc(g.exampleZh)}<br><span style="color:var(--muted)">${esc(g.exampleVi)}</span></p>`:""}
-      </div>`).join("")
-    : `<p style="color:var(--muted)">Câu này không có điểm ngữ pháp mới đáng tách riêng — tập trung vào từ vựng và hình ảnh của câu.</p>`;
-  $("culture").innerHTML = l.culture
-    ? `<div class="culture"><b>Hình ảnh &amp; văn hoá:</b> ${esc(l.culture)}</div>` : "";
-  $("char-panel").classList.remove("show");
+  $("study-count").textContent=`Đã thuộc ${learned.size}/${S.lines.length} câu`;
   $("btn-learned").textContent = learned.has(l.id) ? "✓ Đã thuộc" : "Đã thuộc";
   $("btn-learned").classList.toggle("on", learned.has(l.id));
   [...jumpEl.children].forEach((b,bi)=>{
     b.classList.toggle("cur", bi===studyIdx);
     b.classList.toggle("done", learned.has(S.lines[bi].id));
   });
-  $("study-bar").style.width = Math.round(learned.size/S.lines.length*100)+"%";
-  $("study-count").textContent = `Đã thuộc ${learned.size}/${S.lines.length} câu`;
-  const panel=$("study-panel"); if(panel) panel.scrollTop = 0;
+  if(!keepScene){
+    scenes=buildScenes(l); sceneIdx=0; renderScene();
+    if(!$("view-study").hidden) startLesson();
+  }
 }
+$("btn-lesson-play").addEventListener("click", ()=> lessonPlaying ? stopLesson() : startLesson());
+$("btn-scene-next").addEventListener("click", ()=>{
+  if(sceneIdx < scenes.length-1){ sceneIdx++; renderScene(); }
+  else { stopLesson(); playSentence(); }
+});
+$("btn-scene-prev").addEventListener("click", ()=>{
+  if(sceneIdx>0){ sceneIdx--; renderScene(); }
+});
 function playSentence(){
   const l=S.lines[studyIdx], o=firstOcc(l.id);
   studyPlay = true;
@@ -296,18 +337,19 @@ $("btn-loop").addEventListener("click", ()=>{
   $("btn-loop").classList.toggle("on", loopSentence);
   if(loopSentence) playSentence();
 });
-$("btn-study-prev").addEventListener("click", ()=>showStudy(studyIdx-1,false));
-$("btn-study-next").addEventListener("click", ()=>showStudy(studyIdx+1,false));
+$("btn-study-prev").addEventListener("click", ()=>showStudy(studyIdx-1));
+$("btn-study-next").addEventListener("click", ()=>showStudy(studyIdx+1));
 $("btn-learned").addEventListener("click", ()=>{
   const id=S.lines[studyIdx].id;
   learned.has(id) ? learned.delete(id) : learned.add(id);
-  saveLearned(); showStudy(studyIdx,false);
+  saveLearned(); showStudy(studyIdx,true);
 });
 document.addEventListener("keydown", e=>{
   if(e.target.matches("input,textarea")) return;
-  if(e.key==="ArrowRight") showStudy(studyIdx+1,false);
-  if(e.key==="ArrowLeft") showStudy(studyIdx-1,false);
+  if($("view-study").hidden) return;
+  if(e.key==="ArrowRight") $("btn-scene-next").click();
+  if(e.key==="ArrowLeft") $("btn-scene-prev").click();
 });
-showStudy(0,false);
+showStudy(0);
 updateNow();
 })();

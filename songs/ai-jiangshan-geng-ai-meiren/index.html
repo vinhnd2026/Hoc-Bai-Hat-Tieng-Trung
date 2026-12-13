@@ -48,34 +48,25 @@
       </div>
     </div>
 
-    <!-- Khung học: học từ trước, giải thích, rồi phát lại câu — tất cả trong khung hình -->
+    <!-- Khung học như video: cảnh tự chạy, người học chỉ xem/nghe, không vuốt màn hình.
+         Lời thuyết minh từng cảnh đã soạn sẵn để sau này gắn voice ElevenLabs. -->
     <div class="view view-study" id="view-study" hidden>
-      <div class="study-panel" id="study-panel">
-        <div class="study-head">
+      <div class="scene-progress" id="scene-progress"></div>
+      <div class="lesson-stage" id="lesson-stage">
+        <div class="lesson-head">
           <span class="no" id="study-no"></span>
           <span id="study-count"></span>
+          <span class="scene-kind" id="scene-kind"></span>
         </div>
-        <div class="study-progress"><i id="study-bar"></i></div>
-        <div class="big-zh" id="study-zh"></div>
-        <div class="big-py" id="study-py"></div>
-        <div class="big-hv" id="study-hv"></div>
-        <div class="big-vi" id="study-vi"></div>
-        <div class="literal" id="study-literal"></div>
-        <div class="hint">Học từ trước: bấm vào từng chữ hoặc thẻ từ để xem chiết tự · bộ thủ · cách nhớ. Học xong bấm “Phát lại câu này” ở dưới.</div>
-
-        <h3 class="block">Từ vựng trong câu</h3>
-        <div class="vocab" id="vocab"></div>
-
-        <div class="char-panel" id="char-panel"></div>
-
-        <h3 class="block">Ngữ pháp</h3>
-        <div id="grammar"></div>
-        <div id="culture"></div>
-        <p class="source-note">Âm thanh: tải từ YouTube (cùng bản thu gốc của Lý Lệ Phân), nhúng thẳng trong repo · Nhạc và lời: 小虫 (Tiểu Trùng) · Lời theo bản chính thức 留着相同的血, 红尘奢恋 · Cách nhớ chữ là mẹo ghi nhớ, không phải nguồn gốc lịch sử.</p>
+        <div class="scene-body" id="scene-body"></div>
+        <div class="narration" id="narration"></div>
       </div>
       <div class="study-actions">
         <button class="btn" id="btn-study-prev">← Câu trước</button>
-        <button class="btn primary big" id="btn-sentence">▶ Phát lại câu này</button>
+        <button class="btn" id="btn-scene-prev">⏮ Cảnh trước</button>
+        <button class="btn primary big" id="btn-lesson-play">⏸ Tạm dừng bài học</button>
+        <button class="btn" id="btn-scene-next">Cảnh sau ⏭</button>
+        <button class="btn" id="btn-sentence">▶ Nghe câu hát</button>
         <button class="btn" id="btn-loop">🔁 Lặp câu</button>
         <button class="btn" id="btn-learned">Đã thuộc</button>
         <button class="btn" id="btn-study-next">Câu sau →</button>
