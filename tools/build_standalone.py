@@ -19,9 +19,8 @@ html = html.replace('<link rel="stylesheet" href="../../assets/app.css">',
                     "<style>\n" + css + "\n</style>")
 html = html.replace('<script src="../../assets/app.js"></script>',
                     "<script>\n" + js + "\n</script>")
-html = html.replace('"mode": "youtube"', '"mode": "audio"')
-html = html.replace('<audio id="audio" preload="metadata">',
-                    '<audio id="audio" preload="metadata" src="data:audio/mpeg;base64,' + audio_b64 + '">')
+html = html.replace('src="audio.mp3"',
+                    'src="data:audio/mpeg;base64,' + audio_b64 + '"')
 html = html.replace('href="../../index.html"', 'href="#"')
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(html, encoding="utf-8")
