@@ -18,7 +18,7 @@ function pPause(){ if(useYT){ if(ytReady) ytPlayer.pauseVideo(); } else audio.pa
 function pSeek(t){ t = Math.max(0, t); if(useYT){ if(ytReady) ytPlayer.seekTo(t + YT_OFF, true); } else audio.currentTime = t; }
 function pRate(r){ if(useYT){ if(ytReady) ytPlayer.setPlaybackRate(r); } else audio.playbackRate = r; }
 function onPlayState(playing){
-  $("btn-play").textContent = playing ? "⏸ Tạm dừng" : "▶ Nghe trọn bài";
+  $("btn-play").textContent = playing ? "⏸" : "▶";
   const st = $("video-stage"); if(st) st.classList.toggle("playing", playing);
 }
 if(useYT){
@@ -130,11 +130,15 @@ function updateNow(){
     }
   }
   if(stopAt !== null && t >= stopAt){
-    if(loopSentence){
+    if(loopSentence && studyPlay){
       const l = S.lines[studyIdx];
-      pSeek(Math.max(0, firstOcc(l.id).start - 0.15));
+      pSeek(Math.max(0, firstOcc(l.id).start - 0.45));
     }else{
       pPause(); stopAt = null;
+      if(studyPlay){
+        studyPlay = false;
+        if(studyIdx < S.lines.length - 1) showStudy(studyIdx + 1);
+      }
     }
   }
 }
@@ -179,7 +183,7 @@ const speeds=[0.5,0.75,1,1.25]; let speedIdx=2;
 $("btn-speed").addEventListener("click", ()=>{
   speedIdx=(speedIdx+1)%speeds.length;
   pRate(speeds[speedIdx]);
-  $("btn-speed").textContent="Tốc độ "+speeds[speedIdx]+"×";
+  $("btn-speed").textContent=speeds[speedIdx]+"×";
 });
 [["tog-py","hide-py"],["tog-vi","hide-vi"],["tog-hv","hide-hv"]].forEach(([id,cls])=>{
   $(id).addEventListener("click", ()=>{
@@ -307,20 +311,21 @@ function startLesson(){
     if(!va.src) va.src=sc.voice;
     va.play().catch(()=>{});
   }
-  $("btn-lesson-play").textContent="⏸ Tạm dừng bài học";
+  $("btn-lesson-play").textContent="⏸";
   if(!sceneTimer) sceneTimer=setInterval(lessonTick,100);
 }
 function stopLesson(){
   lessonPlaying=false;
   $("voice-audio").pause();
-  $("btn-lesson-play").textContent="▶ Xem bài học";
+  $("btn-lesson-play").textContent="▶";
 }
 function showStudy(i, keepScene){
+  studyPlay = false; stopAt = null; pPause();
   studyIdx=Math.max(0,Math.min(S.lines.length-1,i));
   const l=S.lines[studyIdx];
   $("study-no").textContent=`Câu ${l.id} / ${S.lines.length}` + (learned.has(l.id)?" · đã thuộc ✓":"");
   $("study-count").textContent=`Đã thuộc ${learned.size}/${S.lines.length} câu`;
-  $("btn-learned").textContent = learned.has(l.id) ? "✓ Đã thuộc" : "Đã thuộc";
+  $("btn-learned").textContent = "✓";
   $("btn-learned").classList.toggle("on", learned.has(l.id));
   [...jumpEl.children].forEach((b,bi)=>{
     b.classList.toggle("cur", bi===studyIdx);
@@ -341,12 +346,12 @@ $("btn-scene-prev").addEventListener("click", ()=>{
 });
 function playSentence(){
   const l=S.lines[studyIdx], o=firstOcc(l.id);
+  stopLesson();
+  sceneIdx = scenes.length - 1; renderScene();
+  $("narration").textContent = "♪ Đang nghe lại câu hát…";
   studyPlay = true;
-  showView("listen");
-  $("study-return-label").textContent = "Câu " + l.id + " · " + l.zh;
-  $("study-return").hidden = false;
-  stopAt=o.end+0.25;
-  pSeek(Math.max(0,o.start-0.15));
+  stopAt = o.end - 0.05;
+  pSeek(Math.max(0, o.start - 0.45));
   pPlay();
 }
 $("btn-sentence").addEventListener("click", playSentence);

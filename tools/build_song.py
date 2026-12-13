@@ -16,7 +16,7 @@ OUT = ROOT / "songs" / "ai-jiangshan-geng-ai-meiren"
 # thu chính thức YouTube Rock Records (9oJoVtKoCzA, có thoại phim ở dạo đầu),
 # rồi trừ 14.28s theo tương quan sóng âm để khớp bản âm thanh sạch dùng trong
 # trang (OuAGLCNPjI0, cùng bản thu gốc, không thoại). Lượt 2 = lượt 1 + 120.8s.
-FIRST_STARTS = [32.10,35.62,39.22,44.04,47.82,51.22,56.16,59.72,63.32,68.04,
+FIRST_STARTS = [31.65,35.05,39.22,44.04,47.82,51.22,56.16,59.72,63.32,68.04,
                 71.82,75.32,80.14,85.92,92.42,98.40,104.46,108.62,111.46,
                 114.52,117.00,120.32,122.58]
 FIRST_END = 127.64
@@ -38,7 +38,7 @@ def occurrences():
 
 SECTIONS = [
     {"name": "Dạo đầu", "start": 0},
-    {"name": "Đoạn 1", "start": 32.10},
+    {"name": "Đoạn 1", "start": 31.65},
     {"name": "Điệp khúc 1", "start": 80.14},
     {"name": "Dạo giữa", "start": 127.64},
     {"name": "Đoạn 2", "start": 152.90},

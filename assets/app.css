@@ -308,3 +308,34 @@ body.yt-mode .yt-wrap{opacity:0}
   .narration{font-size:12.5px;line-height:1.5}
   #btn-loop{display:none}
 }
+
+/* ===== v4: nút ký hiệu + điện thoại không chồng chữ ===== */
+.mode-tab{font-size:20px;padding:7px 26px;line-height:1.2}
+.study-actions{flex-wrap:nowrap;gap:7px}
+.study-actions .btn{min-width:46px;height:46px;padding:0 10px;font-size:19px;line-height:1}
+.study-actions .btn.big{min-width:58px;font-size:21px;padding:0 14px}
+.stage-controls .controls{flex-wrap:nowrap;gap:6px}
+.stage-controls .btn{min-width:42px;height:42px;padding:0 9px;font-size:17px;line-height:1}
+.stage-controls .btn.primary{min-width:54px;font-size:19px}
+#tog-py,#tog-hv,#tog-vi{font-size:13px;font-weight:800}
+.scene-body{overflow-y:auto;overflow-x:hidden;padding:4px 2px}
+.scene-body>*{flex:0 0 auto;max-width:100%}
+.narration{max-height:32%;overflow-y:auto}
+@media(max-width:640px){
+  .lesson-head{flex-wrap:wrap;gap:6px 10px;font-size:12px}
+  .scene-kind{margin-left:0}
+  .scene-body{justify-content:flex-start;padding-top:8px}
+  .scene-body .s-zh{font-size:36px;line-height:1.3}
+  .scene-body .s-sentence{font-size:18px}
+  .scene-body .s-chars{flex-wrap:wrap;width:100%}
+  .scene-body .s-char{flex:1 1 96px;min-width:92px;max-width:100%}
+  .scene-body .s-char span:last-child{display:block}
+  .scene-body .s-note{font-size:14px;line-height:1.55}
+  .narration{font-size:13px;min-height:40px}
+  .study-actions .btn{min-width:40px;height:44px;font-size:17px;padding:0 6px}
+  .study-actions .btn.big{min-width:50px}
+  .stage-controls .btn{min-width:36px;height:40px;font-size:15px;padding:0 6px}
+  .time-inline{font-size:12px}
+  .stage-title{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:640px){#btn-loop{display:block}}
