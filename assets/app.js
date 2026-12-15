@@ -1,3 +1,5 @@
+const ICON_PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .9 1 1.5 1.8 1L20 13a1.15 1.15 0 0 0 0-2L9.8 4.2C9 3.7 8 4.3 8 5.2Z"/></svg>';
+const ICON_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.4" height="14" rx="1.6"/><rect x="13.6" y="5" width="4.4" height="14" rx="1.6"/></svg>';
 (function(){
 "use strict";
 const S = window.SONG_DATA;
@@ -18,7 +20,7 @@ function pPause(){ if(useYT){ if(ytReady) ytPlayer.pauseVideo(); } else audio.pa
 function pSeek(t){ t = Math.max(0, t); if(useYT){ if(ytReady) ytPlayer.seekTo(t + YT_OFF, true); } else audio.currentTime = t; }
 function pRate(r){ if(useYT){ if(ytReady) ytPlayer.setPlaybackRate(r); } else audio.playbackRate = r; }
 function onPlayState(playing){
-  $("btn-play").textContent = playing ? "⏸" : "▶";
+  $("btn-play").innerHTML = playing ? ICON_PAUSE : ICON_PLAY;
   const st = $("video-stage"); if(st) st.classList.toggle("playing", playing);
 }
 if(useYT){
@@ -313,13 +315,13 @@ function startLesson(){
     if(!va.src) va.src=sc.voice;
     va.play().catch(()=>{});
   }
-  $("btn-lesson-play").textContent="⏸";
+  $("btn-lesson-play").innerHTML=ICON_PAUSE;
   if(!sceneTimer) sceneTimer=setInterval(lessonTick,100);
 }
 function stopLesson(){
   lessonPlaying=false;
   $("voice-audio").pause();
-  $("btn-lesson-play").textContent="▶";
+  $("btn-lesson-play").innerHTML=ICON_PLAY;
 }
 function showStudy(i, keepScene){
   studyPlay = false; stopAt = null; pPause();
