@@ -440,3 +440,9 @@ body.yt-mode .yt-wrap{opacity:0}
 .lesson-stage{background:linear-gradient(180deg,rgba(9,34,44,.55),rgba(9,34,44,.28) 45%,rgba(8,28,36,.45))}
 .lesson-stage::before{opacity:.45}
 .lesson-stage::after{opacity:.6}
+
+/* ===== v11: một nền duy nhất, bỏ lớp núi thứ hai ===== */
+.lesson-stage::before,.lesson-stage::after{display:none}
+.lesson-stage{background:linear-gradient(180deg,rgba(9,34,44,.42),rgba(9,34,44,.16) 45%,rgba(8,28,36,.30))}
+.lesson-stage{background:transparent}
+.app-stage:has(#view-study:not([hidden])) .mountains{bottom:0}
