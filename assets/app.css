@@ -388,3 +388,12 @@ body.yt-mode .yt-wrap{opacity:0}
   .mode-tab{font-size:15px;padding:4px 15px}
   .video-stage .now-section{display:none}
 }
+
+/* ===== v7: py/HV/VI gộp một nút Aa mở rộng ===== */
+.sub-menu-wrap{position:relative;display:inline-flex}
+.sub-menu{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);
+  display:flex;gap:6px;background:rgba(10,30,36,.92);border:1px solid rgba(246,236,215,.35);
+  border-radius:999px;padding:6px;z-index:6}
+.sub-menu[hidden]{display:none}
+.sub-menu .btn{min-width:48px}
+.sub-menu{left:auto;right:0;transform:none}

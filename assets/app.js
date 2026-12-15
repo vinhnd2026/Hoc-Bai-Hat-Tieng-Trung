@@ -185,6 +185,8 @@ $("btn-speed").addEventListener("click", ()=>{
   pRate(speeds[speedIdx]);
   $("btn-speed").textContent=speeds[speedIdx]+"×";
 });
+$("btn-sub").addEventListener("click", e=>{ e.stopPropagation(); $("sub-menu").hidden = !$("sub-menu").hidden; });
+document.addEventListener("click", e=>{ if(!e.target.closest(".sub-menu-wrap")) $("sub-menu").hidden = true; });
 [["tog-py","hide-py"],["tog-vi","hide-vi"],["tog-hv","hide-hv"]].forEach(([id,cls])=>{
   $(id).addEventListener("click", ()=>{
     document.body.classList.toggle(cls);
