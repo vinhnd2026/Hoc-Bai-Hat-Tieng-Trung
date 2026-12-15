@@ -52,7 +52,40 @@
     <div class="view view-study" id="view-study" hidden>
       <div class="scene-progress" id="scene-progress"></div>
       <div class="lesson-stage" id="lesson-stage">
-        <div class="lesson-head">
+        <svg class="love-scene" viewBox="130 0 540 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs><linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2a6b74" stop-opacity=".0"/><stop offset="1" stop-color="#0d3038" stop-opacity=".85"/>
+        </linearGradient></defs>
+                <!-- sông -->
+        <path d="M0 600 L0 512 Q200 488 400 506 Q600 524 800 500 L800 600 Z" fill="url(#river)"/>
+        <g stroke="#bfe3dd" stroke-width="2.4" opacity=".35" stroke-linecap="round">
+          <path d="M70 545 q28 -7 56 0"/><path d="M560 552 q28 -7 56 0"/><path d="M660 530 q22 -6 44 0"/>
+          <path d="M150 572 q24 -6 48 0"/><path d="M470 578 q24 -6 48 0"/>
+        </g>
+        <!-- thuyền đôi uyên ương -->
+        <g>
+          <path d="M318 532 Q400 556 486 532 L466 556 Q402 572 338 556 Z" fill="#241a16"/>
+          <path d="M338 532 Q402 548 466 532" fill="none" stroke="#8a5a3b" stroke-width="4"/>
+          <!-- chàng -->
+          <circle cx="384" cy="478" r="13" fill="#17110e"/>
+          <path d="M384 490 Q366 506 368 534 L402 534 Q400 505 384 490Z" fill="#17110e"/>
+          <!-- nàng tóc búi -->
+          <circle cx="424" cy="480" r="12" fill="#17110e"/><circle cx="424" cy="465" r="6" fill="#17110e"/>
+          <path d="M424 492 Q408 508 410 534 L440 534 Q438 506 424 492Z" fill="#17110e"/>
+          <!-- sợi tơ hồng nối hai người -->
+          <path d="M392 500 Q404 488 416 500" fill="none" stroke="#e04a3a" stroke-width="2.6" stroke-linecap="round"/>
+          <!-- trái tim -->
+          <path d="M404 446 c-4-9-20-9-20 2 c0 9 11 14 20 22 c9-8 20-13 20-22 c0-11-16-11-20-2Z" fill="#e04a3a" opacity=".95"/>
+        </g>
+        <!-- hoa đào rơi -->
+        <g fill="#f4b8c4" opacity=".75">
+          <ellipse cx="210" cy="180" rx="7" ry="4.5" transform="rotate(30 210 180)"/>
+          <ellipse cx="300" cy="120" rx="6" ry="4" transform="rotate(-20 300 120)"/>
+          <ellipse cx="600" cy="210" rx="7" ry="4.5" transform="rotate(24 600 210)"/>
+          <ellipse cx="540" cy="140" rx="5.5" ry="3.6" transform="rotate(-28 540 140)"/>
+        </g>
+      </svg>
+      <div class="lesson-head">
           <span class="no" id="study-no"></span>
           <span id="study-count"></span>
           <span class="scene-kind" id="scene-kind"></span>
