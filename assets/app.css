@@ -523,3 +523,6 @@ body.yt-mode .yt-wrap{opacity:0}
 /* ===== v16: phụ đề nghe nhạc ở giữa màn hình ===== */
 .subtitle-zone{margin:auto 0;padding-bottom:0}
 .big-play{top:29%}
+
+/* ===== v17: bảng chọn câu nằm trên nội dung, bấm chọn được ===== */
+.study-actions{z-index:8}
