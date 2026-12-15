@@ -526,3 +526,6 @@ body.yt-mode .yt-wrap{opacity:0}
 
 /* ===== v17: bảng chọn câu nằm trên nội dung, bấm chọn được ===== */
 .study-actions{z-index:8}
+
+/* ===== v18: nội dung bài học căn giữa dọc ===== */
+.scene-body{justify-content:safe center}
