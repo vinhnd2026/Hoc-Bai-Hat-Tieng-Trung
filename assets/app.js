@@ -217,10 +217,12 @@ $("btn-next-after").addEventListener("click", ()=>{
 /* ---------- Stage 2: sentence by sentence ---------- */
 function firstOcc(lineId){ return occ.find(o=>o.line===lineId); }
 const jumpEl=$("jump");
+$("btn-jump").addEventListener("click", e=>{ e.stopPropagation(); jumpEl.hidden=!jumpEl.hidden; });
+document.addEventListener("click", e=>{ if(!e.target.closest(".study-actions")) jumpEl.hidden=true; });
 S.lines.forEach((l,i)=>{
   const b=document.createElement("button");
   b.textContent=l.id; b.title=l.zh;
-  b.addEventListener("click", ()=>showStudy(i));
+  b.addEventListener("click", ()=>{ jumpEl.hidden=true; showStudy(i); });
   jumpEl.appendChild(b);
 });
 /* ---------- Bài học như video: cảnh tự chạy ----------
