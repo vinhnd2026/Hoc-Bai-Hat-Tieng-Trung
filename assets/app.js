@@ -60,10 +60,13 @@ function saveLearned(){ try{ localStorage.setItem(storeKey, JSON.stringify([...l
 function fmt(t){ if(!isFinite(t)) return "0:00"; t=Math.max(0,Math.floor(t)); return Math.floor(t/60)+":"+String(t%60).padStart(2,"0"); }
 function esc(s){ return String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
 /* pinyin của từng chữ trong đúng câu (biến điệu / đọc nhẹ) */
-const PY_OVERRIDE = {1:{"不":"bú"},8:{"一":"yí"},14:{"个":"ge","宁":"nìng"},17:{"个":"ge"},
-  18:{"不":"bú"},19:{"边":"bian","哪":"na"},20:{"边":"bian"},21:{"个":"ge"},22:{"不":"bú"}};
+const PY_OVERRIDE = {
+ "ai-jiangshan-geng-ai-meiren":{1:{"不":"bú"},8:{"一":"yí"},14:{"个":"ge","宁":"nìng"},17:{"个":"ge"},
+  18:{"不":"bú"},19:{"边":"bian","哪":"na"},20:{"边":"bian"},21:{"个":"ge"},22:{"不":"bú"}},
+ "wushinian-yihou":{3:{"不":"bú","一":"yí","个":"ge"},4:{"一":"yì"},13:{"还":"hái"},
+  15:{"个":"ge","不":"bú","长":"cháng"}}};
 function charPinyin(line, ch){
-  const o = PY_OVERRIDE[line.id];
+  const o = (PY_OVERRIDE[S.slug]||{})[line.id];
   if(o && o[ch]) return o[ch];
   const c = S.chars[ch];
   return c ? c.pinyin.split(" ")[0].split("(")[0] : "";

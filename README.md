@@ -15,6 +15,7 @@ Học tiếng Trung qua bài hát theo hai giai đoạn:
 | Bài | Ca sĩ | Câu học | Chữ có chiết tự |
 |---|---|---|---|
 | [爱江山更爱美人 — Yêu Giang Sơn Càng Yêu Mỹ Nhân](songs/ai-jiangshan-geng-ai-meiren/index.html) | 李丽芬 (Lý Lệ Phân) | 23 | 118 |
+| [五十年以后 — Năm Mươi Năm Sau](songs/wushinian-yihou/index.html) | 海来阿木 (Hải Lai A Mộc) | 15 | 113 |
 
 ## Cấu trúc repo
 
@@ -24,7 +25,8 @@ assets/app.css, app.js      Giao diện + trình phát dùng chung cho mọi bà
 songs/<slug>/index.html     Trang bài hát (dữ liệu nhúng sẵn)
 songs/<slug>/song.json      Dữ liệu bài: câu, từ vựng, ngữ pháp, chiết tự, mốc thời gian
 songs/<slug>/               Trang bài + dữ liệu (video nhúng từ YouTube chính thức, không chứa mp3)
-tools/build_song.py         Ghép dữ liệu từng phần thành song.json + trang bài
+tools/build_song.py         Ghép dữ liệu bài 1 thành song.json + trang bài
+tools/build_song2.py        Như trên cho bài 2 (五十年以后, chưa tạo voice thuyết minh)
 tools/song-template.html    Mẫu trang bài hát
 ai-jiangshan-.../data-parts Dữ liệu nguồn từng phần của bài 1
 ```
