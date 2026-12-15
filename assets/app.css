@@ -488,3 +488,7 @@ body.yt-mode .yt-wrap{opacity:0}
   .stage-controls .btn.primary{width:60px;height:60px;min-width:60px}
   .stage-controls{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 }
+
+/* ===== v13: tam giác play cân giữa nút ===== */
+.big-play{display:flex;align-items:center;justify-content:center;padding:0}
+.big-play svg{margin:0}
