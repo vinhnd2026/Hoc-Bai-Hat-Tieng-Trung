@@ -519,3 +519,7 @@ body.yt-mode .yt-wrap{opacity:0}
 .view-study .jump button.done{background:linear-gradient(160deg,#f2c14e,#d99a26);color:#3a2a08}
 @media(max-width:640px){.view-study .jump{display:grid;grid-template-columns:repeat(6,40px)}
   .view-study .jump[hidden]{display:none}.view-study .jump button{width:40px;height:40px}}
+
+/* ===== v16: phụ đề nghe nhạc ở giữa màn hình ===== */
+.subtitle-zone{margin:auto 0;padding-bottom:0}
+.big-play{top:29%}
