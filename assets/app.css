@@ -397,3 +397,35 @@ body.yt-mode .yt-wrap{opacity:0}
 .sub-menu[hidden]{display:none}
 .sub-menu .btn{min-width:48px}
 .sub-menu{left:auto;right:0;transform:none}
+
+/* ===== v8: nền cảnh núi trăng cho phần học, bỏ khung chữ nhật ===== */
+.lesson-stage{background:radial-gradient(circle at 86% 9%,rgba(255,238,196,.95) 0 34px,rgba(255,238,196,.28) 35px 58px,transparent 59px),
+  linear-gradient(180deg,rgba(16,52,66,.25),rgba(10,34,44,.05) 55%,rgba(8,28,36,.35));
+  box-shadow:none;border-radius:0;color:#f6ecd7;margin:4px 0 0}
+.lesson-stage::before,.lesson-stage::after{content:"";position:absolute;left:0;right:0;bottom:0;pointer-events:none}
+.lesson-stage::before{height:34%;background:linear-gradient(180deg,#1d4a52,#14363f);
+  clip-path:polygon(0 100%,0 62%,12% 30%,24% 58%,36% 22%,50% 55%,63% 28%,76% 60%,88% 34%,100% 58%,100% 100%);opacity:.75}
+.lesson-stage::after{height:24%;background:linear-gradient(180deg,#12333d,#0b242d);
+  clip-path:polygon(0 100%,0 55%,16% 18%,30% 52%,45% 12%,60% 50%,74% 20%,88% 54%,100% 30%,100% 100%);opacity:.9}
+.lesson-head,.scene-body{position:relative;z-index:1}
+.lesson-head{color:rgba(246,236,215,.8)}
+.lesson-head .no{color:#ffb3a0}
+.scene-kind{background:rgba(246,236,215,.16);color:#ffd76e}
+.scene-body{text-shadow:0 2px 14px rgba(4,20,26,.75)}
+.scene-body .s-zh{color:#fff8ea}
+.scene-body .s-zh .hl,.scene-body .s-sentence .hl{color:#ff9d85}
+.scene-body .s-py{color:#ffd76e}
+.scene-body .s-hv{color:rgba(246,236,215,.78)}
+.scene-body .s-vi{color:#fff8ea}
+.scene-body .s-note{color:rgba(246,236,215,.92)}
+.scene-body .s-pos{background:rgba(127,196,178,.22);color:#a8e2d2}
+.scene-body .s-sentence{color:rgba(246,236,215,.62)}
+.scene-body .s-char{background:rgba(8,30,38,.62);border:1px solid rgba(246,236,215,.28);backdrop-filter:blur(3px)}
+.scene-body .s-char b{color:#ff9d85}
+.scene-body .s-char span{color:rgba(246,236,215,.92)}
+.scene-body .s-pattern{color:#ff9d85}
+.scene-body .s-example{color:#fff8ea}
+@media(max-width:640px){.lesson-stage{margin:2px 0 0;padding:10px 12px}}
+.lesson-stage{background:radial-gradient(circle at 93% 4.5%,rgba(255,238,196,.95) 0 20px,rgba(255,238,196,.25) 21px 36px,transparent 37px),
+  linear-gradient(180deg,rgba(16,52,66,.25),rgba(10,34,44,.05) 55%,rgba(8,28,36,.35))}
+.lesson-stage{background:linear-gradient(180deg,rgba(16,52,66,.18),rgba(10,34,44,.04) 55%,rgba(8,28,36,.30))}
