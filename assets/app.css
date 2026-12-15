@@ -529,3 +529,18 @@ body.yt-mode .yt-wrap{opacity:0}
 
 /* ===== v18: nội dung bài học căn giữa dọc ===== */
 .scene-body{justify-content:safe center}
+
+/* ===== v19: nền hoàng hôn riêng cho Năm Mươi Năm Sau ===== */
+.sunset-scene{display:none}
+body.song-50 .sunset-scene{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+body.song-50 .video-stage{background:linear-gradient(180deg,#2e2a4a 0%,#7a4460 38%,#d97e4a 68%,#8a5a44 100%)}
+body.song-50 .video-stage[data-scene="verse"]{background:linear-gradient(180deg,#3a3560 0%,#96506a 40%,#e89a58 72%,#96644a 100%)}
+body.song-50 .video-stage[data-scene="chorus"]{background:linear-gradient(180deg,#4a2c50 0%,#b0524e 42%,#f2a65a 74%,#8a563e 100%)}
+body.song-50 .video-stage[data-scene="tail"]{background:linear-gradient(180deg,#1e2440 0%,#5c3a56 45%,#c97a4e 78%,#4a3444 100%)}
+body.song-50 .moon{top:16%;right:14%;width:88px;height:88px;
+  background:radial-gradient(circle at 50% 50%,#ffe9b8,#ffb35c 62%,#f28c3c);
+  box-shadow:0 0 70px 26px rgba(255,170,90,.5)}
+body.song-50 .mountains .m-back{fill:rgba(74,44,58,.5)}
+body.song-50 .mountains .m-front{fill:rgba(44,28,40,.78)}
+body.song-50 .petals i{background:rgba(255,205,150,.7)}
+@media(max-width:640px){body.song-50 .moon{width:64px;height:64px}}

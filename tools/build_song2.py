@@ -110,6 +110,9 @@ def main():
     html = html.replace(
         '<div class="stage-title">爱江山更爱美人 <span>· Yêu Giang Sơn Càng Yêu Mỹ Nhân · Lý Lệ Phân</span></div>',
         '<div class="stage-title">五十年以后 <span>· Năm Mươi Năm Sau · Hải Lai A Mộc</span></div>')
+    html = html.replace('<body class="app-body">', '<body class="app-body song-50">')
+    html = html.replace('<div class="petals" id="petals"></div>',
+                        '<div class="petals" id="petals"></div>' + '<svg class="sunset-scene" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">\n<path d="M0 600 L0 528 Q200 512 400 524 Q600 536 800 520 L800 600 Z" fill="rgba(46,32,44,.55)"/>\n<g stroke="rgba(255,205,140,.5)" stroke-width="3" stroke-linecap="round">\n<path d="M120 556 q34 -8 68 0"/><path d="M300 574 q30 -7 60 0"/><path d="M520 560 q34 -8 68 0"/><path d="M640 582 q26 -6 52 0"/></g>\n<g transform="translate(-150,6)" fill="rgba(30,20,26,.88)" stroke="rgba(30,20,26,.88)">\n<path d="M588 452 L612 452 L606 512 L594 512 Z" stroke="none"/>\n<path d="M560 506 L648 506 L642 524 L566 524 Z" stroke="none"/>\n<path d="M642 470 L654 470 L648 512 L638 512 Z" stroke="none"/>\n<path d="M548 532 Q604 548 664 532" fill="none" stroke-width="7" stroke-linecap="round"/>\n<path d="M576 524 L566 540 M636 524 L646 540" fill="none" stroke-width="6" stroke-linecap="round"/>\n</g></svg>')
     assert "爱江山" not in html, "còn sót tên bài 1 trong trang bài 2"
     (OUT / "index.html").write_text(html, encoding="utf-8")
     print(f"OK: {len(lines)} câu, {len(chars)} chữ, {len(OCC)} lượt hát -> {OUT}")
