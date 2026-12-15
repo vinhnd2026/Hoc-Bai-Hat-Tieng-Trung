@@ -435,3 +435,8 @@ body.yt-mode .yt-wrap{opacity:0}
 .lesson-stage::before,.lesson-stage::after{z-index:0}
 .love-scene{z-index:1}
 .lesson-head,.scene-body{z-index:2}
+
+/* ===== v10: nền lặng để hiện chữ ===== */
+.lesson-stage{background:linear-gradient(180deg,rgba(9,34,44,.55),rgba(9,34,44,.28) 45%,rgba(8,28,36,.45))}
+.lesson-stage::before{opacity:.45}
+.lesson-stage::after{opacity:.6}
