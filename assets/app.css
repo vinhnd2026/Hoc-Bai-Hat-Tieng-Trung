@@ -339,3 +339,39 @@ body.yt-mode .yt-wrap{opacity:0}
   .stage-title{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
 @media(max-width:640px){#btn-loop{display:block}}
+
+/* ===== v5: tối ưu điện thoại — ít nút, nhiều diện tích bài học ===== */
+.narration{display:none!important}
+.stage-top{padding:8px 14px 0}
+.mode-tabs{padding:5px 12px 0;gap:6px}
+.mode-tab{font-size:17px;padding:5px 22px}
+.scene-progress{padding:7px 14px 0}
+.scene-progress i{height:4px}
+.lesson-stage{margin:7px 12px 0;padding:12px 20px}
+.study-actions{padding:8px 0 8px;gap:10px}
+.study-actions .btn{min-width:52px;height:46px}
+.view-study{padding:0 4px}
+.view-study .jump{margin:0 0 6px}
+.stage-controls{padding:0 14px 8px}
+.stage-controls .controls{gap:7px}
+@media(max-width:640px){
+  .app-wrap{padding:0}
+  .app-stage{height:100dvh;border-radius:0}
+  .stage-top{padding:7px 10px 0}
+  .stage-title{font-size:14px}
+  .video-stage .now-section{font-size:10.5px;padding:3px 8px}
+  .mode-tabs{padding:4px 10px 0}
+  .mode-tab{font-size:16px;padding:4px 20px}
+  .scene-progress{padding:6px 10px 0}
+  .lesson-stage{margin:6px 6px 0;padding:10px 12px;border-radius:14px}
+  .lesson-head{font-size:11.5px;gap:4px 8px}
+  #study-count{display:none}
+  .scene-kind{padding:2px 9px}
+  .study-actions{padding:7px 6px 9px;gap:9px}
+  .study-actions .btn{flex:1;min-width:0;height:48px;font-size:19px}
+  .study-actions .btn.big{flex:1.25}
+  .stage-controls{padding:0 8px 9px}
+  #btn-replay-line,#btn-speed,#btn-full{display:none}
+  .stage-controls .btn{flex:1;min-width:0;height:44px}
+  .time-inline{flex:1.4;text-align:center}
+}

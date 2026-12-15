@@ -355,13 +355,6 @@ function playSentence(){
   pPlay();
 }
 $("btn-sentence").addEventListener("click", playSentence);
-$("btn-loop").addEventListener("click", ()=>{
-  loopSentence=!loopSentence;
-  $("btn-loop").classList.toggle("on", loopSentence);
-  if(loopSentence) playSentence();
-});
-$("btn-study-prev").addEventListener("click", ()=>showStudy(studyIdx-1));
-$("btn-study-next").addEventListener("click", ()=>showStudy(studyIdx+1));
 $("btn-learned").addEventListener("click", ()=>{
   const id=S.lines[studyIdx].id;
   learned.has(id) ? learned.delete(id) : learned.add(id);
