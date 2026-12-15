@@ -178,7 +178,7 @@
  {
   "id": 3,
   "zh": "在这个尴尬年纪我不再是一个人",
-  "pinyin": "Zài zhège gāngà niánjì, wǒ bú zài shì yí gè rén",
+  "pinyin": "Zài zhège gāngà niánjì, wǒ bú zài shì yí ge rén",
   "hanviet": "tại giá cá giới giới niên kỷ, ngã bất tái thị nhất cá nhân",
   "vi": "Ở cái tuổi dở dang này, anh không còn một mình nữa",
   "literal": "Ở độ tuổi lúng túng này, tôi không còn là một người (đơn độc) nữa",
@@ -241,7 +241,7 @@
    },
    {
     "zh": "一个人",
-    "pinyin": "yí gè rén",
+    "pinyin": "yí ge rén",
     "hanviet": "nhất cá nhân",
     "pos": "số + lượng từ + danh từ",
     "vi": "một người; một mình",

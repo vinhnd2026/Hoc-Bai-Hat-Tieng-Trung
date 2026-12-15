@@ -63,17 +63,24 @@ function esc(s){ return String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<"
 const PY_OVERRIDE = {
  "ai-jiangshan-geng-ai-meiren":{1:{"不":"bú"},8:{"一":"yí"},14:{"个":"ge","宁":"nìng"},17:{"个":"ge"},
   18:{"不":"bú"},19:{"边":"bian","哪":"na"},20:{"边":"bian"},21:{"个":"ge"},22:{"不":"bú"}},
- "wushinian-yihou":{3:{"不":"bú","一":"yí","个":"ge"},4:{"一":"yì"},13:{"还":"hái"},
+ "wushinian-yihou":{3:{"不":"bú","一":"yí","个":"ge"},4:{"一":"yì"},11:{"地":"de"},
+  12:{"聊":["liáo","liao"],"子":"zi","候":"hou"},13:{"还":"hái","头":["tóu","tou"]},
   15:{"个":"ge","不":"bú","长":"cháng"}}};
-function charPinyin(line, ch){
+function charPinyin(line, ch, idx){
   const o = (PY_OVERRIDE[S.slug]||{})[line.id];
-  if(o && o[ch]) return o[ch];
+  if(o && o[ch]){
+    if(Array.isArray(o[ch])){
+      const nth = [...line.zh].slice(0, idx).filter(c => c === ch).length;
+      return o[ch][Math.min(nth, o[ch].length - 1)];
+    }
+    return o[ch];
+  }
   const c = S.chars[ch];
   return c ? c.pinyin.split(" ")[0].split("(")[0] : "";
 }
 function karaokeHTML(line){
-  return [...line.zh].map(ch =>
-    `<span class="kch"><span class="kpy">${esc(charPinyin(line,ch))}</span>${esc(ch)}</span>`).join("");
+  return [...line.zh].map((ch, i) =>
+    `<span class="kch"><span class="kpy">${esc(charPinyin(line,ch,i))}</span>${esc(ch)}</span>`).join("");
 }
 /* cánh hoa rơi trong khung video */
 (function petals(){
