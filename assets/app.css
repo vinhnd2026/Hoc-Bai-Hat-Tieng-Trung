@@ -375,3 +375,16 @@ body.yt-mode .yt-wrap{opacity:0}
   .stage-controls .btn{flex:1;min-width:0;height:44px}
   .time-inline{flex:1.4;text-align:center}
 }
+
+/* ===== v6: nút nghe/đọc gọn trong thanh trên ===== */
+.stage-top{align-items:center;padding:8px 14px 2px}
+.mode-tabs{padding:0;gap:0;background:rgba(10,30,36,.55);border:1px solid rgba(246,236,215,.35);
+  border-radius:999px;padding:3px}
+.mode-tab{border:0;background:transparent;font-size:16px;padding:5px 18px;border-radius:999px;line-height:1.25}
+.mode-tab.on{background:var(--red);color:#fff}
+@media(max-width:640px){
+  .stage-top{padding:7px 10px 2px;gap:8px}
+  .stage-title{flex:1;min-width:0}
+  .mode-tab{font-size:15px;padding:4px 15px}
+  .video-stage .now-section{display:none}
+}
