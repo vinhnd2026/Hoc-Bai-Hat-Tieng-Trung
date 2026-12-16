@@ -544,3 +544,22 @@ body.song-50 .mountains .m-back{fill:rgba(74,44,58,.5)}
 body.song-50 .mountains .m-front{fill:rgba(44,28,40,.78)}
 body.song-50 .petals i{background:rgba(255,205,150,.7)}
 @media(max-width:640px){body.song-50 .moon{width:64px;height:64px}}
+
+/* ===== v20: nền đêm mưa riêng cho 我怨天怨地不怨你 ===== */
+.rain-scene{display:none}
+body.song-yuan .rain-scene{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+body.song-yuan .video-stage{background:linear-gradient(180deg,#0b1626 0%,#16283f 45%,#2c4258 78%,#16222f 100%)}
+body.song-yuan .video-stage[data-scene="verse"]{background:linear-gradient(180deg,#10203a 0%,#1d3654 45%,#3a5875 78%,#1c2c3d 100%)}
+body.song-yuan .video-stage[data-scene="chorus"]{background:linear-gradient(180deg,#141c38 0%,#2c3560 42%,#4a5a86 74%,#232c42 100%)}
+body.song-yuan .video-stage[data-scene="tail"]{background:linear-gradient(180deg,#070f1c 0%,#101e30 45%,#22364c 78%,#0d1622 100%)}
+body.song-yuan .moon{top:10%;right:13%;width:56px;height:56px;opacity:.85;
+  background:radial-gradient(circle at 38% 35%,#f4f8ff,#c9d8ec 70%,#a9bed8);
+  box-shadow:0 0 46px 14px rgba(190,212,240,.35)}
+body.song-yuan .mountains .m-back{fill:rgba(16,32,50,.55)}
+body.song-yuan .mountains .m-front{fill:rgba(8,18,30,.85)}
+body.song-yuan .petals i{width:2px!important;height:18px!important;border-radius:2px;
+  background:rgba(190,214,240,.5);animation-name:rainFall;animation-duration:.85s!important}
+body.song-yuan .petals i:nth-child(3n){animation-duration:1.15s!important}
+body.song-yuan .petals i:nth-child(3n+1){animation-duration:.7s!important}
+@keyframes rainFall{0%{transform:translate3d(0,-6vh,0) rotate(12deg)}100%{transform:translate3d(-4vw,108vh,0) rotate(12deg)}}
+@media(max-width:640px){body.song-yuan .moon{width:42px;height:42px}}

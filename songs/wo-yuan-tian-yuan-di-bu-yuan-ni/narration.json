@@ -1,0 +1,662 @@
+[
+ {
+  "line": 1,
+  "scene": 1,
+  "voiceFile": "voice/cau-01-canh-01.mp3",
+  "text": "Câu 1. 闭上眼全是你回忆偏偏随风起, đọc là Bì shàng yǎn quán shì nǐ, huíyì piānpiān suí fēng qǐ. Nghĩa là: Nhắm mắt lại, tất cả đều là em; ký ức lại cứ theo gió ùa về. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 1,
+  "scene": 2,
+  "voiceFile": "voice/cau-01-canh-02.mp3",
+  "text": "闭上, đọc là bì shàng, Hán Việt là bế thượng. Đây là động từ, nghĩa là nhắm lại, khép lại. 闭 = đóng, 上 sau động từ chỉ khép kín hoàn toàn: 闭上眼 = nhắm mắt lại."
+ },
+ {
+  "line": 1,
+  "scene": 3,
+  "voiceFile": "voice/cau-01-canh-03.mp3",
+  "text": "眼, đọc là yǎn, Hán Việt là nhãn. Đây là danh từ, nghĩa là mắt. 眼睛 (yǎnjing) là từ đầy đủ; trong thơ ca dùng một chữ 眼."
+ },
+ {
+  "line": 1,
+  "scene": 4,
+  "voiceFile": "voice/cau-01-canh-04.mp3",
+  "text": "全, đọc là quán, Hán Việt là toàn. Đây là phó từ, nghĩa là toàn bộ, tất cả đều. 全是你 = tất cả đều là em, không còn chỗ cho điều gì khác."
+ },
+ {
+  "line": 1,
+  "scene": 5,
+  "voiceFile": "voice/cau-01-canh-05.mp3",
+  "text": "是, đọc là shì, Hán Việt là thị. Đây là động từ, nghĩa là là."
+ },
+ {
+  "line": 1,
+  "scene": 6,
+  "voiceFile": "voice/cau-01-canh-06.mp3",
+  "text": "你, đọc là nǐ, Hán Việt là nhĩ. Đây là đại từ, nghĩa là em. Trong bài hát tình ca dịch là 'em'."
+ },
+ {
+  "line": 1,
+  "scene": 7,
+  "voiceFile": "voice/cau-01-canh-07.mp3",
+  "text": "回忆, đọc là huíyì, Hán Việt là hồi ức. Đây là danh từ/động từ, nghĩa là ký ức, hồi ức. 回 = quay về, 忆 = nhớ: nhớ quay về chuyện cũ."
+ },
+ {
+  "line": 1,
+  "scene": 8,
+  "voiceFile": "voice/cau-01-canh-08.mp3",
+  "text": "偏偏, đọc là piānpiān, Hán Việt là thiên thiên. Đây là phó từ, nghĩa là lại cứ, trớ trêu thay. Chỉ việc xảy ra trái ý muốn: càng muốn quên, ký ức lại cứ đến."
+ },
+ {
+  "line": 1,
+  "scene": 9,
+  "voiceFile": "voice/cau-01-canh-09.mp3",
+  "text": "随, đọc là suí, Hán Việt là tùy. Đây là giới từ/động từ, nghĩa là theo, đi theo. 随风 = theo gió."
+ },
+ {
+  "line": 1,
+  "scene": 10,
+  "voiceFile": "voice/cau-01-canh-10.mp3",
+  "text": "风, đọc là fēng, Hán Việt là phong. Đây là danh từ, nghĩa là gió."
+ },
+ {
+  "line": 1,
+  "scene": 11,
+  "voiceFile": "voice/cau-01-canh-11.mp3",
+  "text": "起, đọc là qǐ, Hán Việt là khởi. Đây là động từ, nghĩa là nổi lên, dâng lên. 风起 = gió nổi; ở đây ký ức 'nổi lên' theo gió."
+ },
+ {
+  "line": 1,
+  "scene": 12,
+  "voiceFile": "voice/cau-01-canh-12.mp3",
+  "text": "Ngữ pháp. Bổ ngữ kết quả 上 sau động từ. Mẫu câu: Động từ + 上 (+ tân ngữ). 上 đặt sau động từ chỉ hành động khép/đóng lại hoàn toàn: 闭上眼 (nhắm mắt lại), 关上门 (đóng cửa lại), 合上书 (gập sách lại). Ví dụ: 请闭上眼睛，听我说。, nghĩa là Hãy nhắm mắt lại, nghe anh nói.."
+ },
+ {
+  "line": 1,
+  "scene": 13,
+  "voiceFile": "voice/cau-01-canh-13.mp3",
+  "text": "Hình ảnh và văn hoá. Mở đầu bằng hình ảnh nhắm mắt: không nhìn thấy nữa mà người ấy vẫn hiện đầy trong tâm trí. Gió (风) trong thơ ca Trung Hoa thường mang theo ký ức và nỗi nhớ."
+ },
+ {
+  "line": 1,
+  "scene": 14,
+  "voiceFile": "voice/cau-01-canh-14.mp3",
+  "text": "Đã học xong các từ của câu 1. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 2,
+  "scene": 1,
+  "voiceFile": "voice/cau-02-canh-01.mp3",
+  "text": "Câu 2. 我们用了一场相遇却换一生的惦记, đọc là Wǒmen yòng le yì chǎng xiāngyù, què huàn yìshēng de diànjì. Nghĩa là: Ta dùng một lần gặp gỡ, đổi lấy nỗi nhớ thương cả một đời. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 2,
+  "scene": 2,
+  "voiceFile": "voice/cau-02-canh-02.mp3",
+  "text": "我们, đọc là wǒmen, Hán Việt là ngã môn. Đây là đại từ, nghĩa là chúng ta, hai ta. 们 (men, đọc nhẹ) là hậu tố số nhiều."
+ },
+ {
+  "line": 2,
+  "scene": 3,
+  "voiceFile": "voice/cau-02-canh-03.mp3",
+  "text": "用, đọc là yòng, Hán Việt là dụng. Đây là động từ, nghĩa là dùng, lấy. Ở đây 用...换... = dùng cái này đổi lấy cái kia."
+ },
+ {
+  "line": 2,
+  "scene": 4,
+  "voiceFile": "voice/cau-02-canh-04.mp3",
+  "text": "了, đọc là le, Hán Việt là liễu. Đây là trợ từ, nghĩa là rồi (đã). Đọc nhẹ le."
+ },
+ {
+  "line": 2,
+  "scene": 5,
+  "voiceFile": "voice/cau-02-canh-05.mp3",
+  "text": "一场, đọc là yì chǎng, Hán Việt là nhất trường. Đây là số lượng từ, nghĩa là một cuộc, một lần. 场 là lượng từ cho sự việc/cuộc gặp; 一 biến điệu thành yì trước thanh 3."
+ },
+ {
+  "line": 2,
+  "scene": 6,
+  "voiceFile": "voice/cau-02-canh-06.mp3",
+  "text": "相遇, đọc là xiāngyù, Hán Việt là tương ngộ. Đây là động từ/danh từ, nghĩa là gặp gỡ, cuộc gặp. 相 = lẫn nhau, 遇 = gặp: hai người gặp nhau."
+ },
+ {
+  "line": 2,
+  "scene": 7,
+  "voiceFile": "voice/cau-02-canh-07.mp3",
+  "text": "却, đọc là què, Hán Việt là khước. Đây là phó từ, nghĩa là lại, nhưng lại. Chỉ kết quả trái ngược, bất ngờ: chỉ một lần gặp mà hệ quả cả đời."
+ },
+ {
+  "line": 2,
+  "scene": 8,
+  "voiceFile": "voice/cau-02-canh-08.mp3",
+  "text": "换, đọc là huàn, Hán Việt là hoán. Đây là động từ, nghĩa là đổi, đổi lấy."
+ },
+ {
+  "line": 2,
+  "scene": 9,
+  "voiceFile": "voice/cau-02-canh-09.mp3",
+  "text": "一生, đọc là yìshēng, Hán Việt là nhất sinh. Đây là danh từ, nghĩa là cả đời, một đời. 一 biến điệu yì trước thanh 1 (生 shēng)."
+ },
+ {
+  "line": 2,
+  "scene": 10,
+  "voiceFile": "voice/cau-02-canh-10.mp3",
+  "text": "的, đọc là de, Hán Việt là đích. Đây là trợ từ, nghĩa là của. Đọc nhẹ de."
+ },
+ {
+  "line": 2,
+  "scene": 11,
+  "voiceFile": "voice/cau-02-canh-11.mp3",
+  "text": "惦记, đọc là diànjì, Hán Việt là điếm ký. Đây là động từ/danh từ, nghĩa là nhớ thương, canh cánh trong lòng. 惦 = nhớ mong, 记 = ghi nhớ: luôn nghĩ đến ai đó không nguôi."
+ },
+ {
+  "line": 2,
+  "scene": 12,
+  "voiceFile": "voice/cau-02-canh-12.mp3",
+  "text": "Ngữ pháp. Dùng cái này đổi lấy cái kia: 用…换…. Mẫu câu: 用 + A + 换 + B. 用 A 换 B = dùng A để đổi lấy B. Trong câu: 用了一场相遇却换一生的惦记 — lấy một lần gặp đổi lấy nỗi nhớ cả đời, cái giá quá đắt nên mới đau. Ví dụ: 他用一本书换了一张票。, nghĩa là Anh ấy dùng một cuốn sách đổi lấy một tấm vé.."
+ },
+ {
+  "line": 2,
+  "scene": 13,
+  "voiceFile": "voice/cau-02-canh-13.mp3",
+  "text": "Hình ảnh và văn hoá. 惦记 là nỗi nhớ âm thầm, canh cánh: không ồn ào như 想念 mà day dứt kéo dài. Đối lập 'một lần gặp' (一场) với 'cả đời' (一生) là trục cảm xúc của cả bài."
+ },
+ {
+  "line": 2,
+  "scene": 14,
+  "voiceFile": "voice/cau-02-canh-14.mp3",
+  "text": "Đã học xong các từ của câu 2. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 3,
+  "scene": 1,
+  "voiceFile": "voice/cau-03-canh-01.mp3",
+  "text": "Câu 3. 你就像是窗外雨, đọc là Nǐ jiù xiàng shì chuāngwài yǔ. Nghĩa là: Em giống như cơn mưa ngoài cửa sổ. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 3,
+  "scene": 2,
+  "voiceFile": "voice/cau-03-canh-02.mp3",
+  "text": "你, đọc là nǐ, Hán Việt là nhĩ. Đây là đại từ, nghĩa là em."
+ },
+ {
+  "line": 3,
+  "scene": 3,
+  "voiceFile": "voice/cau-03-canh-03.mp3",
+  "text": "就, đọc là jiù, Hán Việt là tựu. Đây là phó từ, nghĩa là chính, đúng là. 就 nhấn mạnh: đúng là như vậy."
+ },
+ {
+  "line": 3,
+  "scene": 4,
+  "voiceFile": "voice/cau-03-canh-04.mp3",
+  "text": "像, đọc là xiàng, Hán Việt là tượng. Đây là động từ, nghĩa là giống như. 就像是 = giống hệt như là."
+ },
+ {
+  "line": 3,
+  "scene": 5,
+  "voiceFile": "voice/cau-03-canh-05.mp3",
+  "text": "是, đọc là shì, Hán Việt là thị. Đây là động từ, nghĩa là là."
+ },
+ {
+  "line": 3,
+  "scene": 6,
+  "voiceFile": "voice/cau-03-canh-06.mp3",
+  "text": "窗外, đọc là chuāngwài, Hán Việt là song ngoại. Đây là danh từ chỉ nơi chốn, nghĩa là ngoài cửa sổ. 窗 = cửa sổ, 外 = ngoài."
+ },
+ {
+  "line": 3,
+  "scene": 7,
+  "voiceFile": "voice/cau-03-canh-07.mp3",
+  "text": "雨, đọc là yǔ, Hán Việt là vũ. Đây là danh từ, nghĩa là mưa."
+ },
+ {
+  "line": 3,
+  "scene": 8,
+  "voiceFile": "voice/cau-03-canh-08.mp3",
+  "text": "Ngữ pháp. So sánh với 像. Mẫu câu: A + 就像(是) + B. 像 là 'giống như'; thêm 就 và 是 thành 就像是 nhấn mạnh sự giống nhau: 你就像是窗外雨 = em giống hệt cơn mưa ngoài cửa sổ. Ví dụ: 她笑起来就像是花开了一样。, nghĩa là Cô ấy cười lên giống như hoa nở vậy.."
+ },
+ {
+  "line": 3,
+  "scene": 9,
+  "voiceFile": "voice/cau-03-canh-09.mp3",
+  "text": "Hình ảnh và văn hoá. Mưa ngoài cửa sổ: ở rất gần, nhìn thấy, nghe thấy, nhưng ngăn cách bởi khung cửa — chạm không tới. Hình ảnh này nối thẳng sang câu 4: mưa rơi từng giọt vào lòng."
+ },
+ {
+  "line": 3,
+  "scene": 10,
+  "voiceFile": "voice/cau-03-canh-10.mp3",
+  "text": "Đã học xong các từ của câu 3. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 4,
+  "scene": 1,
+  "voiceFile": "voice/cau-04-canh-01.mp3",
+  "text": "Câu 4. 滴滴点点落心里, đọc là Dīdī diǎndiǎn luò xīnlǐ. Nghĩa là: Từng giọt, từng giọt rơi vào trong tim. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 4,
+  "scene": 2,
+  "voiceFile": "voice/cau-04-canh-02.mp3",
+  "text": "滴滴, đọc là dīdī, Hán Việt là trích trích. Đây là tượng thanh/từ láy, nghĩa là từng giọt (tiếng mưa rơi). 滴 là giọt nước; láy lại 滴滴 chỉ giọt nối giọt."
+ },
+ {
+  "line": 4,
+  "scene": 3,
+  "voiceFile": "voice/cau-04-canh-03.mp3",
+  "text": "点点, đọc là diǎndiǎn, Hán Việt là điểm điểm. Đây là từ láy, nghĩa là từng chút, từng hạt nhỏ. 点 là điểm/hạt nhỏ; 滴滴点点 ghép lại tả mưa rơi lác đác, từng giọt một."
+ },
+ {
+  "line": 4,
+  "scene": 4,
+  "voiceFile": "voice/cau-04-canh-04.mp3",
+  "text": "落, đọc là luò, Hán Việt là lạc. Đây là động từ, nghĩa là rơi, rớt xuống. 落心里 = rơi vào trong lòng (lược giới từ 在/到 cho gọn nhịp hát)."
+ },
+ {
+  "line": 4,
+  "scene": 5,
+  "voiceFile": "voice/cau-04-canh-05.mp3",
+  "text": "心里, đọc là xīnlǐ, Hán Việt là tâm lý. Đây là danh từ chỉ nơi chốn, nghĩa là trong lòng, trong tim. 心 = tim/lòng, 里 = bên trong."
+ },
+ {
+  "line": 4,
+  "scene": 6,
+  "voiceFile": "voice/cau-04-canh-06.mp3",
+  "text": "Ngữ pháp. Từ láy tả âm thanh, hình ảnh. Mẫu câu: AA + BB (滴滴点点). Láy lại từ đơn tạo cảm giác lặp đi lặp lại, kéo dài: 滴滴点点 = từng giọt từng giọt không dứt. Tiếng Trung rất hay dùng láy để tả mưa, gió, nỗi nhớ. Ví dụ: 雨滴滴答答地下了一夜。, nghĩa là Mưa tí tách rơi suốt cả đêm.."
+ },
+ {
+  "line": 4,
+  "scene": 7,
+  "voiceFile": "voice/cau-04-canh-07.mp3",
+  "text": "Hình ảnh và văn hoá. Mưa ngoài cửa sổ (câu 3) giờ rơi vào trong tim: ranh giới ngoài/trong bị xoá. Mỗi giọt là một kỷ niệm nhỏ, không ồn ào mà thấm sâu."
+ },
+ {
+  "line": 4,
+  "scene": 8,
+  "voiceFile": "voice/cau-04-canh-08.mp3",
+  "text": "Đã học xong các từ của câu 4. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 5,
+  "scene": 1,
+  "voiceFile": "voice/cau-05-canh-01.mp3",
+  "text": "Câu 5. 我怨过天怨过地从来不曾怨过你, đọc là Wǒ yuànguo tiān yuànguo dì, cónglái bù céng yuànguo nǐ. Nghĩa là: Anh từng oán trời, từng oán đất, chưa bao giờ oán em. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 5,
+  "scene": 2,
+  "voiceFile": "voice/cau-05-canh-02.mp3",
+  "text": "我, đọc là wǒ, Hán Việt là ngã. Đây là đại từ, nghĩa là anh."
+ },
+ {
+  "line": 5,
+  "scene": 3,
+  "voiceFile": "voice/cau-05-canh-03.mp3",
+  "text": "怨过, đọc là yuànguo, Hán Việt là oán quá. Đây là động từ + trợ từ, nghĩa là từng oán, đã oán. 怨 = oán trách; 过 (guo, đọc nhẹ) sau động từ chỉ kinh nghiệm đã từng."
+ },
+ {
+  "line": 5,
+  "scene": 4,
+  "voiceFile": "voice/cau-05-canh-04.mp3",
+  "text": "天, đọc là tiān, Hán Việt là thiên. Đây là danh từ, nghĩa là trời."
+ },
+ {
+  "line": 5,
+  "scene": 5,
+  "voiceFile": "voice/cau-05-canh-05.mp3",
+  "text": "怨过, đọc là yuànguo, Hán Việt là oán quá. Đây là động từ + trợ từ, nghĩa là từng oán. Câu lặp đối xứng 怨过天 / 怨过地."
+ },
+ {
+  "line": 5,
+  "scene": 6,
+  "voiceFile": "voice/cau-05-canh-06.mp3",
+  "text": "地, đọc là dì, Hán Việt là địa. Đây là danh từ, nghĩa là đất. Ở đây 地 là 'đất' đọc dì, khác trợ từ 地 đọc de."
+ },
+ {
+  "line": 5,
+  "scene": 7,
+  "voiceFile": "voice/cau-05-canh-07.mp3",
+  "text": "从来, đọc là cónglái, Hán Việt là tòng lai. Đây là phó từ, nghĩa là từ trước đến nay, chưa bao giờ (với phủ định). 从来 thường đi với 不/没: 从来不曾 = chưa từng bao giờ."
+ },
+ {
+  "line": 5,
+  "scene": 8,
+  "voiceFile": "voice/cau-05-canh-08.mp3",
+  "text": "不曾, đọc là bù céng, Hán Việt là bất tằng. Đây là phó từ, nghĩa là chưa từng. 曾 = đã từng; 不曾 = chưa từng. 不 đọc bù vì chữ sau thanh 2 (céng)."
+ },
+ {
+  "line": 5,
+  "scene": 9,
+  "voiceFile": "voice/cau-05-canh-09.mp3",
+  "text": "怨过, đọc là yuànguo, Hán Việt là oán quá. Đây là động từ + trợ từ, nghĩa là từng oán."
+ },
+ {
+  "line": 5,
+  "scene": 10,
+  "voiceFile": "voice/cau-05-canh-10.mp3",
+  "text": "你, đọc là nǐ, Hán Việt là nhĩ. Đây là đại từ, nghĩa là em. Nhan đề bài hát nằm ở câu này: oán trời oán đất, không oán em."
+ },
+ {
+  "line": 5,
+  "scene": 11,
+  "voiceFile": "voice/cau-05-canh-11.mp3",
+  "text": "Ngữ pháp. Kinh nghiệm đã từng với 过. Mẫu câu: Động từ + 过. 过 (guo, đọc nhẹ) sau động từ chỉ việc đã từng trải qua: 怨过天 = từng oán trời. Phủ định 'chưa từng' dùng 从来不曾/没…过. Ví dụ: 我去过北京两次。, nghĩa là Tôi đã từng đến Bắc Kinh hai lần.."
+ },
+ {
+  "line": 5,
+  "scene": 12,
+  "voiceFile": "voice/cau-05-canh-12.mp3",
+  "text": "Hình ảnh và văn hoá. 怨天怨地 (oán trời oán đất) là cách nói quen thuộc khi trách số phận bất công. Người hát oán cả trời đất nhưng giữ người mình yêu ra ngoài mọi trách móc — đó là lời tỏ tình ngược của bài hát."
+ },
+ {
+  "line": 5,
+  "scene": 13,
+  "voiceFile": "voice/cau-05-canh-13.mp3",
+  "text": "Đã học xong các từ của câu 5. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 6,
+  "scene": 1,
+  "voiceFile": "voice/cau-06-canh-01.mp3",
+  "text": "Câu 6. 只恨遗憾成了结局如果当初没有相遇, đọc là Zhǐ hèn yíhàn chéng le jiéjú, rúguǒ dāngchū méiyǒu xiāngyù. Nghĩa là: Chỉ hận nỗi tiếc nuối đã thành kết cục; giá như ban đầu chưa từng gặp nhau. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 6,
+  "scene": 2,
+  "voiceFile": "voice/cau-06-canh-02.mp3",
+  "text": "只, đọc là zhǐ, Hán Việt là chỉ. Đây là phó từ, nghĩa là chỉ. 只恨 = chỉ hận một điều."
+ },
+ {
+  "line": 6,
+  "scene": 3,
+  "voiceFile": "voice/cau-06-canh-03.mp3",
+  "text": "恨, đọc là hèn, Hán Việt là hận. Đây là động từ, nghĩa là hận, tiếc hận. Ở đây không phải thù hận mà là tiếc nuối day dứt."
+ },
+ {
+  "line": 6,
+  "scene": 4,
+  "voiceFile": "voice/cau-06-canh-04.mp3",
+  "text": "遗憾, đọc là yíhàn, Hán Việt là di hám. Đây là danh từ/tính từ, nghĩa là nỗi tiếc nuối. 遗 = để lại, 憾 = tiếc: điều tiếc nuối còn để lại."
+ },
+ {
+  "line": 6,
+  "scene": 5,
+  "voiceFile": "voice/cau-06-canh-05.mp3",
+  "text": "成了, đọc là chéng le, Hán Việt là thành liễu. Đây là động từ + trợ từ, nghĩa là đã trở thành. 成 = thành; 了 (le) chỉ đã xảy ra."
+ },
+ {
+  "line": 6,
+  "scene": 6,
+  "voiceFile": "voice/cau-06-canh-06.mp3",
+  "text": "结局, đọc là jiéjú, Hán Việt là kết cục. Đây là danh từ, nghĩa là kết cục, đoạn kết. 结 = kết, 局 = cục diện: kết cục cuối cùng."
+ },
+ {
+  "line": 6,
+  "scene": 7,
+  "voiceFile": "voice/cau-06-canh-07.mp3",
+  "text": "如果, đọc là rúguǒ, Hán Việt là như quả. Đây là liên từ, nghĩa là nếu như, giá như. Mở đầu câu giả định."
+ },
+ {
+  "line": 6,
+  "scene": 8,
+  "voiceFile": "voice/cau-06-canh-08.mp3",
+  "text": "当初, đọc là dāngchū, Hán Việt là đương sơ. Đây là danh từ chỉ thời gian, nghĩa là ban đầu, lúc đầu. 当 = đang lúc, 初 = đầu: thời điểm ban đầu."
+ },
+ {
+  "line": 6,
+  "scene": 9,
+  "voiceFile": "voice/cau-06-canh-09.mp3",
+  "text": "没有, đọc là méiyǒu, Hán Việt là một hữu. Đây là phó từ phủ định, nghĩa là không có, chưa từng. 没有 + động từ = chưa từng làm việc đó."
+ },
+ {
+  "line": 6,
+  "scene": 10,
+  "voiceFile": "voice/cau-06-canh-10.mp3",
+  "text": "相遇, đọc là xiāngyù, Hán Việt là tương ngộ. Đây là động từ, nghĩa là gặp gỡ. Quay lại chữ 相遇 ở câu 2: giá như đừng gặp."
+ },
+ {
+  "line": 6,
+  "scene": 11,
+  "voiceFile": "voice/cau-06-canh-11.mp3",
+  "text": "Ngữ pháp. Câu giả định với 如果. Mẫu câu: 如果 + giả định, (就) + kết quả. 如果 mở đầu điều kiện/giả định. Trong bài, vế kết quả nằm ở câu 7: 如果当初没有相遇，如今我又怎么会… = giá như ban đầu không gặp, thì nay sao anh lại… Ví dụ: 如果明天下雨，我们就不去了。, nghĩa là Nếu mai mưa thì chúng ta không đi nữa.."
+ },
+ {
+  "line": 6,
+  "scene": 12,
+  "voiceFile": "voice/cau-06-canh-12.mp3",
+  "text": "Hình ảnh và văn hoá. Giả định 'giá như đừng gặp nhau' là nghịch lý của người đang đau: miệng nói vậy nhưng cả bài hát chứng minh gặp nhau là điều không thể quên."
+ },
+ {
+  "line": 6,
+  "scene": 13,
+  "voiceFile": "voice/cau-06-canh-13.mp3",
+  "text": "Đã học xong các từ của câu 6. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 7,
+  "scene": 1,
+  "voiceFile": "voice/cau-07-canh-01.mp3",
+  "text": "Câu 7. 如今我又怎么会为你泪湿了眼底, đọc là Rújīn wǒ yòu zěnme huì wèi nǐ lèi shī le yǎndǐ. Nghĩa là: Thì nay anh đâu có vì em mà nước mắt ướt đáy mắt. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 7,
+  "scene": 2,
+  "voiceFile": "voice/cau-07-canh-02.mp3",
+  "text": "如今, đọc là rújīn, Hán Việt là như kim. Đây là danh từ chỉ thời gian, nghĩa là ngày nay, bây giờ. Đối lập với 当初 (ban đầu) ở câu 6."
+ },
+ {
+  "line": 7,
+  "scene": 3,
+  "voiceFile": "voice/cau-07-canh-03.mp3",
+  "text": "我, đọc là wǒ, Hán Việt là ngã. Đây là đại từ, nghĩa là anh."
+ },
+ {
+  "line": 7,
+  "scene": 4,
+  "voiceFile": "voice/cau-07-canh-04.mp3",
+  "text": "又, đọc là yòu, Hán Việt là hựu. Đây là phó từ, nghĩa là lại, nữa. Ở đây 又 trong câu hỏi tu từ nhấn mạnh: lại sao có thể…"
+ },
+ {
+  "line": 7,
+  "scene": 5,
+  "voiceFile": "voice/cau-07-canh-05.mp3",
+  "text": "怎么会, đọc là zěnme huì, Hán Việt là chẩm ma hội. Đây là cụm hỏi tu từ, nghĩa là sao có thể, đâu có. 么 đọc nhẹ me. 怎么会…? = làm sao có thể…? (hỏi để khẳng định là không)."
+ },
+ {
+  "line": 7,
+  "scene": 6,
+  "voiceFile": "voice/cau-07-canh-06.mp3",
+  "text": "为你, đọc là wèi nǐ, Hán Việt là vị nhĩ. Đây là giới từ + đại từ, nghĩa là vì em. 为 đọc wèi khi nghĩa là 'vì, cho'."
+ },
+ {
+  "line": 7,
+  "scene": 7,
+  "voiceFile": "voice/cau-07-canh-07.mp3",
+  "text": "泪, đọc là lèi, Hán Việt là lệ. Đây là danh từ, nghĩa là nước mắt, lệ. 眼泪 (yǎnlèi) là từ đầy đủ."
+ },
+ {
+  "line": 7,
+  "scene": 8,
+  "voiceFile": "voice/cau-07-canh-08.mp3",
+  "text": "湿, đọc là shī, Hán Việt là thấp. Đây là tính từ/động từ, nghĩa là ướt, làm ướt. 泪湿了眼底 = nước mắt làm ướt đáy mắt."
+ },
+ {
+  "line": 7,
+  "scene": 9,
+  "voiceFile": "voice/cau-07-canh-09.mp3",
+  "text": "了, đọc là le, Hán Việt là liễu. Đây là trợ từ, nghĩa là rồi. Đọc nhẹ le."
+ },
+ {
+  "line": 7,
+  "scene": 10,
+  "voiceFile": "voice/cau-07-canh-10.mp3",
+  "text": "眼底, đọc là yǎndǐ, Hán Việt là nhãn để. Đây là danh từ, nghĩa là đáy mắt. 眼 = mắt, 底 = đáy: sâu trong mắt."
+ },
+ {
+  "line": 7,
+  "scene": 11,
+  "voiceFile": "voice/cau-07-canh-11.mp3",
+  "text": "Ngữ pháp. Câu hỏi tu từ 怎么会. Mẫu câu: 怎么会 + động từ?. 怎么会…? không phải hỏi thật mà để phủ định mạnh: 我又怎么会为你泪湿了眼底 = anh đâu có vì em mà rơi lệ (nhưng thực tế đang rơi lệ, nên càng đau). Ví dụ: 我怎么会忘记你呢？, nghĩa là Anh làm sao quên được em chứ?."
+ },
+ {
+  "line": 7,
+  "scene": 12,
+  "voiceFile": "voice/cau-07-canh-12.mp3",
+  "text": "Hình ảnh và văn hoá. 眼底 (đáy mắt) là hình ảnh thơ: nước mắt không trào ra ngoài mà ướt sâu trong mắt — khóc thầm. Cả câu 6–7 là một câu giả định dài bị cắt đôi theo nhịp hát."
+ },
+ {
+  "line": 7,
+  "scene": 13,
+  "voiceFile": "voice/cau-07-canh-13.mp3",
+  "text": "Đã học xong các từ của câu 7. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 8,
+  "scene": 1,
+  "voiceFile": "voice/cau-08-canh-01.mp3",
+  "text": "Câu 8. 我怨苍天不懂怜惜相爱不能在一起, đọc là Wǒ yuàn cāngtiān bù dǒng liánxī, xiāng'ài bù néng zài yìqǐ. Nghĩa là: Anh oán trời xanh không biết thương xót, yêu nhau mà chẳng thể ở bên nhau. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 8,
+  "scene": 2,
+  "voiceFile": "voice/cau-08-canh-02.mp3",
+  "text": "我, đọc là wǒ, Hán Việt là ngã. Đây là đại từ, nghĩa là anh."
+ },
+ {
+  "line": 8,
+  "scene": 3,
+  "voiceFile": "voice/cau-08-canh-03.mp3",
+  "text": "怨, đọc là yuàn, Hán Việt là oán. Đây là động từ, nghĩa là oán trách. Câu này 怨 không có 过: oán ngay lúc này, không phải 'từng oán'."
+ },
+ {
+  "line": 8,
+  "scene": 4,
+  "voiceFile": "voice/cau-08-canh-04.mp3",
+  "text": "苍天, đọc là cāngtiān, Hán Việt là thương thiên. Đây là danh từ, nghĩa là trời xanh, ông trời. 苍 = xanh thẫm; 苍天 là cách gọi trời trong thơ ca, trang trọng hơn 天."
+ },
+ {
+  "line": 8,
+  "scene": 5,
+  "voiceFile": "voice/cau-08-canh-05.mp3",
+  "text": "不懂, đọc là bù dǒng, Hán Việt là bất đổng. Đây là động từ phủ định, nghĩa là không hiểu, không biết. 不 đọc bù trước thanh 3 (dǒng)."
+ },
+ {
+  "line": 8,
+  "scene": 6,
+  "voiceFile": "voice/cau-08-canh-06.mp3",
+  "text": "怜惜, đọc là liánxī, Hán Việt là liên tích. Đây là động từ, nghĩa là thương xót, trân trọng. 怜 = thương, 惜 = tiếc/trân quý: thương mà giữ gìn."
+ },
+ {
+  "line": 8,
+  "scene": 7,
+  "voiceFile": "voice/cau-08-canh-07.mp3",
+  "text": "相爱, đọc là xiāng'ài, Hán Việt là tương ái. Đây là động từ, nghĩa là yêu nhau. 相 = lẫn nhau, 爱 = yêu."
+ },
+ {
+  "line": 8,
+  "scene": 8,
+  "voiceFile": "voice/cau-08-canh-08.mp3",
+  "text": "不能, đọc là bù néng, Hán Việt là bất năng. Đây là động từ năng nguyện phủ định, nghĩa là không thể. 不 đọc bù trước thanh 2 (néng)."
+ },
+ {
+  "line": 8,
+  "scene": 9,
+  "voiceFile": "voice/cau-08-canh-09.mp3",
+  "text": "在一起, đọc là zài yìqǐ, Hán Việt là tại nhất khởi. Đây là cụm động từ, nghĩa là ở bên nhau. 一 biến điệu yì trước thanh 3 (起 qǐ)."
+ },
+ {
+  "line": 8,
+  "scene": 10,
+  "voiceFile": "voice/cau-08-canh-10.mp3",
+  "text": "Ngữ pháp. Không thể với 不能. Mẫu câu: 不能 + động từ. 能 là 'có thể/có khả năng'; 不能 là 'không thể'. 相爱不能在一起 = yêu nhau mà không thể ở bên nhau — khả năng bị số phận chặn lại. Ví dụ: 对不起，我今天不能来。, nghĩa là Xin lỗi, hôm nay tôi không thể đến.."
+ },
+ {
+  "line": 8,
+  "scene": 11,
+  "voiceFile": "voice/cau-08-canh-11.mp3",
+  "text": "Hình ảnh và văn hoá. 苍天 (thương thiên) là 'ông trời' trong văn hoá Trung Hoa: nơi người ta kêu oan khi số phận bất công. Oán trời mà không oán người — mô-típ xuyên suốt bài."
+ },
+ {
+  "line": 8,
+  "scene": 12,
+  "voiceFile": "voice/cau-08-canh-12.mp3",
+  "text": "Đã học xong các từ của câu 8. Bây giờ nghe lại câu hát nhé."
+ },
+ {
+  "line": 9,
+  "scene": 1,
+  "voiceFile": "voice/cau-09-canh-01.mp3",
+  "text": "Câu 9. 偏偏要让相爱的两个人说要放弃, đọc là Piānpiān yào ràng xiāng'ài de liǎng ge rén shuō yào fàngqì. Nghĩa là: Lại cứ bắt hai người yêu nhau phải nói lời buông bỏ. Bây giờ mình học từng từ trong câu nhé."
+ },
+ {
+  "line": 9,
+  "scene": 2,
+  "voiceFile": "voice/cau-09-canh-02.mp3",
+  "text": "偏偏, đọc là piānpiān, Hán Việt là thiên thiên. Đây là phó từ, nghĩa là lại cứ, trớ trêu thay. Quay lại chữ 偏偏 ở câu 1: số phận cứ làm trái ý người."
+ },
+ {
+  "line": 9,
+  "scene": 3,
+  "voiceFile": "voice/cau-09-canh-03.mp3",
+  "text": "要, đọc là yào, Hán Việt là yếu. Đây là động từ năng nguyện, nghĩa là muốn, phải. 要让 = muốn/bắt phải để cho."
+ },
+ {
+  "line": 9,
+  "scene": 4,
+  "voiceFile": "voice/cau-09-canh-04.mp3",
+  "text": "让, đọc là ràng, Hán Việt là nhượng. Đây là động từ sai khiến, nghĩa là khiến, bắt, để cho. 让 + người + động từ = khiến ai làm gì."
+ },
+ {
+  "line": 9,
+  "scene": 5,
+  "voiceFile": "voice/cau-09-canh-05.mp3",
+  "text": "相爱, đọc là xiāng'ài, Hán Việt là tương ái. Đây là động từ, nghĩa là yêu nhau."
+ },
+ {
+  "line": 9,
+  "scene": 6,
+  "voiceFile": "voice/cau-09-canh-06.mp3",
+  "text": "的, đọc là de, Hán Việt là đích. Đây là trợ từ, nghĩa là của (nối định ngữ). Đọc nhẹ de. 相爱的两个人 = hai người yêu nhau."
+ },
+ {
+  "line": 9,
+  "scene": 7,
+  "voiceFile": "voice/cau-09-canh-07.mp3",
+  "text": "两个人, đọc là liǎng ge rén, Hán Việt là lưỡng cá nhân. Đây là số lượng từ + danh từ, nghĩa là hai người. 两 dùng thay 二 khi đếm; 个 đọc nhẹ ge."
+ },
+ {
+  "line": 9,
+  "scene": 8,
+  "voiceFile": "voice/cau-09-canh-08.mp3",
+  "text": "说, đọc là shuō, Hán Việt là thuyết. Đây là động từ, nghĩa là nói. 说要放弃 = nói rằng muốn buông bỏ."
+ },
+ {
+  "line": 9,
+  "scene": 9,
+  "voiceFile": "voice/cau-09-canh-09.mp3",
+  "text": "要, đọc là yào, Hán Việt là yếu. Đây là động từ năng nguyện, nghĩa là muốn."
+ },
+ {
+  "line": 9,
+  "scene": 10,
+  "voiceFile": "voice/cau-09-canh-10.mp3",
+  "text": "放弃, đọc là fàngqì, Hán Việt là phóng khí. Đây là động từ, nghĩa là buông bỏ, từ bỏ. 放 = thả ra, 弃 = bỏ đi: buông tay từ bỏ."
+ },
+ {
+  "line": 9,
+  "scene": 11,
+  "voiceFile": "voice/cau-09-canh-11.mp3",
+  "text": "Ngữ pháp. Câu sai khiến với 让. Mẫu câu: 让 + người + động từ. 让 dùng để nói khiến/bắt ai làm gì: 偏偏要让相爱的两个人说要放弃 = lại cứ bắt hai người yêu nhau phải nói lời buông bỏ. Chủ thể gây ra ở đây là số phận/trời. Ví dụ: 妈妈让我早点睡觉。, nghĩa là Mẹ bảo tôi đi ngủ sớm.."
+ },
+ {
+  "line": 9,
+  "scene": 12,
+  "voiceFile": "voice/cau-09-canh-12.mp3",
+  "text": "Hình ảnh và văn hoá. Bài hát khép lại không phải bằng chia tay mà bằng sự trớ trêu: hai người vẫn yêu nhau, chỉ bị số phận bắt phải buông. Vì vậy mới 'oán trời oán đất, không oán em'."
+ },
+ {
+  "line": 9,
+  "scene": 13,
+  "voiceFile": "voice/cau-09-canh-13.mp3",
+  "text": "Đã học xong các từ của câu 9. Bây giờ nghe lại câu hát nhé."
+ }
+]

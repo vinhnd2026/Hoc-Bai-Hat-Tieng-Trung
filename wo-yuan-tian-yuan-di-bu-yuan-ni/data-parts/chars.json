@@ -1,0 +1,812 @@
+{
+ "闭": {
+  "pinyin": "bì",
+  "hanviet": "bế",
+  "vi": "đóng, nhắm",
+  "radical": "门 — Môn (cửa)",
+  "decomp": "门 + 才",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: tay (才) khép cửa (门) lại — đóng, nhắm mắt.",
+  "traditional": "閉"
+ },
+ "上": {
+  "pinyin": "shàng",
+  "hanviet": "thượng",
+  "vi": "trên, lên",
+  "radical": "一 — Nhất",
+  "decomp": "一 + 丨 (chỉ phía trên)",
+  "type": "Chỉ sự",
+  "mnemonic": "Mẹo nhớ: nét sổ vươn lên trên vạch ngang — phía trên.",
+  "traditional": "上"
+ },
+ "眼": {
+  "pinyin": "yǎn",
+  "hanviet": "nhãn",
+  "vi": "mắt",
+  "radical": "目 — Mục (mắt)",
+  "decomp": "目 + 艮",
+  "type": "Hình thanh: 艮 (gèn) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: bộ mắt (目) là chính, phần còn lại gợi âm.",
+  "traditional": "眼"
+ },
+ "全": {
+  "pinyin": "quán",
+  "hanviet": "toàn",
+  "vi": "toàn bộ, tất cả",
+  "radical": "入 — Nhập (vào)",
+  "decomp": "人 + 王",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: người (人) đứng trên vua (王), đủ cả — toàn bộ.",
+  "traditional": "全"
+ },
+ "是": {
+  "pinyin": "shì",
+  "hanviet": "thị",
+  "vi": "là (都是: đều là); đúng",
+  "radical": "日 — Nhật (mặt trời, ngày)",
+  "decomp": "日 + 正",
+  "type": "Hội ý truyền thống: mặt trời (日) và ngay thẳng (正) là đúng, là sự thật; thận trọng.",
+  "mnemonic": "Dưới mặt trời (日), điều ngay thẳng (正) là đúng — 'là' như vậy.",
+  "traditional": "是"
+ },
+ "你": {
+  "pinyin": "nǐ",
+  "hanviet": "nhĩ",
+  "vi": "bạn, em",
+  "radical": "亻 — Nhân (người)",
+  "decomp": "亻 + 尔",
+  "type": "Hình thanh: 尔 (ěr) gợi âm xưa",
+  "mnemonic": "Mẹo nhớ: người (亻) đứng trước mặt mình — là bạn.",
+  "traditional": "你"
+ },
+ "回": {
+  "pinyin": "huí",
+  "hanviet": "hồi",
+  "vi": "trở về, qua lại (来来回回); lần",
+  "radical": "囗 — Vi (vây quanh)",
+  "decomp": "口 trong 囗",
+  "type": "Hội ý: vòng quanh rồi trở về chỗ cũ.",
+  "mnemonic": "Đi một vòng (囗) rồi quay về điểm đầu.",
+  "traditional": "回"
+ },
+ "忆": {
+  "pinyin": "yì",
+  "hanviet": "ức",
+  "vi": "nhớ, hồi ức",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 乙",
+  "type": "Hình thanh: 乙 (yǐ) gợi âm",
+  "mnemonic": "Mẹo nhớ: tim (忄) giữ lại điều đã qua — ký ức.",
+  "traditional": "憶"
+ },
+ "偏": {
+  "pinyin": "piān",
+  "hanviet": "thiên",
+  "vi": "lệch, lại cứ",
+  "radical": "亻 — Nhân (người)",
+  "decomp": "亻 + 扁",
+  "type": "Hình thanh: 扁 (biǎn) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: người (亻) đứng lệch một bên (扁) — cứ trái ý.",
+  "traditional": "偏"
+ },
+ "随": {
+  "pinyin": "suí",
+  "hanviet": "tùy",
+  "vi": "theo, đi theo",
+  "radical": "阝 — Phụ (gò đất)",
+  "decomp": "阝 + 辶 + 有 (biến dạng)",
+  "type": "Hội ý/hình thanh",
+  "mnemonic": "Mẹo nhớ: bước đi (辶) theo sau người phía trước.",
+  "traditional": "隨"
+ },
+ "风": {
+  "pinyin": "fēng",
+  "hanviet": "phong",
+  "vi": "gió",
+  "radical": "风 — Phong",
+  "decomp": "丿 + 𠂉 + 乂 + 丶",
+  "type": "Tượng hình",
+  "mnemonic": "Mẹo nhớ: vệt cong như luồng gió cuốn lá.",
+  "traditional": "風"
+ },
+ "起": {
+  "pinyin": "qǐ",
+  "hanviet": "khởi",
+  "vi": "dậy, bắt đầu, cùng nhau",
+  "radical": "走 — Tẩu (đi)",
+  "decomp": "走 + 己",
+  "type": "Hình thanh: 己 (jǐ) gợi âm",
+  "mnemonic": "Mẹo nhớ: đứng dậy (走) bắt đầu đi — khởi đầu.",
+  "traditional": "起"
+ },
+ "我": {
+  "decomp": "手 (dạng biến) + 戈",
+  "hanviet": "ngã",
+  "mnemonic": "Mẹo nhớ: tay cầm giáo (戈) tự vệ — chính là ta, ngã.",
+  "pinyin": "wǒ",
+  "radical": "戈 — Qua (giáo dài)",
+  "traditional": "我",
+  "type": "Tượng hình gốc là binh khí, mượn dùng để chỉ bản thân — tôi.",
+  "vi": "tôi, ta"
+ },
+ "们": {
+  "pinyin": "men",
+  "hanviet": "môn",
+  "vi": "(số nhiều người)",
+  "radical": "亻 — Nhân",
+  "decomp": "亻 + 门",
+  "type": "Hình thanh: 门 (mén) gợi âm",
+  "mnemonic": "Mẹo nhớ: nhiều người (亻) đứng ở cửa (门) — chúng ta, họ.",
+  "traditional": "們"
+ },
+ "用": {
+  "pinyin": "yòng",
+  "hanviet": "dụng",
+  "vi": "dùng, sử dụng",
+  "radical": "用 — Dụng",
+  "decomp": "丿 + 冂 + 丨",
+  "type": "Tượng hình",
+  "mnemonic": "Mẹo nhớ: khung đựng đồ có tay cầm — lấy ra dùng.",
+  "traditional": "用"
+ },
+ "了": {
+  "pinyin": "le",
+  "hanviet": "liễu",
+  "vi": "trợ từ chỉ hoàn thành (断了: đã đứt)",
+  "radical": "亅 — Quyết (móc)",
+  "decomp": "丿 + 亅",
+  "type": "Chữ cổ nghĩa kết thúc, xong xuôi; cấu tạo gốc không tách rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: nét móc khép lại — việc đã xong, đã đứt rồi.",
+  "traditional": "了"
+ },
+ "一": {
+  "pinyin": "yī",
+  "hanviet": "nhất",
+  "vi": "một (一辈子: cả một đời)",
+  "radical": "一 — Nhất (một)",
+  "decomp": "一 (chữ đơn)",
+  "type": "Chỉ sự: một vạch ngang chỉ số một.",
+  "mnemonic": "Một vạch ngang — số một.",
+  "traditional": "一"
+ },
+ "场": {
+  "pinyin": "chǎng",
+  "hanviet": "trường",
+  "vi": "cuộc, bãi, sân",
+  "radical": "土 — Thổ (đất)",
+  "decomp": "土 + 𠃓",
+  "type": "Hình thanh",
+  "mnemonic": "Mẹo nhớ: khoảng đất (土) trống làm sân — một cuộc, một trận.",
+  "traditional": "場"
+ },
+ "相": {
+  "pinyin": "xiāng",
+  "hanviet": "tương",
+  "vi": "lẫn nhau, cùng (相同: giống nhau); xem, tướng mạo",
+  "radical": "木 — Mộc (cây, gỗ)",
+  "decomp": "木 + 目",
+  "type": "Hội ý: mắt (目) nhìn cây (木) là xem xét, tướng mạo; nghĩa 'lẫn nhau' phát triển về sau.",
+  "mnemonic": "Mắt (目) nhìn cây (木) để xem — hai bên nhìn nhau là 'tương'.",
+  "traditional": "相"
+ },
+ "遇": {
+  "pinyin": "yù",
+  "hanviet": "ngộ",
+  "vi": "gặp gỡ",
+  "radical": "辶 — Sước (đi)",
+  "decomp": "禺 + 辶",
+  "type": "Hình thanh: 禺 (yú) gợi âm",
+  "mnemonic": "Mẹo nhớ: đi đường (辶) bất ngờ gặp người quen.",
+  "traditional": "遇"
+ },
+ "却": {
+  "pinyin": "què",
+  "hanviet": "khước",
+  "vi": "lại, nhưng lại",
+  "radical": "卩 — Tiết (đốt tre)",
+  "decomp": "去 + 卩",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: định đi (去) mà bị giữ lại (卩) — lại quay ngược.",
+  "traditional": "卻"
+ },
+ "换": {
+  "pinyin": "huàn",
+  "hanviet": "hoán",
+  "vi": "đổi, thay",
+  "radical": "扌 — Thủ (tay)",
+  "decomp": "扌 + 奂",
+  "type": "Hình thanh: 奂 (huàn) gợi âm",
+  "mnemonic": "Mẹo nhớ: tay (扌) đưa cái này lấy cái kia — trao đổi.",
+  "traditional": "換"
+ },
+ "生": {
+  "decomp": "生",
+  "hanviet": "sinh",
+  "mnemonic": "Mầm non vươn lên khỏi đất — sinh sôi, cuộc đời.",
+  "pinyin": "shēng",
+  "radical": "生 — Sinh (sinh ra)",
+  "traditional": "生",
+  "type": "Tượng hình: mầm cây nhú lên khỏi mặt đất.",
+  "vi": "sinh, đời (人生: đời người)"
+ },
+ "的": {
+  "pinyin": "de",
+  "hanviet": "đích",
+  "vi": "của (相同的血: dòng máu giống nhau)",
+  "radical": "白 — Bạch (trắng)",
+  "decomp": "白 + 勺",
+  "type": "Hình thanh: 勺 (sháo) gợi âm cổ, 白 gợi nghĩa sáng rõ; vai trò ngữ pháp 'của' là nghĩa phát triển.",
+  "mnemonic": "Mẹo nhớ: chữ 的 xuất hiện rất thường xuyên, gặp vài lần là thuộc.",
+  "traditional": "的"
+ },
+ "惦": {
+  "pinyin": "diàn",
+  "hanviet": "điếm",
+  "vi": "nhớ mong",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 店",
+  "type": "Hình thanh: 店 (diàn) gợi âm",
+  "mnemonic": "Mẹo nhớ: tim (忄) cứ nhớ về quán quen (店) — nhớ mong.",
+  "traditional": "惦"
+ },
+ "记": {
+  "pinyin": "jì",
+  "hanviet": "ký",
+  "vi": "ghi nhớ, nhớ",
+  "radical": "讠 — Ngôn (lời nói)",
+  "decomp": "讠 + 己",
+  "type": "Hình thanh: 己 (jǐ) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: lời (讠) ghi cho chính mình (己) — ghi nhớ.",
+  "traditional": "記"
+ },
+ "就": {
+  "pinyin": "jiù",
+  "hanviet": "tựu",
+  "vi": "chính là, ngay, thì",
+  "radical": "尢 — Uông (yếu)",
+  "decomp": "京 + 尤",
+  "type": "Hình thanh",
+  "mnemonic": "Mẹo nhớ: đến kinh đô (京) ngay, không chần chừ.",
+  "traditional": "就"
+ },
+ "像": {
+  "pinyin": "xiàng",
+  "hanviet": "tượng",
+  "vi": "giống như, hình tượng",
+  "radical": "亻 — Nhân (người)",
+  "decomp": "亻 + 象",
+  "type": "Hình thanh: 象 (xiàng) gợi âm",
+  "mnemonic": "Mẹo nhớ: người (亻) giống hình con voi (象) trong tranh — giống như.",
+  "traditional": "像"
+ },
+ "窗": {
+  "pinyin": "chuāng",
+  "hanviet": "song",
+  "vi": "cửa sổ",
+  "radical": "穴 — Huyệt (hang)",
+  "decomp": "穴 + 囱",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: lỗ (穴) trên tường cho khói sáng qua — cửa sổ.",
+  "traditional": "窗"
+ },
+ "外": {
+  "pinyin": "wài",
+  "hanviet": "ngoại",
+  "vi": "ngoài, bên ngoài",
+  "radical": "夕 — Tịch (buổi tối)",
+  "decomp": "夕 + 卜",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: tối (夕) phải bói (卜) ngoài trời — bên ngoài.",
+  "traditional": "外"
+ },
+ "雨": {
+  "pinyin": "yǔ",
+  "hanviet": "vũ",
+  "vi": "mưa",
+  "radical": "雨 — Vũ",
+  "decomp": "一 + 冂 + 丶丶丶丶 (giọt mưa rơi)",
+  "type": "Tượng hình",
+  "mnemonic": "Mẹo nhớ: mây trên trời, bốn giọt mưa rơi xuống.",
+  "traditional": "雨"
+ },
+ "滴": {
+  "pinyin": "dī",
+  "hanviet": "trích",
+  "vi": "giọt, nhỏ giọt",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 啇",
+  "type": "Hình thanh: 啇 (dī) gợi âm",
+  "mnemonic": "Mẹo nhớ: nước (氵) rơi từng giọt.",
+  "traditional": "滴"
+ },
+ "点": {
+  "pinyin": "diǎn",
+  "hanviet": "điểm",
+  "vi": "điểm, hạt nhỏ",
+  "radical": "灬 — Hỏa (lửa, bốn chấm)",
+  "decomp": "占 + 灬",
+  "type": "Hình thanh: 占 (zhān) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: một chấm nhỏ như đốm lửa (灬).",
+  "traditional": "點"
+ },
+ "落": {
+  "pinyin": "luò",
+  "hanviet": "lạc",
+  "vi": "rơi, rớt",
+  "radical": "艹 — Thảo (cỏ)",
+  "decomp": "艹 + 洛",
+  "type": "Hình thanh: 洛 (luò) gợi âm",
+  "mnemonic": "Mẹo nhớ: lá cỏ (艹) rơi xuống nước.",
+  "traditional": "落"
+ },
+ "心": {
+  "decomp": "心",
+  "hanviet": "tâm",
+  "mnemonic": "Nét cong và ba chấm như quả tim đang đập.",
+  "pinyin": "xīn",
+  "radical": "心 — Tâm (tim)",
+  "traditional": "心",
+  "type": "Tượng hình: hình quả tim với các mạch máu.",
+  "vi": "tim, lòng (心头: trong lòng)"
+ },
+ "里": {
+  "pinyin": "lǐ",
+  "hanviet": "lý",
+  "vi": "trong, làng, dặm",
+  "radical": "里 — Lý",
+  "decomp": "田 + 土",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: ruộng (田) trên đất (土) là làng; ở trong làng.",
+  "traditional": "里"
+ },
+ "怨": {
+  "pinyin": "yuàn",
+  "hanviet": "oán",
+  "vi": "oán hận (恩怨: ân oán)",
+  "radical": "心 — Tâm (tim)",
+  "decomp": "宛 + 心",
+  "type": "Hình thanh: 宛 (wǎn) gợi âm, 心 gợi nghĩa tình cảm.",
+  "mnemonic": "Mẹo nhớ: lòng (心) quặn lại vì oán hận không nói ra.",
+  "traditional": "怨"
+ },
+ "过": {
+  "pinyin": "guò",
+  "hanviet": "quá",
+  "vi": "qua, đã từng (guo)",
+  "radical": "辶 — Sước (đi)",
+  "decomp": "寸 + 辶",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: bước đi (辶) qua từng tấc (寸) — đã đi qua, đã từng.",
+  "traditional": "過"
+ },
+ "天": {
+  "pinyin": "tiān",
+  "hanviet": "thiên",
+  "vi": "trời, ngày",
+  "radical": "大 — Đại (lớn)",
+  "decomp": "一 + 大",
+  "type": "Chỉ sự",
+  "mnemonic": "Mẹo nhớ: vạch ngang trên đầu người lớn (大) — bầu trời.",
+  "traditional": "天"
+ },
+ "地": {
+  "pinyin": "dì",
+  "hanviet": "địa",
+  "vi": "đất, vùng; trợ từ (de)",
+  "radical": "土 — Thổ",
+  "decomp": "土 + 也",
+  "type": "Hình thanh: 也 (yě) gợi âm xưa",
+  "mnemonic": "Mẹo nhớ: đất (土) dưới chân. Đọc de khi làm trợ từ trạng ngữ.",
+  "traditional": "地"
+ },
+ "从": {
+  "pinyin": "cóng",
+  "hanviet": "tòng",
+  "vi": "từ, theo",
+  "radical": "人 — Nhân",
+  "decomp": "人 + 人",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: người này theo sau người kia — từ đó mà đi.",
+  "traditional": "從"
+ },
+ "来": {
+  "pinyin": "lái",
+  "hanviet": "lai",
+  "vi": "đến (谁来陪: ai đến bầu bạn)",
+  "radical": "木 — Mộc (cây, gỗ)",
+  "decomp": "一 + 米 biến thể",
+  "type": "Tượng hình gốc cây lúa mì, mượn nghĩa 'đến'; dạng hiện tại đã biến đổi, thận trọng.",
+  "mnemonic": "Mẹo nhớ: lúa chín thì người lại đến.",
+  "traditional": "來"
+ },
+ "不": {
+  "pinyin": "bù (biến điệu bú trước thanh 4)",
+  "hanviet": "bất",
+  "vi": "không",
+  "radical": "一 — Nhất (một)",
+  "decomp": "不 (chữ đơn)",
+  "type": "Chữ đơn cổ, cấu tạo gốc không tách rõ thành phần; thận trọng, không gán nguồn gốc chắc chắn.",
+  "mnemonic": "Mẹo nhớ: một vạch ngang chặn ở trên như tấm biển 'không được qua'.",
+  "traditional": "不"
+ },
+ "曾": {
+  "pinyin": "céng",
+  "hanviet": "tằng",
+  "vi": "đã từng",
+  "radical": "曰 — Viết (nói)",
+  "decomp": "丷 + 囗 + 日 (biến dạng)",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: chuyện cũ kể lại (曰) — đã từng xảy ra.",
+  "traditional": "曾"
+ },
+ "只": {
+  "pinyin": "zhǐ",
+  "hanviet": "chỉ",
+  "vi": "chỉ, duy nhất",
+  "radical": "口 — Khẩu (miệng)",
+  "decomp": "口 + 丷",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: một miệng (口) nói một điều duy nhất — chỉ.",
+  "traditional": "只"
+ },
+ "恨": {
+  "pinyin": "hèn",
+  "hanviet": "hận",
+  "vi": "hận, tiếc hận",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 艮",
+  "type": "Hình thanh: 艮 (gèn) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: tim (忄) cứng lại (艮) vì tiếc hận.",
+  "traditional": "恨"
+ },
+ "遗": {
+  "pinyin": "yí",
+  "hanviet": "di",
+  "vi": "để lại, sót lại",
+  "radical": "辶 — Sước (đi)",
+  "decomp": "贵 + 辶",
+  "type": "Hình thanh: 贵 (guì) gợi âm gần xưa",
+  "mnemonic": "Mẹo nhớ: đi (辶) rồi để sót lại vật quý (贵).",
+  "traditional": "遺"
+ },
+ "憾": {
+  "pinyin": "hàn",
+  "hanviet": "hám",
+  "vi": "tiếc nuối",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 感",
+  "type": "Hình thanh: 感 (gǎn) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: tim (忄) đầy cảm xúc (感) tiếc nuối.",
+  "traditional": "憾"
+ },
+ "成": {
+  "pinyin": "chéng",
+  "hanviet": "thành",
+  "vi": "thành, trở thành",
+  "radical": "戈 — Qua (giáo mác)",
+  "decomp": "丿 + 𠂉 + 戈",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: cầm giáo (戈) giữ thành — việc đã thành.",
+  "traditional": "成"
+ },
+ "结": {
+  "pinyin": "jié",
+  "hanviet": "kết",
+  "vi": "kết, buộc",
+  "radical": "纟 — Mịch (sợi tơ)",
+  "decomp": "纟 + 吉",
+  "type": "Hình thanh: 吉 (jí) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: sợi tơ (纟) buộc nút lại — kết.",
+  "traditional": "結"
+ },
+ "局": {
+  "pinyin": "jú",
+  "hanviet": "cục",
+  "vi": "cục diện, ván",
+  "radical": "尸 — Thi",
+  "decomp": "尸 + 句",
+  "type": "Hình thanh: 句 (jù) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: thế cờ đã bày xong — cục diện, kết cục.",
+  "traditional": "局"
+ },
+ "如": {
+  "pinyin": "rú",
+  "hanviet": "như",
+  "vi": "như, nếu như",
+  "radical": "女 — Nữ (con gái)",
+  "decomp": "女 + 口",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: lời (口) của người con gái (女) thuận theo — như.",
+  "traditional": "如"
+ },
+ "果": {
+  "pinyin": "guǒ",
+  "hanviet": "quả",
+  "vi": "quả, kết quả",
+  "radical": "木 — Mộc (cây)",
+  "decomp": "日 + 木",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: mặt trời (日) trên cây (木) kết thành quả.",
+  "traditional": "果"
+ },
+ "当": {
+  "pinyin": "dāng",
+  "hanviet": "đương",
+  "vi": "nên, đáng (当然: đương nhiên); đảm đương",
+  "radical": "⺌ — Tiểu đầu (đầu chữ tiểu)",
+  "decomp": "⺌ + 彐",
+  "type": "Giản thể rút gọn của 當; thành phần hiện tại không gợi nghĩa/âm rõ, thận trọng.",
+  "mnemonic": "Mẹo nhớ: việc đương nhiên thì cứ đảm đương mà làm.",
+  "traditional": "當"
+ },
+ "初": {
+  "pinyin": "chū",
+  "hanviet": "sơ",
+  "vi": "ban đầu, đầu tiên",
+  "radical": "衤 — Y (áo)",
+  "decomp": "衤 + 刀",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: dao (刀) cắt vải (衤) lúc bắt đầu may — ban đầu.",
+  "traditional": "初"
+ },
+ "没": {
+  "pinyin": "méi",
+  "hanviet": "một",
+  "vi": "không có, chưa",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 殳",
+  "type": "Hình thanh",
+  "mnemonic": "Mẹo nhớ: chìm xuống nước (氵) mất hút — không còn, không có.",
+  "traditional": "沒"
+ },
+ "有": {
+  "pinyin": "yǒu",
+  "hanviet": "hữu",
+  "vi": "có",
+  "radical": "月 — Nguyệt (trăng/thịt)",
+  "decomp": "𠂉 + 月",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: tay cầm miếng thịt (月) — có của, có.",
+  "traditional": "有"
+ },
+ "今": {
+  "pinyin": "jīn",
+  "hanviet": "kim",
+  "vi": "nay, hiện nay",
+  "radical": "人 — Nhân (người)",
+  "decomp": "人 + 一 + 𠃌",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: người (人) ở thời điểm này — hôm nay, nay.",
+  "traditional": "今"
+ },
+ "又": {
+  "pinyin": "yòu",
+  "hanviet": "hựu",
+  "vi": "lại, vừa (漫漫又长远: dài lại xa)",
+  "radical": "又 — Hựu (tay phải)",
+  "decomp": "又 (chữ đơn)",
+  "type": "Tượng hình: bàn tay phải với hai ngón.",
+  "mnemonic": "Mẹo nhớ: bàn tay đưa ra lại lần nữa — 'lại, nữa'.",
+  "traditional": "又"
+ },
+ "怎": {
+  "pinyin": "zěn",
+  "hanviet": "chẩm",
+  "vi": "sao, thế nào",
+  "radical": "心 — Tâm (tim)",
+  "decomp": "乍 + 心",
+  "type": "Hình thanh: 乍 (zhà) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: tim (心) chợt (乍) hỏi: sao lại thế?",
+  "traditional": "怎"
+ },
+ "么": {
+  "pinyin": "me",
+  "hanviet": "ma",
+  "vi": "gì (trong 怎么/什么)",
+  "radical": "丿 — Phiệt",
+  "decomp": "丿 + 厶",
+  "type": "Tượng hình",
+  "mnemonic": "Mẹo nhớ: nét cong nhỏ đọc nhẹ me, đi kèm chữ khác mới có nghĩa.",
+  "traditional": "麼"
+ },
+ "会": {
+  "pinyin": "huì",
+  "hanviet": "hội",
+  "vi": "sẽ, có thể, họp",
+  "radical": "人 — Nhân (người)",
+  "decomp": "人 + 云",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: người (人) tụ lại như mây (云) — họp, rồi sẽ.",
+  "traditional": "會"
+ },
+ "为": {
+  "pinyin": "wèi",
+  "hanviet": "vị",
+  "vi": "vì, cho (wéi: làm)",
+  "radical": "丶 — Chủ",
+  "decomp": "丶 + 丿 + 𠃌 + 丶",
+  "type": "Tượng hình",
+  "mnemonic": "Mẹo nhớ: tay dắt voi làm việc — vì ai đó mà làm.",
+  "traditional": "為"
+ },
+ "泪": {
+  "pinyin": "lèi",
+  "hanviet": "lệ",
+  "vi": "nước mắt",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 目",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: nước (氵) chảy ra từ mắt (目) — nước mắt.",
+  "traditional": "淚"
+ },
+ "湿": {
+  "pinyin": "shī",
+  "hanviet": "thấp",
+  "vi": "ướt",
+  "radical": "氵 — Thủy (nước)",
+  "decomp": "氵 + 显",
+  "type": "Hình thanh",
+  "mnemonic": "Mẹo nhớ: nước (氵) thấm rõ (显) ra ngoài — ướt.",
+  "traditional": "濕"
+ },
+ "底": {
+  "pinyin": "dǐ",
+  "hanviet": "để",
+  "vi": "đáy, bên dưới",
+  "radical": "广 — Nghiễm (mái nhà)",
+  "decomp": "广 + 氐",
+  "type": "Hình thanh: 氐 (dī) gợi âm",
+  "mnemonic": "Mẹo nhớ: phần thấp nhất dưới mái nhà (广) — đáy.",
+  "traditional": "底"
+ },
+ "苍": {
+  "pinyin": "cāng",
+  "hanviet": "thương",
+  "vi": "xanh thẫm",
+  "radical": "艹 — Thảo (cỏ)",
+  "decomp": "艹 + 仓",
+  "type": "Hình thanh: 仓 (cāng) gợi âm",
+  "mnemonic": "Mẹo nhớ: cỏ (艹) xanh thẫm như trời xa — thương thiên.",
+  "traditional": "蒼"
+ },
+ "懂": {
+  "pinyin": "dǒng",
+  "hanviet": "đổng",
+  "vi": "hiểu, biết",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 董",
+  "type": "Hình thanh: 董 (dǒng) gợi âm",
+  "mnemonic": "Mẹo nhớ: tim (忄) sáng ra — hiểu.",
+  "traditional": "懂"
+ },
+ "怜": {
+  "pinyin": "lián",
+  "hanviet": "liên",
+  "vi": "thương xót",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 令",
+  "type": "Hình thanh: 令 (lìng) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: tim (忄) mềm lại — thương xót.",
+  "traditional": "憐"
+ },
+ "惜": {
+  "pinyin": "xī",
+  "hanviet": "tích",
+  "vi": "tiếc, trân trọng",
+  "radical": "忄 — Tâm (tim)",
+  "decomp": "忄 + 昔",
+  "type": "Hình thanh: 昔 (xī) gợi âm",
+  "mnemonic": "Mẹo nhớ: tim (忄) nhớ ngày xưa (昔) mà tiếc, trân trọng.",
+  "traditional": "惜"
+ },
+ "爱": {
+  "decomp": "爫 + 冖 + 友",
+  "hanviet": "ái",
+  "mnemonic": "Mẹo nhớ: tay dang ra che chở cho người bạn — đó là yêu.",
+  "pinyin": "ài",
+  "radical": "爫 — Trảo (móng vuốt, bàn tay)",
+  "traditional": "愛",
+  "type": "Hội ý theo dạng giản thể hiện tại: bàn tay (爫) che chở (冖) người bạn (友); chữ phồn thể 愛 còn có 心 (tim) ở giữa.",
+  "vi": "yêu, thương"
+ },
+ "能": {
+  "pinyin": "néng",
+  "hanviet": "năng",
+  "vi": "có thể",
+  "radical": "肉 — Nhục (thịt)",
+  "decomp": "厶 + 月 + 匕 + 匕",
+  "type": "Tượng hình (con gấu xưa)",
+  "mnemonic": "Mẹo nhớ: con gấu khoẻ mạnh — có khả năng làm được.",
+  "traditional": "能"
+ },
+ "在": {
+  "pinyin": "zài",
+  "hanviet": "tại",
+  "vi": "ở, tại, đang",
+  "radical": "土 — Thổ (đất)",
+  "decomp": "𠂉 + 丨 + 土",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: mầm cây cắm trên đất (土) — đang ở đó.",
+  "traditional": "在"
+ },
+ "要": {
+  "pinyin": "yào",
+  "hanviet": "yếu",
+  "vi": "muốn, phải, cần",
+  "radical": "覀 — Tây (biến dạng)",
+  "decomp": "覀 + 女",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: hai tay giữ chặt điều mình muốn.",
+  "traditional": "要"
+ },
+ "让": {
+  "pinyin": "ràng",
+  "hanviet": "nhượng",
+  "vi": "khiến, để cho, nhường",
+  "radical": "讠 — Ngôn (lời nói)",
+  "decomp": "讠 + 上",
+  "type": "Hình thanh: 上 (shàng) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: nói (讠) nhường người khác lên trước (上) — để cho, khiến.",
+  "traditional": "讓"
+ },
+ "两": {
+  "pinyin": "liǎng",
+  "hanviet": "lưỡng",
+  "vi": "hai (đếm)",
+  "radical": "一 — Nhất",
+  "decomp": "一 + 冂 + 人人",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: hai người (人人) dưới một mái — hai.",
+  "traditional": "兩"
+ },
+ "个": {
+  "decomp": "人 + 丨",
+  "hanviet": "cá",
+  "mnemonic": "Mẹo nhớ: một người (人) đứng thẳng một mình — đếm từng cái, từng người một.",
+  "pinyin": "gè (trong 哪个/几个/来个 đọc nhẹ ge)",
+  "radical": "丨 — Cổn (nét sổ)",
+  "traditional": "個",
+  "type": "Tượng hình giản hóa: hình một vật dựng đứng; nay dùng làm lượng từ chung.",
+  "vi": "cái, người (lượng từ phổ biến nhất)"
+ },
+ "人": {
+  "pinyin": "rén",
+  "hanviet": "nhân",
+  "vi": "người (人间: nhân gian, cõi người)",
+  "radical": "人 — Nhân (người)",
+  "decomp": "人 (chữ đơn)",
+  "type": "Tượng hình: hai nét như người đứng dang chân.",
+  "mnemonic": "Hình người đứng hai chân — chính là 'người'.",
+  "traditional": "人"
+ },
+ "说": {
+  "pinyin": "shuō",
+  "hanviet": "thuyết",
+  "vi": "nói",
+  "radical": "讠 — Ngôn (lời nói)",
+  "decomp": "讠 + 兑",
+  "type": "Hình thanh: 兑 (duì) gợi âm gần",
+  "mnemonic": "Mẹo nhớ: miệng nói (讠) thành lời.",
+  "traditional": "說"
+ },
+ "放": {
+  "decomp": "方 + 攵",
+  "hanviet": "phóng",
+  "mnemonic": "Tay đặt vật xuống, buông ra — phóng, để; 方 gợi âm fàng.",
+  "pinyin": "fàng",
+  "radical": "攵 — Phốc (đánh, gõ)",
+  "traditional": "放",
+  "type": "Hình thanh: 攵 gợi nghĩa động tác tay, 方 (fāng) gợi âm.",
+  "vi": "đặt, để; thả (放在心头: để trong lòng)"
+ },
+ "弃": {
+  "pinyin": "qì",
+  "hanviet": "khí",
+  "vi": "bỏ, từ bỏ",
+  "radical": "廾 — Củng (hai tay)",
+  "decomp": "丶 + 𠂉 + 廾 (biến dạng)",
+  "type": "Hội ý",
+  "mnemonic": "Mẹo nhớ: hai tay (廾) buông vật xuống — từ bỏ.",
+  "traditional": "棄"
+ }
+}

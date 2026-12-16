@@ -1,0 +1,774 @@
+[
+ {
+  "id": 1,
+  "zh": "闭上眼全是你回忆偏偏随风起",
+  "pinyin": "Bì shàng yǎn quán shì nǐ, huíyì piānpiān suí fēng qǐ",
+  "hanviet": "bế thượng nhãn toàn thị nhĩ hồi ức thiên thiên tùy phong khởi",
+  "vi": "Nhắm mắt lại, tất cả đều là em; ký ức lại cứ theo gió ùa về",
+  "literal": "Khép mắt lên, toàn bộ là em; hồi ức lại cứ theo gió mà nổi lên",
+  "vocab": [
+   {
+    "zh": "闭上",
+    "pinyin": "bì shàng",
+    "hanviet": "bế thượng",
+    "pos": "động từ",
+    "vi": "nhắm lại, khép lại",
+    "note": "闭 = đóng, 上 sau động từ chỉ khép kín hoàn toàn: 闭上眼 = nhắm mắt lại."
+   },
+   {
+    "zh": "眼",
+    "pinyin": "yǎn",
+    "hanviet": "nhãn",
+    "pos": "danh từ",
+    "vi": "mắt",
+    "note": "眼睛 (yǎnjing) là từ đầy đủ; trong thơ ca dùng một chữ 眼."
+   },
+   {
+    "zh": "全",
+    "pinyin": "quán",
+    "hanviet": "toàn",
+    "pos": "phó từ",
+    "vi": "toàn bộ, tất cả đều",
+    "note": "全是你 = tất cả đều là em, không còn chỗ cho điều gì khác."
+   },
+   {
+    "zh": "是",
+    "pinyin": "shì",
+    "hanviet": "thị",
+    "pos": "động từ",
+    "vi": "là",
+    "note": ""
+   },
+   {
+    "zh": "你",
+    "pinyin": "nǐ",
+    "hanviet": "nhĩ",
+    "pos": "đại từ",
+    "vi": "em",
+    "note": "Trong bài hát tình ca dịch là 'em'."
+   },
+   {
+    "zh": "回忆",
+    "pinyin": "huíyì",
+    "hanviet": "hồi ức",
+    "pos": "danh từ/động từ",
+    "vi": "ký ức, hồi ức",
+    "note": "回 = quay về, 忆 = nhớ: nhớ quay về chuyện cũ."
+   },
+   {
+    "zh": "偏偏",
+    "pinyin": "piānpiān",
+    "hanviet": "thiên thiên",
+    "pos": "phó từ",
+    "vi": "lại cứ, trớ trêu thay",
+    "note": "Chỉ việc xảy ra trái ý muốn: càng muốn quên, ký ức lại cứ đến."
+   },
+   {
+    "zh": "随",
+    "pinyin": "suí",
+    "hanviet": "tùy",
+    "pos": "giới từ/động từ",
+    "vi": "theo, đi theo",
+    "note": "随风 = theo gió."
+   },
+   {
+    "zh": "风",
+    "pinyin": "fēng",
+    "hanviet": "phong",
+    "pos": "danh từ",
+    "vi": "gió",
+    "note": ""
+   },
+   {
+    "zh": "起",
+    "pinyin": "qǐ",
+    "hanviet": "khởi",
+    "pos": "động từ",
+    "vi": "nổi lên, dâng lên",
+    "note": "风起 = gió nổi; ở đây ký ức 'nổi lên' theo gió."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Bổ ngữ kết quả 上 sau động từ",
+    "pattern": "Động từ + 上 (+ tân ngữ)",
+    "explain": "上 đặt sau động từ chỉ hành động khép/đóng lại hoàn toàn: 闭上眼 (nhắm mắt lại), 关上门 (đóng cửa lại), 合上书 (gập sách lại).",
+    "exampleZh": "请闭上眼睛，听我说。",
+    "exampleVi": "Hãy nhắm mắt lại, nghe anh nói."
+   }
+  ],
+  "culture": "Mở đầu bằng hình ảnh nhắm mắt: không nhìn thấy nữa mà người ấy vẫn hiện đầy trong tâm trí. Gió (风) trong thơ ca Trung Hoa thường mang theo ký ức và nỗi nhớ."
+ },
+ {
+  "id": 2,
+  "zh": "我们用了一场相遇却换一生的惦记",
+  "pinyin": "Wǒmen yòng le yì chǎng xiāngyù, què huàn yìshēng de diànjì",
+  "hanviet": "ngã môn dụng liễu nhất trường tương ngộ khước hoán nhất sinh đích điếm ký",
+  "vi": "Ta dùng một lần gặp gỡ, đổi lấy nỗi nhớ thương cả một đời",
+  "literal": "Chúng ta dùng một cuộc gặp gỡ, lại đổi lấy sự nhớ thương của cả đời",
+  "vocab": [
+   {
+    "zh": "我们",
+    "pinyin": "wǒmen",
+    "hanviet": "ngã môn",
+    "pos": "đại từ",
+    "vi": "chúng ta, hai ta",
+    "note": "们 (men, đọc nhẹ) là hậu tố số nhiều."
+   },
+   {
+    "zh": "用",
+    "pinyin": "yòng",
+    "hanviet": "dụng",
+    "pos": "động từ",
+    "vi": "dùng, lấy",
+    "note": "Ở đây 用...换... = dùng cái này đổi lấy cái kia."
+   },
+   {
+    "zh": "了",
+    "pinyin": "le",
+    "hanviet": "liễu",
+    "pos": "trợ từ",
+    "vi": "rồi (đã)",
+    "note": "Đọc nhẹ le."
+   },
+   {
+    "zh": "一场",
+    "pinyin": "yì chǎng",
+    "hanviet": "nhất trường",
+    "pos": "số lượng từ",
+    "vi": "một cuộc, một lần",
+    "note": "场 là lượng từ cho sự việc/cuộc gặp; 一 biến điệu thành yì trước thanh 3."
+   },
+   {
+    "zh": "相遇",
+    "pinyin": "xiāngyù",
+    "hanviet": "tương ngộ",
+    "pos": "động từ/danh từ",
+    "vi": "gặp gỡ, cuộc gặp",
+    "note": "相 = lẫn nhau, 遇 = gặp: hai người gặp nhau."
+   },
+   {
+    "zh": "却",
+    "pinyin": "què",
+    "hanviet": "khước",
+    "pos": "phó từ",
+    "vi": "lại, nhưng lại",
+    "note": "Chỉ kết quả trái ngược, bất ngờ: chỉ một lần gặp mà hệ quả cả đời."
+   },
+   {
+    "zh": "换",
+    "pinyin": "huàn",
+    "hanviet": "hoán",
+    "pos": "động từ",
+    "vi": "đổi, đổi lấy",
+    "note": ""
+   },
+   {
+    "zh": "一生",
+    "pinyin": "yìshēng",
+    "hanviet": "nhất sinh",
+    "pos": "danh từ",
+    "vi": "cả đời, một đời",
+    "note": "一 biến điệu yì trước thanh 1 (生 shēng)."
+   },
+   {
+    "zh": "的",
+    "pinyin": "de",
+    "hanviet": "đích",
+    "pos": "trợ từ",
+    "vi": "của",
+    "note": "Đọc nhẹ de."
+   },
+   {
+    "zh": "惦记",
+    "pinyin": "diànjì",
+    "hanviet": "điếm ký",
+    "pos": "động từ/danh từ",
+    "vi": "nhớ thương, canh cánh trong lòng",
+    "note": "惦 = nhớ mong, 记 = ghi nhớ: luôn nghĩ đến ai đó không nguôi."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Dùng cái này đổi lấy cái kia: 用…换…",
+    "pattern": "用 + A + 换 + B",
+    "explain": "用 A 换 B = dùng A để đổi lấy B. Trong câu: 用了一场相遇却换一生的惦记 — lấy một lần gặp đổi lấy nỗi nhớ cả đời, cái giá quá đắt nên mới đau.",
+    "exampleZh": "他用一本书换了一张票。",
+    "exampleVi": "Anh ấy dùng một cuốn sách đổi lấy một tấm vé."
+   }
+  ],
+  "culture": "惦记 là nỗi nhớ âm thầm, canh cánh: không ồn ào như 想念 mà day dứt kéo dài. Đối lập 'một lần gặp' (一场) với 'cả đời' (一生) là trục cảm xúc của cả bài."
+ },
+ {
+  "id": 3,
+  "zh": "你就像是窗外雨",
+  "pinyin": "Nǐ jiù xiàng shì chuāngwài yǔ",
+  "hanviet": "nhĩ tựu tượng thị song ngoại vũ",
+  "vi": "Em giống như cơn mưa ngoài cửa sổ",
+  "literal": "Em chính là giống như mưa ngoài cửa sổ",
+  "vocab": [
+   {
+    "zh": "你",
+    "pinyin": "nǐ",
+    "hanviet": "nhĩ",
+    "pos": "đại từ",
+    "vi": "em",
+    "note": ""
+   },
+   {
+    "zh": "就",
+    "pinyin": "jiù",
+    "hanviet": "tựu",
+    "pos": "phó từ",
+    "vi": "chính, đúng là",
+    "note": "就 nhấn mạnh: đúng là như vậy."
+   },
+   {
+    "zh": "像",
+    "pinyin": "xiàng",
+    "hanviet": "tượng",
+    "pos": "động từ",
+    "vi": "giống như",
+    "note": "就像是 = giống hệt như là."
+   },
+   {
+    "zh": "是",
+    "pinyin": "shì",
+    "hanviet": "thị",
+    "pos": "động từ",
+    "vi": "là",
+    "note": ""
+   },
+   {
+    "zh": "窗外",
+    "pinyin": "chuāngwài",
+    "hanviet": "song ngoại",
+    "pos": "danh từ chỉ nơi chốn",
+    "vi": "ngoài cửa sổ",
+    "note": "窗 = cửa sổ, 外 = ngoài."
+   },
+   {
+    "zh": "雨",
+    "pinyin": "yǔ",
+    "hanviet": "vũ",
+    "pos": "danh từ",
+    "vi": "mưa",
+    "note": ""
+   }
+  ],
+  "grammar": [
+   {
+    "title": "So sánh với 像",
+    "pattern": "A + 就像(是) + B",
+    "explain": "像 là 'giống như'; thêm 就 và 是 thành 就像是 nhấn mạnh sự giống nhau: 你就像是窗外雨 = em giống hệt cơn mưa ngoài cửa sổ.",
+    "exampleZh": "她笑起来就像是花开了一样。",
+    "exampleVi": "Cô ấy cười lên giống như hoa nở vậy."
+   }
+  ],
+  "culture": "Mưa ngoài cửa sổ: ở rất gần, nhìn thấy, nghe thấy, nhưng ngăn cách bởi khung cửa — chạm không tới. Hình ảnh này nối thẳng sang câu 4: mưa rơi từng giọt vào lòng."
+ },
+ {
+  "id": 4,
+  "zh": "滴滴点点落心里",
+  "pinyin": "Dīdī diǎndiǎn luò xīnlǐ",
+  "hanviet": "trích trích điểm điểm lạc tâm lý",
+  "vi": "Từng giọt, từng giọt rơi vào trong tim",
+  "literal": "Từng giọt từng điểm rơi vào trong lòng",
+  "vocab": [
+   {
+    "zh": "滴滴",
+    "pinyin": "dīdī",
+    "hanviet": "trích trích",
+    "pos": "tượng thanh/từ láy",
+    "vi": "từng giọt (tiếng mưa rơi)",
+    "note": "滴 là giọt nước; láy lại 滴滴 chỉ giọt nối giọt."
+   },
+   {
+    "zh": "点点",
+    "pinyin": "diǎndiǎn",
+    "hanviet": "điểm điểm",
+    "pos": "từ láy",
+    "vi": "từng chút, từng hạt nhỏ",
+    "note": "点 là điểm/hạt nhỏ; 滴滴点点 ghép lại tả mưa rơi lác đác, từng giọt một."
+   },
+   {
+    "zh": "落",
+    "pinyin": "luò",
+    "hanviet": "lạc",
+    "pos": "động từ",
+    "vi": "rơi, rớt xuống",
+    "note": "落心里 = rơi vào trong lòng (lược giới từ 在/到 cho gọn nhịp hát)."
+   },
+   {
+    "zh": "心里",
+    "pinyin": "xīnlǐ",
+    "hanviet": "tâm lý",
+    "pos": "danh từ chỉ nơi chốn",
+    "vi": "trong lòng, trong tim",
+    "note": "心 = tim/lòng, 里 = bên trong."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Từ láy tả âm thanh, hình ảnh",
+    "pattern": "AA + BB (滴滴点点)",
+    "explain": "Láy lại từ đơn tạo cảm giác lặp đi lặp lại, kéo dài: 滴滴点点 = từng giọt từng giọt không dứt. Tiếng Trung rất hay dùng láy để tả mưa, gió, nỗi nhớ.",
+    "exampleZh": "雨滴滴答答地下了一夜。",
+    "exampleVi": "Mưa tí tách rơi suốt cả đêm."
+   }
+  ],
+  "culture": "Mưa ngoài cửa sổ (câu 3) giờ rơi vào trong tim: ranh giới ngoài/trong bị xoá. Mỗi giọt là một kỷ niệm nhỏ, không ồn ào mà thấm sâu."
+ },
+ {
+  "id": 5,
+  "zh": "我怨过天怨过地从来不曾怨过你",
+  "pinyin": "Wǒ yuànguo tiān yuànguo dì, cónglái bù céng yuànguo nǐ",
+  "hanviet": "ngã oán quá thiên oán quá địa tòng lai bất tằng oán quá nhĩ",
+  "vi": "Anh từng oán trời, từng oán đất, chưa bao giờ oán em",
+  "literal": "Anh đã oán trời, đã oán đất, từ trước đến nay chưa từng oán em",
+  "vocab": [
+   {
+    "zh": "我",
+    "pinyin": "wǒ",
+    "hanviet": "ngã",
+    "pos": "đại từ",
+    "vi": "anh",
+    "note": ""
+   },
+   {
+    "zh": "怨过",
+    "pinyin": "yuànguo",
+    "hanviet": "oán quá",
+    "pos": "động từ + trợ từ",
+    "vi": "từng oán, đã oán",
+    "note": "怨 = oán trách; 过 (guo, đọc nhẹ) sau động từ chỉ kinh nghiệm đã từng."
+   },
+   {
+    "zh": "天",
+    "pinyin": "tiān",
+    "hanviet": "thiên",
+    "pos": "danh từ",
+    "vi": "trời",
+    "note": ""
+   },
+   {
+    "zh": "怨过",
+    "pinyin": "yuànguo",
+    "hanviet": "oán quá",
+    "pos": "động từ + trợ từ",
+    "vi": "từng oán",
+    "note": "Câu lặp đối xứng 怨过天 / 怨过地."
+   },
+   {
+    "zh": "地",
+    "pinyin": "dì",
+    "hanviet": "địa",
+    "pos": "danh từ",
+    "vi": "đất",
+    "note": "Ở đây 地 là 'đất' đọc dì, khác trợ từ 地 đọc de."
+   },
+   {
+    "zh": "从来",
+    "pinyin": "cónglái",
+    "hanviet": "tòng lai",
+    "pos": "phó từ",
+    "vi": "từ trước đến nay, chưa bao giờ (với phủ định)",
+    "note": "从来 thường đi với 不/没: 从来不曾 = chưa từng bao giờ."
+   },
+   {
+    "zh": "不曾",
+    "pinyin": "bù céng",
+    "hanviet": "bất tằng",
+    "pos": "phó từ",
+    "vi": "chưa từng",
+    "note": "曾 = đã từng; 不曾 = chưa từng. 不 đọc bù vì chữ sau thanh 2 (céng)."
+   },
+   {
+    "zh": "怨过",
+    "pinyin": "yuànguo",
+    "hanviet": "oán quá",
+    "pos": "động từ + trợ từ",
+    "vi": "từng oán",
+    "note": ""
+   },
+   {
+    "zh": "你",
+    "pinyin": "nǐ",
+    "hanviet": "nhĩ",
+    "pos": "đại từ",
+    "vi": "em",
+    "note": "Nhan đề bài hát nằm ở câu này: oán trời oán đất, không oán em."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Kinh nghiệm đã từng với 过",
+    "pattern": "Động từ + 过",
+    "explain": "过 (guo, đọc nhẹ) sau động từ chỉ việc đã từng trải qua: 怨过天 = từng oán trời. Phủ định 'chưa từng' dùng 从来不曾/没…过.",
+    "exampleZh": "我去过北京两次。",
+    "exampleVi": "Tôi đã từng đến Bắc Kinh hai lần."
+   }
+  ],
+  "culture": "怨天怨地 (oán trời oán đất) là cách nói quen thuộc khi trách số phận bất công. Người hát oán cả trời đất nhưng giữ người mình yêu ra ngoài mọi trách móc — đó là lời tỏ tình ngược của bài hát."
+ },
+ {
+  "id": 6,
+  "zh": "只恨遗憾成了结局如果当初没有相遇",
+  "pinyin": "Zhǐ hèn yíhàn chéng le jiéjú, rúguǒ dāngchū méiyǒu xiāngyù",
+  "hanviet": "chỉ hận di hám thành liễu kết cục như quả đương sơ một hữu tương ngộ",
+  "vi": "Chỉ hận nỗi tiếc nuối đã thành kết cục; giá như ban đầu chưa từng gặp nhau",
+  "literal": "Chỉ hận sự tiếc nuối đã trở thành kết cục, nếu như ban đầu không có gặp gỡ",
+  "vocab": [
+   {
+    "zh": "只",
+    "pinyin": "zhǐ",
+    "hanviet": "chỉ",
+    "pos": "phó từ",
+    "vi": "chỉ",
+    "note": "只恨 = chỉ hận một điều."
+   },
+   {
+    "zh": "恨",
+    "pinyin": "hèn",
+    "hanviet": "hận",
+    "pos": "động từ",
+    "vi": "hận, tiếc hận",
+    "note": "Ở đây không phải thù hận mà là tiếc nuối day dứt."
+   },
+   {
+    "zh": "遗憾",
+    "pinyin": "yíhàn",
+    "hanviet": "di hám",
+    "pos": "danh từ/tính từ",
+    "vi": "nỗi tiếc nuối",
+    "note": "遗 = để lại, 憾 = tiếc: điều tiếc nuối còn để lại."
+   },
+   {
+    "zh": "成了",
+    "pinyin": "chéng le",
+    "hanviet": "thành liễu",
+    "pos": "động từ + trợ từ",
+    "vi": "đã trở thành",
+    "note": "成 = thành; 了 (le) chỉ đã xảy ra."
+   },
+   {
+    "zh": "结局",
+    "pinyin": "jiéjú",
+    "hanviet": "kết cục",
+    "pos": "danh từ",
+    "vi": "kết cục, đoạn kết",
+    "note": "结 = kết, 局 = cục diện: kết cục cuối cùng."
+   },
+   {
+    "zh": "如果",
+    "pinyin": "rúguǒ",
+    "hanviet": "như quả",
+    "pos": "liên từ",
+    "vi": "nếu như, giá như",
+    "note": "Mở đầu câu giả định."
+   },
+   {
+    "zh": "当初",
+    "pinyin": "dāngchū",
+    "hanviet": "đương sơ",
+    "pos": "danh từ chỉ thời gian",
+    "vi": "ban đầu, lúc đầu",
+    "note": "当 = đang lúc, 初 = đầu: thời điểm ban đầu."
+   },
+   {
+    "zh": "没有",
+    "pinyin": "méiyǒu",
+    "hanviet": "một hữu",
+    "pos": "phó từ phủ định",
+    "vi": "không có, chưa từng",
+    "note": "没有 + động từ = chưa từng làm việc đó."
+   },
+   {
+    "zh": "相遇",
+    "pinyin": "xiāngyù",
+    "hanviet": "tương ngộ",
+    "pos": "động từ",
+    "vi": "gặp gỡ",
+    "note": "Quay lại chữ 相遇 ở câu 2: giá như đừng gặp."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Câu giả định với 如果",
+    "pattern": "如果 + giả định, (就) + kết quả",
+    "explain": "如果 mở đầu điều kiện/giả định. Trong bài, vế kết quả nằm ở câu 7: 如果当初没有相遇，如今我又怎么会… = giá như ban đầu không gặp, thì nay sao anh lại…",
+    "exampleZh": "如果明天下雨，我们就不去了。",
+    "exampleVi": "Nếu mai mưa thì chúng ta không đi nữa."
+   }
+  ],
+  "culture": "Giả định 'giá như đừng gặp nhau' là nghịch lý của người đang đau: miệng nói vậy nhưng cả bài hát chứng minh gặp nhau là điều không thể quên."
+ },
+ {
+  "id": 7,
+  "zh": "如今我又怎么会为你泪湿了眼底",
+  "pinyin": "Rújīn wǒ yòu zěnme huì wèi nǐ lèi shī le yǎndǐ",
+  "hanviet": "như kim ngã hựu chẩm ma hội vị nhĩ lệ thấp liễu nhãn để",
+  "vi": "Thì nay anh đâu có vì em mà nước mắt ướt đáy mắt",
+  "literal": "Ngày nay anh lại làm sao có thể vì em mà lệ làm ướt đáy mắt",
+  "vocab": [
+   {
+    "zh": "如今",
+    "pinyin": "rújīn",
+    "hanviet": "như kim",
+    "pos": "danh từ chỉ thời gian",
+    "vi": "ngày nay, bây giờ",
+    "note": "Đối lập với 当初 (ban đầu) ở câu 6."
+   },
+   {
+    "zh": "我",
+    "pinyin": "wǒ",
+    "hanviet": "ngã",
+    "pos": "đại từ",
+    "vi": "anh",
+    "note": ""
+   },
+   {
+    "zh": "又",
+    "pinyin": "yòu",
+    "hanviet": "hựu",
+    "pos": "phó từ",
+    "vi": "lại, nữa",
+    "note": "Ở đây 又 trong câu hỏi tu từ nhấn mạnh: lại sao có thể…"
+   },
+   {
+    "zh": "怎么会",
+    "pinyin": "zěnme huì",
+    "hanviet": "chẩm ma hội",
+    "pos": "cụm hỏi tu từ",
+    "vi": "sao có thể, đâu có",
+    "note": "么 đọc nhẹ me. 怎么会…? = làm sao có thể…? (hỏi để khẳng định là không)."
+   },
+   {
+    "zh": "为你",
+    "pinyin": "wèi nǐ",
+    "hanviet": "vị nhĩ",
+    "pos": "giới từ + đại từ",
+    "vi": "vì em",
+    "note": "为 đọc wèi khi nghĩa là 'vì, cho'."
+   },
+   {
+    "zh": "泪",
+    "pinyin": "lèi",
+    "hanviet": "lệ",
+    "pos": "danh từ",
+    "vi": "nước mắt, lệ",
+    "note": "眼泪 (yǎnlèi) là từ đầy đủ."
+   },
+   {
+    "zh": "湿",
+    "pinyin": "shī",
+    "hanviet": "thấp",
+    "pos": "tính từ/động từ",
+    "vi": "ướt, làm ướt",
+    "note": "泪湿了眼底 = nước mắt làm ướt đáy mắt."
+   },
+   {
+    "zh": "了",
+    "pinyin": "le",
+    "hanviet": "liễu",
+    "pos": "trợ từ",
+    "vi": "rồi",
+    "note": "Đọc nhẹ le."
+   },
+   {
+    "zh": "眼底",
+    "pinyin": "yǎndǐ",
+    "hanviet": "nhãn để",
+    "pos": "danh từ",
+    "vi": "đáy mắt",
+    "note": "眼 = mắt, 底 = đáy: sâu trong mắt."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Câu hỏi tu từ 怎么会",
+    "pattern": "怎么会 + động từ?",
+    "explain": "怎么会…? không phải hỏi thật mà để phủ định mạnh: 我又怎么会为你泪湿了眼底 = anh đâu có vì em mà rơi lệ (nhưng thực tế đang rơi lệ, nên càng đau).",
+    "exampleZh": "我怎么会忘记你呢？",
+    "exampleVi": "Anh làm sao quên được em chứ?"
+   }
+  ],
+  "culture": "眼底 (đáy mắt) là hình ảnh thơ: nước mắt không trào ra ngoài mà ướt sâu trong mắt — khóc thầm. Cả câu 6–7 là một câu giả định dài bị cắt đôi theo nhịp hát."
+ },
+ {
+  "id": 8,
+  "zh": "我怨苍天不懂怜惜相爱不能在一起",
+  "pinyin": "Wǒ yuàn cāngtiān bù dǒng liánxī, xiāng'ài bù néng zài yìqǐ",
+  "hanviet": "ngã oán thương thiên bất đổng liên tích tương ái bất năng tại nhất khởi",
+  "vi": "Anh oán trời xanh không biết thương xót, yêu nhau mà chẳng thể ở bên nhau",
+  "literal": "Anh oán trời xanh không hiểu sự thương xót, yêu nhau không thể ở cùng nhau",
+  "vocab": [
+   {
+    "zh": "我",
+    "pinyin": "wǒ",
+    "hanviet": "ngã",
+    "pos": "đại từ",
+    "vi": "anh",
+    "note": ""
+   },
+   {
+    "zh": "怨",
+    "pinyin": "yuàn",
+    "hanviet": "oán",
+    "pos": "động từ",
+    "vi": "oán trách",
+    "note": "Câu này 怨 không có 过: oán ngay lúc này, không phải 'từng oán'."
+   },
+   {
+    "zh": "苍天",
+    "pinyin": "cāngtiān",
+    "hanviet": "thương thiên",
+    "pos": "danh từ",
+    "vi": "trời xanh, ông trời",
+    "note": "苍 = xanh thẫm; 苍天 là cách gọi trời trong thơ ca, trang trọng hơn 天."
+   },
+   {
+    "zh": "不懂",
+    "pinyin": "bù dǒng",
+    "hanviet": "bất đổng",
+    "pos": "động từ phủ định",
+    "vi": "không hiểu, không biết",
+    "note": "不 đọc bù trước thanh 3 (dǒng)."
+   },
+   {
+    "zh": "怜惜",
+    "pinyin": "liánxī",
+    "hanviet": "liên tích",
+    "pos": "động từ",
+    "vi": "thương xót, trân trọng",
+    "note": "怜 = thương, 惜 = tiếc/trân quý: thương mà giữ gìn."
+   },
+   {
+    "zh": "相爱",
+    "pinyin": "xiāng'ài",
+    "hanviet": "tương ái",
+    "pos": "động từ",
+    "vi": "yêu nhau",
+    "note": "相 = lẫn nhau, 爱 = yêu."
+   },
+   {
+    "zh": "不能",
+    "pinyin": "bù néng",
+    "hanviet": "bất năng",
+    "pos": "động từ năng nguyện phủ định",
+    "vi": "không thể",
+    "note": "不 đọc bù trước thanh 2 (néng)."
+   },
+   {
+    "zh": "在一起",
+    "pinyin": "zài yìqǐ",
+    "hanviet": "tại nhất khởi",
+    "pos": "cụm động từ",
+    "vi": "ở bên nhau",
+    "note": "一 biến điệu yì trước thanh 3 (起 qǐ)."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Không thể với 不能",
+    "pattern": "不能 + động từ",
+    "explain": "能 là 'có thể/có khả năng'; 不能 là 'không thể'. 相爱不能在一起 = yêu nhau mà không thể ở bên nhau — khả năng bị số phận chặn lại.",
+    "exampleZh": "对不起，我今天不能来。",
+    "exampleVi": "Xin lỗi, hôm nay tôi không thể đến."
+   }
+  ],
+  "culture": "苍天 (thương thiên) là 'ông trời' trong văn hoá Trung Hoa: nơi người ta kêu oan khi số phận bất công. Oán trời mà không oán người — mô-típ xuyên suốt bài."
+ },
+ {
+  "id": 9,
+  "zh": "偏偏要让相爱的两个人说要放弃",
+  "pinyin": "Piānpiān yào ràng xiāng'ài de liǎng ge rén shuō yào fàngqì",
+  "hanviet": "thiên thiên yếu nhượng tương ái đích lưỡng cá nhân thuyết yếu phóng khí",
+  "vi": "Lại cứ bắt hai người yêu nhau phải nói lời buông bỏ",
+  "literal": "Lại cứ muốn khiến hai người yêu nhau nói muốn từ bỏ",
+  "vocab": [
+   {
+    "zh": "偏偏",
+    "pinyin": "piānpiān",
+    "hanviet": "thiên thiên",
+    "pos": "phó từ",
+    "vi": "lại cứ, trớ trêu thay",
+    "note": "Quay lại chữ 偏偏 ở câu 1: số phận cứ làm trái ý người."
+   },
+   {
+    "zh": "要",
+    "pinyin": "yào",
+    "hanviet": "yếu",
+    "pos": "động từ năng nguyện",
+    "vi": "muốn, phải",
+    "note": "要让 = muốn/bắt phải để cho."
+   },
+   {
+    "zh": "让",
+    "pinyin": "ràng",
+    "hanviet": "nhượng",
+    "pos": "động từ sai khiến",
+    "vi": "khiến, bắt, để cho",
+    "note": "让 + người + động từ = khiến ai làm gì."
+   },
+   {
+    "zh": "相爱",
+    "pinyin": "xiāng'ài",
+    "hanviet": "tương ái",
+    "pos": "động từ",
+    "vi": "yêu nhau",
+    "note": ""
+   },
+   {
+    "zh": "的",
+    "pinyin": "de",
+    "hanviet": "đích",
+    "pos": "trợ từ",
+    "vi": "của (nối định ngữ)",
+    "note": "Đọc nhẹ de. 相爱的两个人 = hai người yêu nhau."
+   },
+   {
+    "zh": "两个人",
+    "pinyin": "liǎng ge rén",
+    "hanviet": "lưỡng cá nhân",
+    "pos": "số lượng từ + danh từ",
+    "vi": "hai người",
+    "note": "两 dùng thay 二 khi đếm; 个 đọc nhẹ ge."
+   },
+   {
+    "zh": "说",
+    "pinyin": "shuō",
+    "hanviet": "thuyết",
+    "pos": "động từ",
+    "vi": "nói",
+    "note": "说要放弃 = nói rằng muốn buông bỏ."
+   },
+   {
+    "zh": "要",
+    "pinyin": "yào",
+    "hanviet": "yếu",
+    "pos": "động từ năng nguyện",
+    "vi": "muốn",
+    "note": ""
+   },
+   {
+    "zh": "放弃",
+    "pinyin": "fàngqì",
+    "hanviet": "phóng khí",
+    "pos": "động từ",
+    "vi": "buông bỏ, từ bỏ",
+    "note": "放 = thả ra, 弃 = bỏ đi: buông tay từ bỏ."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "Câu sai khiến với 让",
+    "pattern": "让 + người + động từ",
+    "explain": "让 dùng để nói khiến/bắt ai làm gì: 偏偏要让相爱的两个人说要放弃 = lại cứ bắt hai người yêu nhau phải nói lời buông bỏ. Chủ thể gây ra ở đây là số phận/trời.",
+    "exampleZh": "妈妈让我早点睡觉。",
+    "exampleVi": "Mẹ bảo tôi đi ngủ sớm."
+   }
+  ],
+  "culture": "Bài hát khép lại không phải bằng chia tay mà bằng sự trớ trêu: hai người vẫn yêu nhau, chỉ bị số phận bắt phải buông. Vì vậy mới 'oán trời oán đất, không oán em'."
+ }
+]

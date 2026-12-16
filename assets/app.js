@@ -65,7 +65,8 @@ const PY_OVERRIDE = {
   18:{"不":"bú"},19:{"边":"bian","哪":"na"},20:{"边":"bian"},21:{"个":"ge"},22:{"不":"bú"}},
  "wushinian-yihou":{3:{"不":"bú","一":"yí","个":"ge"},4:{"一":"yì"},11:{"地":"de"},
   12:{"聊":["liáo","liao"],"子":"zi","候":"hou"},13:{"还":"hái","头":["tóu","tou"]},
-  15:{"个":"ge","不":"bú","长":"cháng"}}};
+  15:{"个":"ge","不":"bú","长":"cháng"}},
+ "wo-yuan-tian-yuan-di-bu-yuan-ni":{2:{"一":"yì"},5:{"过":"guo"},8:{"一":"yì"},9:{"个":"ge"}}};
 function charPinyin(line, ch, idx){
   const o = (PY_OVERRIDE[S.slug]||{})[line.id];
   if(o && o[ch]){
