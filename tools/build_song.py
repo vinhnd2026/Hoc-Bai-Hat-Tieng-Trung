@@ -60,7 +60,9 @@ def clean_narration(t):
     t = t.replace("AABB", "A A B B")
     t = t.replace(" + ", ", rồi ")
     t = _re.sub(r"(?<=[\w\u4e00-\u9fff])/(?=[\w\u4e00-\u9fff])", " hoặc ", t)
-    t = t.replace("..", ".").replace(" .", ".").replace(" ,", ",")
+    t = _re.sub(r",?\s*đọc là [^.,;]+", "", t)  # pinyin chỉ hiện màn hình
+    t = t.replace("(", ", ").replace(")", ",").replace("'", "").replace(":", ",")
+    t = t.replace("..", ".").replace(" .", ".").replace(" ,", ",").replace(",,", ",").replace(",;", ";").replace("Nghĩa là, ", "Nghĩa là ")
     return _re.sub(r"\s+", " ", t).strip()
 
 def main():

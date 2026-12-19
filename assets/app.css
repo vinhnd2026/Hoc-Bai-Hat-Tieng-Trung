@@ -634,3 +634,31 @@ body.song-studio .now-section{border-radius:10px}
 .tap-ripple{width:130px;height:130px;border-width:1.5px}
 .tap-ripple::after{inset:14px}
 @keyframes tap-ripple{0%{opacity:.9;scale:.12}100%{opacity:0;scale:1}}
+
+/* ===== v22: thanh dưới nhỏ gọn kiểu studio; chạm thanh cảnh phía trên ===== */
+.progress-wrap{display:flex;align-items:center;gap:10px}
+.progress-wrap .progress{flex:1}
+.time-end{font-size:12.5px;color:#b7b1a6;font-variant-numeric:tabular-nums;min-width:34px}
+.time-end:last-child{text-align:right}
+.scene-progress i{cursor:pointer;padding:7px 0;background-clip:content-box}
+body.song-studio .stage-controls{padding:8px 14px 12px}
+body.song-studio .stage-controls .controls{justify-content:flex-start;gap:6px;margin-top:6px}
+body.song-studio .stage-controls .btn{width:40px;height:36px;border-radius:10px;font-size:14px}
+body.song-studio .stage-controls .btn.primary{width:44px;height:40px;border-radius:11px}
+body.song-studio .stage-controls .sub-menu-wrap{margin-left:auto}
+body.song-studio .stage-controls .progress{height:4px}
+body.song-studio .scene-progress i{background-color:rgba(255,255,255,.16)}
+body.song-studio .scene-progress i.done{background-color:rgba(231,195,124,.55)}
+@media(max-width:640px){
+  body.song-studio .stage-controls .btn{width:38px;height:36px}
+  body.song-studio .stage-controls .btn.primary{width:42px;height:40px}
+}
+body.song-studio .stage-controls #btn-replay-line,
+body.song-studio .stage-controls #btn-speed,
+body.song-studio .stage-controls #btn-full{display:flex!important;align-items:center;justify-content:center}
+@media(max-width:640px){
+  body.song-studio .stage-controls{padding:8px 10px 12px}
+  body.song-studio .stage-controls .controls{gap:4px;flex-wrap:nowrap}
+  body.song-studio .stage-controls .btn{width:36px;height:34px;font-size:13px}
+  body.song-studio .stage-controls .btn.primary{width:40px;height:38px}
+}

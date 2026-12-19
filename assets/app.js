@@ -165,10 +165,6 @@ $("big-play").addEventListener("click", e=>{ e.stopPropagation(); stopAt=null; p
 $("video-stage").addEventListener("click", e=>{
   if(e.target.closest("button, input, .sections, .mode-tabs, .study-actions, .jump, .study-return")) return;
   if(!$("view-study").hidden) return;
-  const st=$("video-stage"), r=st.getBoundingClientRect(), rip=document.createElement("span");
-  rip.className="tap-ripple";
-  rip.style.left=(e.clientX-r.left)+"px"; rip.style.top=(e.clientY-r.top)+"px";
-  st.appendChild(rip); setTimeout(()=>rip.remove(),750);
   if(pPaused()){ stopAt=null; pPlay(); } else pPause();
 });
 $("btn-full").addEventListener("click", ()=>{
@@ -306,7 +302,7 @@ function renderScene(){
   va.pause(); va.removeAttribute("src"); va.load();
   if(sc.voice && lessonPlaying){ va.src=sc.voice; va.play().catch(()=>{}); }
   const prog=$("scene-progress");
-  prog.innerHTML=scenes.map((_,i)=>`<i class="${i<sceneIdx?"done":""}"><b></b></i>`).join("");
+  prog.innerHTML=scenes.map((_,i)=>`<i class="${i<sceneIdx?"done":""}" data-scene="${i}" title="Cảnh ${i+1}"><b></b></i>`).join("");
   sceneElapsed=0;
 }
 function lessonTick(){
@@ -386,6 +382,13 @@ document.addEventListener("keydown", e=>{
   if($("view-study").hidden) return;
   if(e.key==="ArrowRight") $("btn-scene-next").click();
   if(e.key==="ArrowLeft") $("btn-scene-prev").click();
+});
+$("scene-progress").addEventListener("click", e=>{
+  const seg=e.target.closest("i[data-scene]"); if(!seg) return;
+  sceneIdx=+seg.dataset.scene; lessonPlaying=true;
+  $("btn-lesson-play").innerHTML=ICON_PAUSE;
+  renderScene();
+  if(!sceneTimer) sceneTimer=setInterval(lessonTick,100);
 });
 showStudy(0);
 updateNow();
