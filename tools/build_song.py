@@ -103,6 +103,8 @@ def main():
 
     template = (ROOT / "tools" / "song-template.html").read_text(encoding="utf-8")
     html = template.replace("/*__SONG_DATA__*/", json.dumps(song, ensure_ascii=False))
+    # Theme studio đen-vàng, mặc định chế độ quay (Anh chốt 19/12)
+    html = html.replace('<body class="app-body">', '<body class="app-body song-studio record-mode">')
     (OUT / "index.html").write_text(html, encoding="utf-8")
     print(f"OK: {len(lines)} câu, {len(chars)} chữ, {len(song['occurrences'])} lượt hát -> {OUT}")
 

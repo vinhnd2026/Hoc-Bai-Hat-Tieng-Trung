@@ -563,3 +563,46 @@ body.song-yuan .petals i:nth-child(3n){animation-duration:1.15s!important}
 body.song-yuan .petals i:nth-child(3n+1){animation-duration:.7s!important}
 @keyframes rainFall{0%{transform:translate3d(0,-6vh,0) rotate(12deg)}100%{transform:translate3d(-4vw,108vh,0) rotate(12deg)}}
 @media(max-width:640px){body.song-yuan .moon{width:42px;height:42px}}
+
+/* ===== v20: theme studio đen–vàng bài 1, mặc định chế độ quay ===== */
+body.song-studio{background:radial-gradient(circle at 16% 12%,rgba(185,59,59,.20),transparent 42%),
+  radial-gradient(circle at 84% 18%,rgba(231,195,124,.14),transparent 45%),
+  linear-gradient(160deg,#0a0b0f,#13151d 55%,#0b0c11)}
+body.song-studio .app-stage{border:1px solid rgba(231,195,124,.28);border-radius:24px;
+  box-shadow:0 24px 70px rgba(0,0,0,.58)}
+body.song-studio .video-stage{background:linear-gradient(180deg,#10121a,#0d0f15 60%,#0a0b10)}
+body.song-studio .video-stage[data-scene="verse"]{background:linear-gradient(180deg,#141824,#10131c 60%,#0b0c11)}
+body.song-studio .video-stage[data-scene="chorus"]{background:linear-gradient(180deg,#1d1420,#171019 55%,#0d0a10)}
+body.song-studio .video-stage[data-scene="tail"]{background:linear-gradient(180deg,#0c101c,#0d0f16 60%,#090a0f)}
+body.song-studio .moon{background:radial-gradient(circle at 40% 38%,#f3e3bd,#cbb27e 70%,#a68d5c);
+  box-shadow:0 0 60px 18px rgba(231,195,124,.28)}
+body.song-studio .mountains .m-back{fill:rgba(231,195,124,.10)}
+body.song-studio .mountains .m-front{fill:rgba(20,22,30,.85)}
+body.song-studio .petals i{background:rgba(231,195,124,.5)}
+body.song-studio .stage-title{color:#e7c37c}
+body.song-studio .stage-title span{color:#b7b1a6}
+body.song-studio .mode-tabs{background:rgba(16,18,25,.9);border-color:rgba(231,195,124,.3)}
+body.song-studio .mode-tab.on{background:rgba(231,195,124,.16);color:#e7c37c;
+  box-shadow:inset 0 0 0 1px rgba(231,195,124,.55)}
+body.song-studio .now-section{background:rgba(16,18,25,.85);border-color:rgba(231,195,124,.3);color:#e7c37c}
+body.song-studio .scene-body .s-py,body.song-studio .kpy{color:#e7c37c}
+body.song-studio .scene-body .s-char{background:rgba(255,255,255,.04);border-color:rgba(231,195,124,.24)}
+body.song-studio .study-actions{background:rgba(16,18,25,.92);border-color:rgba(231,195,124,.28)}
+body.song-studio .study-actions .btn,body.song-studio .stage-controls .btn{
+  background:rgba(255,255,255,.04);border-color:rgba(231,195,124,.32);color:#f5f1e8}
+body.song-studio .study-actions .btn.big,body.song-studio .stage-controls .btn.primary{
+  background:linear-gradient(135deg,#b93b3b,#8f2929);border-color:rgba(231,195,124,.45)}
+body.song-studio .study-actions .btn.on,body.song-studio .sub-menu .btn.on{
+  background:rgba(231,195,124,.2);color:#e7c37c}
+body.song-studio .sub-menu,body.song-studio .view-study .jump{
+  background:rgba(16,18,25,.94);border-color:rgba(231,195,124,.3)}
+body.song-studio .view-study .jump button{background:rgba(255,255,255,.04);
+  border-color:rgba(231,195,124,.32);color:#f5f1e8}
+body.song-studio .view-study .jump button.cur{background:linear-gradient(135deg,#b93b3b,#8f2929)}
+body.song-studio .view-study .jump button.done{background:rgba(231,195,124,.25);color:#e7c37c}
+body.song-studio .scene-kind{background:rgba(231,195,124,.16);color:#e7c37c}
+body.song-studio .scene-progress i b{background:#e7c37c}
+body.record-mode .sections{display:none!important}
+@media(max-width:640px){body.song-studio .app-stage{border-radius:0;border:0}}
+body.song-studio .mountains .m-back{fill:rgba(231,195,124,.05)}
+body.song-studio .mountains .m-front{fill:rgba(16,18,25,.9)}
