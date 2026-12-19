@@ -165,6 +165,10 @@ $("big-play").addEventListener("click", e=>{ e.stopPropagation(); stopAt=null; p
 $("video-stage").addEventListener("click", e=>{
   if(e.target.closest("button, input, .sections, .mode-tabs, .study-actions, .jump, .study-return")) return;
   if(!$("view-study").hidden) return;
+  const st=$("video-stage"), r=st.getBoundingClientRect(), rip=document.createElement("span");
+  rip.className="tap-ripple";
+  rip.style.left=(e.clientX-r.left)+"px"; rip.style.top=(e.clientY-r.top)+"px";
+  st.appendChild(rip); setTimeout(()=>rip.remove(),750);
   if(pPaused()){ stopAt=null; pPlay(); } else pPause();
 });
 $("btn-full").addEventListener("click", ()=>{

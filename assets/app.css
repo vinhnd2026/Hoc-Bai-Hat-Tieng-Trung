@@ -606,3 +606,31 @@ body.record-mode .sections{display:none!important}
 @media(max-width:640px){body.song-studio .app-stage{border-radius:0;border:0}}
 body.song-studio .mountains .m-back{fill:rgba(231,195,124,.05)}
 body.song-studio .mountains .m-front{fill:rgba(16,18,25,.9)}
+
+/* ===== v21: chạm khung = gợn mặt nước + dừng/chạy; nút bo góc studio ===== */
+.tap-ripple{position:absolute;z-index:4;width:14px;height:14px;border-radius:50%;
+  border:2px solid rgba(255,255,255,.85);pointer-events:none;
+  transform:translate(-50%,-50%);animation:tap-ripple .72s ease-out forwards}
+.tap-ripple::after{content:"";position:absolute;inset:-9px;border-radius:50%;
+  border:1.5px solid rgba(255,255,255,.45)}
+@keyframes tap-ripple{0%{opacity:.95;scale:.35}100%{opacity:0;scale:7}}
+body.song-studio .big-play{display:none!important}
+body.song-studio .mode-tabs{border-radius:14px}
+body.song-studio .mode-tab{border-radius:10px}
+body.song-studio .study-actions{border-radius:18px}
+body.song-studio .study-actions .btn{width:52px;height:46px;border-radius:14px}
+body.song-studio .study-actions .btn.big{width:58px;height:52px;border-radius:16px}
+body.song-studio .stage-controls .btn{width:52px;height:46px;border-radius:14px}
+body.song-studio .stage-controls .btn.primary{width:58px;height:52px;border-radius:16px}
+body.song-studio .sub-menu .btn{width:auto;height:40px;border-radius:12px;padding:0 14px}
+body.song-studio .view-study .jump button{border-radius:12px}
+body.song-studio .now-section{border-radius:10px}
+@media(max-width:640px){
+  body.song-studio .study-actions .btn{width:46px;height:44px}
+  body.song-studio .study-actions .btn.big{width:54px;height:50px}
+  body.song-studio .stage-controls .btn{width:46px;height:44px}
+  body.song-studio .stage-controls .btn.primary{width:54px;height:50px}
+}
+.tap-ripple{width:130px;height:130px;border-width:1.5px}
+.tap-ripple::after{inset:14px}
+@keyframes tap-ripple{0%{opacity:.9;scale:.12}100%{opacity:0;scale:1}}

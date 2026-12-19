@@ -47,6 +47,22 @@ SECTIONS = [
     {"name": "Nhạc kết", "start": 272.34},
 ]
 
+
+import re as _re
+def clean_narration(t):
+    """Lời thoại đọc thành tiếng: bỏ ký hiệu viết tắt, đọc như người dạy nói."""
+    t = t.replace(" = ", " nghĩa là ")
+    t = _re.sub(r"\bV1\b", "động từ thứ nhất", t)
+    t = _re.sub(r"\bV2\b", "động từ thứ hai", t)
+    t = _re.sub(r"\bV\b", "động từ", t)
+    t = t.replace("A 又 B", "tính từ thứ nhất, rồi 又, rồi tính từ thứ hai")
+    t = t.replace("不 A 不 B", "不, rồi tính từ hoặc động từ, rồi 不, rồi tính từ hoặc động từ")
+    t = t.replace("AABB", "A A B B")
+    t = t.replace(" + ", ", rồi ")
+    t = _re.sub(r"(?<=[\w\u4e00-\u9fff])/(?=[\w\u4e00-\u9fff])", " hoặc ", t)
+    t = t.replace("..", ".").replace(" .", ".").replace(" ,", ",")
+    return _re.sub(r"\s+", " ", t).strip()
+
 def main():
     lines = json.loads((PARTS / "lines-01-12.json").read_text(encoding="utf-8")) + \
             json.loads((PARTS / "lines-13-23.json").read_text(encoding="utf-8"))
@@ -86,12 +102,14 @@ def main():
         for w in l["vocab"]:
             scenes.append(f"{w['zh']}, đọc là {w['pinyin']}, Hán Việt là {w['hanviet']}. Đây là {w['pos']}, nghĩa là {w['vi']}. {w.get('note','')}".strip())
         for g in l.get("grammar") or []:
-            scenes.append(f"Ngữ pháp. {g['title']}. Mẫu câu: {g['pattern']}. {g['explain']} " +
-                          (f"Ví dụ: {g['exampleZh']}, nghĩa là {g['exampleVi']}." if g.get("exampleZh") else ""))
+            scenes.append(f"Phần ngữ pháp nhé: {g['title'].replace(': ', ', ')}. "
+                          f"Cấu trúc là {g['pattern']}. {g['explain']} " +
+                          (f"Ví dụ: {g['exampleZh']} Nghĩa là: {g['exampleVi']}" if g.get("exampleZh") else ""))
         if l.get("culture"):
             scenes.append(f"Hình ảnh và văn hoá. {l['culture']}")
         scenes.append(f"Đã học xong các từ của câu {l['id']}. Bây giờ nghe lại câu hát nhé.")
         for si, text in enumerate(scenes, 1):
+            text = clean_narration(text)
             narration.append({"line": l["id"], "scene": si,
                               "voiceFile": f"voice/cau-{l['id']:02d}-canh-{si:02d}.mp3",
                               "text": text})
