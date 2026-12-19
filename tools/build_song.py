@@ -63,7 +63,12 @@ def clean_narration(t):
     t = _re.sub(r",?\s*đọc là [^.,;]+", "", t)  # pinyin chỉ hiện màn hình
     t = _re.sub(r"\s*\([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+(?: [a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+)*\)", "", t)  # bỏ pinyin trong ngoặc, chỉ đọc chữ Hán
     t = _re.sub(r"\([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+, ", "(", t)
+    t = t.replace("(fàngxīn: ", "(")
     t = t.replace("(", ", ").replace(")", ",").replace("'", "").replace(":", ",")
+    for a,b in [("胆量 dǎnliàng","胆量"),("名扬四海, míngyáng sìhǎi,","名扬四海,"),("名扬四海 míngyáng sìhǎi,","名扬四海,"),
+                ("Tên riêng nên viết hoa pinyin, Huáng Hé.","Tên riêng nên viết hoa pinyin."),
+                ("放心, fàngxīn, yên tâm","放心, yên tâm"),("放在心上 / 放心头","放在心上 hoặc 放心头")]:
+        t=t.replace(a,b)
     t = t.replace("..", ".").replace(" .", ".").replace(" ,", ",").replace(",,", ",").replace(",;", ";").replace("Nghĩa là, ", "Nghĩa là ")
     return _re.sub(r"\s+", " ", t).strip()
 
