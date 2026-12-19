@@ -690,3 +690,9 @@ body.song-studio .scene-progress i{
   background:linear-gradient(rgba(231,195,124,.38),rgba(231,195,124,.38)) center/100% 4px no-repeat}
 body.song-studio .scene-progress i.done{
   background:linear-gradient(rgba(231,195,124,.95),rgba(231,195,124,.95)) center/100% 4px no-repeat}
+
+/* ===== v25: pinyin trên đầu từng chữ Hán ===== */
+.s-zh.ruby{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .12em;line-height:1.15}
+.s-zh.ruby .kch{display:inline-flex;flex-direction:column;align-items:center}
+.s-zh.ruby .kpy{font-size:.30em;line-height:1.2;color:#e7c37c;font-weight:600;letter-spacing:0}
+.now-zh .kpy{color:#e7c37c}

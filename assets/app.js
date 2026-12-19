@@ -132,7 +132,7 @@ function updateNow(){
     if(idx>=0){
       const l = linesById[occ[idx].line];
       $("now-zh").innerHTML = karaokeHTML(l);
-      $("now-py").textContent = l.pinyin;
+      $("now-py").textContent = "";
       $("now-hv").textContent = l.hanviet;
       $("now-vi").textContent = l.vi;
     }else{
@@ -247,8 +247,7 @@ function buildScenes(l){
   const list = [];
   list.push({kind:"Câu hát", narration:
     `Câu ${l.id}. ${l.zh}, đọc là ${l.pinyin}. Nghĩa là: ${l.vi}. Bây giờ mình học từng từ trong câu nhé.`,
-    html:`<div class="s-zh">${esc(l.zh)}</div>
-      <div class="s-py">${esc(l.pinyin)}</div>
+    html:`<div class="s-zh ruby">${karaokeHTML(l)}</div>
       <div class="s-hv">Hán Việt: ${esc(l.hanviet)}</div>
       <div class="s-vi">${esc(l.vi)}</div>
       ${l.literal?`<div class="s-note">Dịch sát: ${esc(l.literal)}</div>`:""}`});
@@ -260,8 +259,8 @@ function buildScenes(l){
     list.push({kind:`Từ ${wi+1}/${l.vocab.length}`, narration:
       `${w.zh}, đọc là ${w.pinyin}, Hán Việt là ${w.hanviet}. Đây là ${w.pos}, nghĩa là ${w.vi}. ${w.note||""}`,
       html:`<div class="s-sentence">${esc(l.zh).replace(esc(w.zh), `<span class="hl">${esc(w.zh)}</span>`)}</div>
-        <div class="s-zh">${esc(w.zh)}</div>
-        <div class="s-py">${esc(w.pinyin)} · Hán Việt: ${esc(w.hanviet)}</div>
+        <div class="s-zh ruby">${[...w.zh].map((ch,ci)=>`<span class="kch"><span class="kpy">${esc(charPinyin(l,ch,l.zh.indexOf(w.zh)+ci))}</span>${esc(ch)}</span>`).join("")}</div>
+        <div class="s-py">Hán Việt: ${esc(w.hanviet)}</div>
         <div><span class="s-pos">${esc(w.pos)}</span></div>
         <div class="s-vi">${esc(w.vi)}</div>
         ${w.note?`<div class="s-note">${esc(w.note)}</div>`:""}
@@ -276,12 +275,11 @@ function buildScenes(l){
         ${g.exampleZh?`<div class="s-example">${esc(g.exampleZh)}</div><div class="s-note">${esc(g.exampleVi)}</div>`:""}`});
   });
   if(l.culture) list.push({kind:"Văn hoá", narration:`Hình ảnh và văn hoá. ${l.culture}`,
-    html:`<div class="s-zh" style="font-size:clamp(30px,4.6vw,46px)">${esc(l.zh)}</div>
+    html:`<div class="s-zh ruby" style="font-size:clamp(30px,4.6vw,46px)">${karaokeHTML(l)}</div>
       <div class="s-note" style="font-size:18px">${esc(l.culture)}</div>`});
   list.push({kind:"Nghe lại câu", narration:
     `Đã học xong các từ của câu ${l.id}. Bây giờ nghe lại câu hát nhé.`,
-    html:`<div class="s-zh">${esc(l.zh)}</div>
-      <div class="s-py">${esc(l.pinyin)}</div>
+    html:`<div class="s-zh ruby">${karaokeHTML(l)}</div>
       <div class="s-vi">${esc(l.vi)}</div>
       <div class="s-note">Chuẩn bị nghe lại câu hát…</div>`, final:true});
   list.forEach((sc,si)=>{
