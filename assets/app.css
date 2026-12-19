@@ -678,3 +678,15 @@ body.song-studio .sub-menu .btn{width:auto;height:32px;padding:0 12px;font-size:
 }
 body.song-studio .stage-controls .btn,body.song-studio .study-actions .btn{flex:0 0 auto}
 body.song-studio .stage-controls .btn,body.song-studio .study-actions .btn{min-width:0}
+
+/* ===== v24: thanh cảnh chưa đến vẫn nhìn rõ để chọn ===== */
+.scene-progress i{background-color:rgba(255,255,255,.32)}
+body.song-studio .scene-progress i{background-color:rgba(231,195,124,.34)}
+body.song-studio .scene-progress i.done{background-color:rgba(231,195,124,.9)}
+.scene-progress i{flex:1 1 0;height:18px;padding:0;background-clip:border-box;
+  background:linear-gradient(rgba(255,255,255,.34),rgba(255,255,255,.34)) center/100% 4px no-repeat}
+.scene-progress i b{top:7px;bottom:7px}
+body.song-studio .scene-progress i{
+  background:linear-gradient(rgba(231,195,124,.38),rgba(231,195,124,.38)) center/100% 4px no-repeat}
+body.song-studio .scene-progress i.done{
+  background:linear-gradient(rgba(231,195,124,.95),rgba(231,195,124,.95)) center/100% 4px no-repeat}
