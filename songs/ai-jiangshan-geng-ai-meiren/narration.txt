@@ -11,7 +11,7 @@ Câu 1. 道不尽红尘奢恋. Nghĩa là Kể sao cho hết nỗi say đắm xa
 奢恋, Hán Việt là xa luyến. Đây là danh từ, nghĩa là nỗi lưu luyến xa hoa, say đắm phồn hoa. 奢 nghĩa là xa xỉ, xa hoa; 恋 nghĩa là lưu luyến, say mê. Theo bản chính thức là 奢恋, sự say đắm, níu giữ những phồn hoa của cõi đời.
 
 [voice/cau-01-canh-05.mp3]
-Phần ngữ pháp nhé, Bổ ngữ khả năng phủ định, làm mãi không hết. Cấu trúc là động từ, rồi 不, rồi 尽 hoặc 完. Động từ, rồi 不, rồi 尽, hết, tận, hoặc 完, xong, nghĩa là làm mãi cũng không hết hoặc không xong. Đây là dạng phủ định của bổ ngữ khả năng; dạng khẳng định tương ứng là động từ, rồi 得, rồi 尽 hoặc 完. Ví dụ, 这本书的故事说不尽。 Nghĩa là Câu chuyện trong cuốn sách này kể mãi không hết.
+Phần ngữ pháp nhé, Bổ ngữ khả năng phủ định, làm mãi không hết. Cấu trúc là động từ, rồi 不, rồi 尽 hoặc 完. Động từ, rồi 不, rồi 尽, hết, tận, hoặc 完 nghĩa là làm mãi cũng không hết hoặc không xong. Đây là dạng phủ định của bổ ngữ khả năng; dạng khẳng định tương ứng là động từ, rồi 得, rồi 尽 hoặc 完. Ví dụ, 这本书的故事说不尽。 Nghĩa là Câu chuyện trong cuốn sách này kể mãi không hết.
 
 [voice/cau-01-canh-06.mp3]
 Hình ảnh và văn hoá. 红尘, hồng trần, bụi đỏ chốn phồn hoa. Trong văn chương Trung Hoa, hồng trần là cõi đời trần tục với danh lợi, tình ái; người 看破红尘 là người nhìn thấu, buông bỏ cõi đời.
@@ -176,7 +176,7 @@ Câu 8. 这一辈子谁来陪. Nghĩa là Cả cuộc đời này, ai sẽ ở b
 这, Hán Việt là giá. Đây là đại từ chỉ định, nghĩa là này. 这, rồi 一辈子, cuộc đời này, của mình,.
 
 [voice/cau-08-canh-03.mp3]
-一辈子, Hán Việt là nhất bối tử. Đây là danh từ, nghĩa là cả một đời, suốt đời. 辈子 nghĩa là một đời người; 一辈子 nghĩa là cả đời. 一 đọc biến điệu thành yí trước thanh 4, bèi,.
+一辈子, Hán Việt là nhất bối tử. Đây là danh từ, nghĩa là cả một đời, suốt đời. 辈子 nghĩa là một đời người; 一辈子 nghĩa là cả đời. 一 đọc biến điệu thành yí trước thanh 4.
 
 [voice/cau-08-canh-04.mp3]
 谁, Hán Việt là thùy. Đây là đại từ nghi vấn, nghĩa là ai. Hỏi về người; ở đây là câu hỏi tu từ đầy mong mỏi, ai sẽ là người ấy?
@@ -320,7 +320,7 @@ Câu 13. 爱江山更爱美人. Nghĩa là Yêu giang sơn, càng yêu mỹ nhâ
 美人, Hán Việt là mỹ nhân. Đây là danh từ, nghĩa là mỹ nhân, người đẹp. Chỉ người phụ nữ đẹp, cũng là người thương trong bài hát.
 
 [voice/cau-13-canh-07.mp3]
-Phần ngữ pháp nhé, 更, càng, hơn nữa. Cấu trúc là A，更 B. 更, gèng, là phó từ chỉ mức độ tăng thêm, thường đứng trước động từ hoặc tính từ. Trong câu này cấu trúc là 爱江山，更爱美人, yêu cái này, nhưng càng yêu cái kia, tức cái sau được đặt cao hơn. Ví dụ, 我喜欢茶，更喜欢咖啡。 Nghĩa là Tôi thích trà, càng thích cà phê hơn.
+Phần ngữ pháp nhé, 更, càng, hơn nữa. Cấu trúc là A，更 B. 更 là phó từ chỉ mức độ tăng thêm, thường đứng trước động từ hoặc tính từ. Trong câu này cấu trúc là 爱江山，更爱美人, yêu cái này, nhưng càng yêu cái kia, tức cái sau được đặt cao hơn. Ví dụ, 我喜欢茶，更喜欢咖啡。 Nghĩa là Tôi thích trà, càng thích cà phê hơn.
 
 [voice/cau-13-canh-08.mp3]
 Hình ảnh và văn hoá. 江山, giang sơn, là hình ảnh quen thuộc trong văn hóa Trung Hoa để chỉ đất nước, thiên hạ, quyền lực. Đặt 江山 đối lập với 美人, mỹ nhân, là mô-típ kinh điển, anh hùng đứng giữa sự nghiệp lớn và tình yêu, và câu hát tuyên bố chọn tình yêu cao hơn.
@@ -332,7 +332,7 @@ Hình ảnh và văn hoá. 江山, giang sơn, là hình ảnh quen thuộc tron
 Câu 14. 哪个英雄好汉宁愿孤单. Nghĩa là Anh hùng hảo hán nào lại cam chịu cô đơn. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-14-canh-02.mp3]
-哪个, Hán Việt là na cá. Đây là đại từ nghi vấn, nghĩa là nào, cái nào, người nào. 哪, nǎ, rồi lượng từ 个, gè, đọc nhẹ thành ge,. Ở đây hỏi tu từ, có ai đâu.
+哪个, Hán Việt là na cá. Đây là đại từ nghi vấn, nghĩa là nào, cái nào, người nào. 哪, rồi lượng từ 个, đọc nhẹ thành ge,. Ở đây hỏi tu từ, có ai đâu.
 
 [voice/cau-14-canh-03.mp3]
 英雄, Hán Việt là anh hùng. Đây là danh từ, nghĩa là anh hùng. Người có tài năng, khí phách hơn người.
@@ -341,16 +341,16 @@ Câu 14. 哪个英雄好汉宁愿孤单. Nghĩa là Anh hùng hảo hán nào l�
 好汉, Hán Việt là hảo hán. Đây là danh từ, nghĩa là hảo hán, người đàn ông dũng cảm. 好 ở đây đọc hǎo; hảo hán là người gan dạ, trọng nghĩa khí.
 
 [voice/cau-14-canh-05.mp3]
-宁愿, Hán Việt là ninh nguyện. Đây là động từ, nghĩa là thà, cam chịu, sẵn lòng. 宁, nìng, nguyện, thà chọn một điều không mong muốn. Thường đi với 也 hoặc 也不 ở vế sau.
+宁愿, Hán Việt là ninh nguyện. Đây là động từ, nghĩa là thà, cam chịu, sẵn lòng. 宁 nguyện, thà chọn một điều không mong muốn. Thường đi với 也 hoặc 也不 ở vế sau.
 
 [voice/cau-14-canh-06.mp3]
 孤单, Hán Việt là cô đơn. Đây là tính từ, nghĩa là cô đơn, lẻ loi. Cảm giác một mình, không có người bên cạnh.
 
 [voice/cau-14-canh-07.mp3]
-Phần ngữ pháp nhé, 哪个, cái nào, người nào. Cấu trúc là 哪个, rồi danh từ. 哪, nǎ, là từ để hỏi nào, thường kết hợp với lượng từ, 哪个, nǎge, người hoặc cái nào, 哪本, nǎ běn, quyển nào. Trong bài hát đây là câu hỏi tu từ, ngụ ý phủ định, chẳng anh hùng nào muốn cô đơn cả. Ví dụ, 你喜欢哪个城市？ Nghĩa là Bạn thích thành phố nào?
+Phần ngữ pháp nhé, 哪个, cái nào, người nào. Cấu trúc là 哪个, rồi danh từ. 哪 là từ để hỏi nào, thường kết hợp với lượng từ, 哪个 người hoặc cái nào, 哪本 quyển nào. Trong bài hát đây là câu hỏi tu từ, ngụ ý phủ định, chẳng anh hùng nào muốn cô đơn cả. Ví dụ, 你喜欢哪个城市？ Nghĩa là Bạn thích thành phố nào?
 
 [voice/cau-14-canh-08.mp3]
-Phần ngữ pháp nhé, 宁愿, thà, cam chịu. Cấu trúc là 宁愿, rồi động từ hoặc tính từ. 宁愿, nìngyuàn, diễn tả sự lựa chọn bất đắc dĩ, thà làm hoặc chịu điều này. Dạng đầy đủ thường là 宁愿 A，也不 B, thà A chứ không B,. Ở câu hát chỉ nêu vế đầu, phần còn lại để người nghe tự hiểu. Ví dụ, 他宁愿走路，也不坐车。 Nghĩa là Anh ấy thà đi bộ chứ không đi xe.
+Phần ngữ pháp nhé, 宁愿, thà, cam chịu. Cấu trúc là 宁愿, rồi động từ hoặc tính từ. 宁愿 diễn tả sự lựa chọn bất đắc dĩ, thà làm hoặc chịu điều này. Dạng đầy đủ thường là 宁愿 A，也不 B, thà A chứ không B,. Ở câu hát chỉ nêu vế đầu, phần còn lại để người nghe tự hiểu. Ví dụ, 他宁愿走路，也不坐车。 Nghĩa là Anh ấy thà đi bộ chứ không đi xe.
 
 [voice/cau-14-canh-09.mp3]
 Hình ảnh và văn hoá. 英雄好汉, anh hùng hảo hán, là hình tượng người đàn ông lý tưởng trong truyện hiệp nghĩa, dũng cảm, trọng nghĩa. Câu hát lật lại hình tượng ấy một cách dí dỏm, đến anh hùng cũng không muốn sống cô đơn, cũng cần có người thương bên cạnh.
@@ -362,10 +362,10 @@ Hình ảnh và văn hoá. 英雄好汉, anh hùng hảo hán, là hình tượn
 Câu 15. 好儿郎浑身是胆. Nghĩa là Trai tốt khắp mình toàn là gan dạ. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-15-canh-02.mp3]
-好儿郎, Hán Việt là hảo nhi lang. Đây là cụm danh từ, nghĩa là trai tốt, chàng trai giỏi giang. 儿郎, érláng, là chàng trai trẻ; 好儿郎 là cách gọi khen ngợi, mang màu sắc văn chương, ca khúc.
+好儿郎, Hán Việt là hảo nhi lang. Đây là cụm danh từ, nghĩa là trai tốt, chàng trai giỏi giang. 儿郎 là chàng trai trẻ; 好儿郎 là cách gọi khen ngợi, mang màu sắc văn chương, ca khúc.
 
 [voice/cau-15-canh-03.mp3]
-浑身, Hán Việt là hồn thân. Đây là danh từ, nghĩa là khắp người, toàn thân. 浑, hún, là toàn bộ; 浑身 thường làm chủ ngữ hoặc trạng ngữ, khắp mình.
+浑身, Hán Việt là hồn thân. Đây là danh từ, nghĩa là khắp người, toàn thân. 浑 là toàn bộ; 浑身 thường làm chủ ngữ hoặc trạng ngữ, khắp mình.
 
 [voice/cau-15-canh-04.mp3]
 是, Hán Việt là thị. Đây là động từ, nghĩa là là. Ở đây không chỉ là là mà còn mang nghĩa nhấn mạnh, khắp người chỗ nào cũng là..
@@ -386,7 +386,7 @@ Hình ảnh và văn hoá. Trong quan niệm truyền thống Trung Hoa, 胆, m�
 Câu 16. 壮志豪情四海远名扬. Nghĩa là Chí lớn hào tình, danh vang khắp bốn biển xa. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-16-canh-02.mp3]
-壮志, Hán Việt là tráng chí. Đây là danh từ, nghĩa là chí lớn, hoài bão lớn. 壮, zhuàng, hùng tráng, mạnh mẽ; 志, zhì, chí hướng.
+壮志, Hán Việt là tráng chí. Đây là danh từ, nghĩa là chí lớn, hoài bão lớn. 壮 hùng tráng, mạnh mẽ; 志 chí hướng.
 
 [voice/cau-16-canh-03.mp3]
 豪情, Hán Việt là hào tình. Đây là danh từ, nghĩa là hào tình, khí thế hào sảng. Tình cảm, khí phách phóng khoáng, mạnh mẽ của người anh hùng.
@@ -398,7 +398,7 @@ Câu 16. 壮志豪情四海远名扬. Nghĩa là Chí lớn hào tình, danh van
 远, Hán Việt là viễn. Đây là tính từ, nghĩa là xa. Ở đây bổ nghĩa cho danh tiếng lan xa; trật tự thơ đảo lên trước 名扬.
 
 [voice/cau-16-canh-06.mp3]
-名扬, Hán Việt là danh dương. Đây là cụm động từ, nghĩa là danh tiếng vang xa, nổi danh. 名, míng, danh tiếng, 扬, yáng, lan truyền, bay lên. Thành ngữ thường gặp là 名扬四海, danh vang bốn biển,.
+名扬, Hán Việt là danh dương. Đây là cụm động từ, nghĩa là danh tiếng vang xa, nổi danh. 名 danh tiếng, 扬 lan truyền, bay lên. Thành ngữ thường gặp là 名扬四海, danh vang bốn biển,.
 
 [voice/cau-16-canh-07.mp3]
 Phần ngữ pháp nhé, Đảo trật tự trong thơ ca. Cấu trúc là 四海远名扬, trật tự thơ,. Trật tự thông thường là 名扬四海, míngyáng sìhǎi, danh vang khắp bốn biển, hoặc 名扬远方. Câu hát đảo thành 四海远名扬 để hợp vần và nhịp điệu, đưa nơi chốn, 四海, và chữ 远 lên trước. Khi học nên nhớ dạng chuẩn 名扬四海 để dùng trong văn nói, văn viết. Ví dụ, 他的名字名扬四海。 Nghĩa là Tên tuổi của ông ấy vang khắp bốn biển, nổi tiếng khắp nơi,.
@@ -413,13 +413,13 @@ Hình ảnh và văn hoá. 四海, tứ hải, bốn biển, xuất phát từ q
 Câu 17. 人生短短几个秋啊. Nghĩa là Đời người ngắn ngủi, được mấy mùa thu đâu. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-17-canh-02.mp3]
-人生, Hán Việt là nhân sinh. Đây là danh từ, nghĩa là đời người, cuộc đời. 人, rén, người, 生, shēng, sống, sinh. Nhân sinh là cả cuộc đời con người.
+人生, Hán Việt là nhân sinh. Đây là danh từ, nghĩa là đời người, cuộc đời. 人 người, 生 sống, sinh. Nhân sinh là cả cuộc đời con người.
 
 [voice/cau-17-canh-03.mp3]
-短短, Hán Việt là đoản đoản. Đây là tính từ láy, nghĩa là ngắn ngủi. Lặp lại 短, duǎn, ngắn, để nhấn mạnh sự ngắn ngủi, cách nói giàu cảm xúc trong thơ ca.
+短短, Hán Việt là đoản đoản. Đây là tính từ láy, nghĩa là ngắn ngủi. Lặp lại 短, ngắn, để nhấn mạnh sự ngắn ngủi, cách nói giàu cảm xúc trong thơ ca.
 
 [voice/cau-17-canh-04.mp3]
-几个, Hán Việt là kỷ cá. Đây là cụm số lượng, nghĩa là mấy, vài. 几, jǐ, hỏi số lượng nhỏ, thường dưới mười; 个, gè, là lượng từ, đọc nhẹ thành ge.
+几个, Hán Việt là kỷ cá. Đây là cụm số lượng, nghĩa là mấy, vài. 几 hỏi số lượng nhỏ, thường dưới mười; 个 là lượng từ, đọc nhẹ thành ge.
 
 [voice/cau-17-canh-05.mp3]
 秋, Hán Việt là thu. Đây là danh từ, nghĩa là mùa thu; năm. Ở đây một mùa thu đại diện cho một năm, vì mỗi năm chỉ có một mùa thu.
@@ -428,7 +428,7 @@ Câu 17. 人生短短几个秋啊. Nghĩa là Đời người ngắn ngủi, đ�
 啊, Hán Việt là a. Đây là trợ từ ngữ khí, nghĩa là a, à, tiếng cảm thán,. Đặt cuối câu để kéo dài cảm xúc, than thở; trong hát thường ngân dài.
 
 [voice/cau-17-canh-07.mp3]
-Phần ngữ pháp nhé, 几个秋, đếm năm tháng bằng mùa thu. Cấu trúc là 几个, rồi danh từ chỉ thời gian. 几, jǐ, dùng để hỏi hoặc nói số lượng ít, 几个, mấy cái, 几天, mấy ngày, 几年, mấy năm,. Trong thơ ca, 秋, mùa thu, được dùng thay cho 年, năm, vì mỗi năm một mùa thu, gợi cảm giác thời gian trôi và sự tàn phai. 几个秋 nghĩa là được mấy năm đâu. Ví dụ, 我们几年没见了？ Nghĩa là Chúng ta mấy năm rồi chưa gặp nhau?
+Phần ngữ pháp nhé, 几个秋, đếm năm tháng bằng mùa thu. Cấu trúc là 几个, rồi danh từ chỉ thời gian. 几 dùng để hỏi hoặc nói số lượng ít, 几个, mấy cái, 几天, mấy ngày, 几年, mấy năm,. Trong thơ ca, 秋 được dùng thay cho 年, năm, vì mỗi năm một mùa thu, gợi cảm giác thời gian trôi và sự tàn phai. 几个秋 nghĩa là được mấy năm đâu. Ví dụ, 我们几年没见了？ Nghĩa là Chúng ta mấy năm rồi chưa gặp nhau?
 
 [voice/cau-17-canh-08.mp3]
 Hình ảnh và văn hoá. Mùa thu trong thơ ca Trung Hoa thường gắn với sự tàn phai, chia ly và cảm thức thời gian ngắn ngủi. Đếm đời người bằng mấy mùa thu là cách nói văn chương, đời người chỉ có vài chục mùa thu, nên phải sống cho trọn, vui cho hết.
@@ -443,13 +443,13 @@ Câu 18. 不醉不罢休. Nghĩa là Không say không thôi. Bây giờ mình h
 不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. 不 vốn đọc bù, thanh 4, nhưng đứng trước âm thanh 4, 醉 zuì, thì biến điệu thành bú, thanh 2,.
 
 [voice/cau-18-canh-03.mp3]
-醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, táozuì, say mê,.
+醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, say mê,.
 
 [voice/cau-18-canh-04.mp3]
-不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, bà, thanh 4, nên cũng biến điệu thành bú.
+不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, thanh 4, nên cũng biến điệu thành bú.
 
 [voice/cau-18-canh-05.mp3]
-罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢, bà, dừng, 休, xiū, nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi.
+罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢 dừng, 休 nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi.
 
 [voice/cau-18-canh-06.mp3]
 Phần ngữ pháp nhé, 不..不.., không.. thì không.. Cấu trúc là 不, rồi tính từ hoặc động từ, rồi 不, rồi tính từ hoặc động từ. Cấu trúc cố định 不, rồi tính từ hoặc động từ, rồi 不, rồi tính từ hoặc động từ diễn tả điều kiện và quyết tâm, chưa đạt A thì chưa B. 不醉不罢休, chưa say thì chưa thôi. Mẫu này còn gặp trong 不见不散, bú jiàn bú sàn, không gặp không về, 不达目的不罢休, chưa đạt mục đích chưa thôi,. Lưu ý 不 biến điệu thành bú khi đứng trước thanh 4. Ví dụ, 明天八点，不见不散。 Nghĩa là Ngày mai tám giờ, không gặp không về nhé.
@@ -464,7 +464,7 @@ Hình ảnh và văn hoá. Rượu trong văn hóa Trung Hoa gắn với tình b
 Câu 19. 东边我的美人哪. Nghĩa là Phía đông, mỹ nhân của ta ơi. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-19-canh-02.mp3]
-东边, Hán Việt là đông biên. Đây là danh từ chỉ phương hướng, nghĩa là phía đông, bên đông. 东, dōng, đông, 边, biān, ở đây đọc nhẹ bian, bên, phía.
+东边, Hán Việt là đông biên. Đây là danh từ chỉ phương hướng, nghĩa là phía đông, bên đông. 东 đông, 边, ở đây đọc nhẹ bian, bên, phía.
 
 [voice/cau-19-canh-03.mp3]
 我, Hán Việt là ngã. Đây là đại từ nhân xưng, nghĩa là tôi, ta. Ngôi thứ nhất; trong bài hát dịch ta cho hợp giọng anh hùng.
@@ -476,10 +476,10 @@ Câu 19. 东边我的美人哪. Nghĩa là Phía đông, mỹ nhân của ta ơi
 美人, Hán Việt là mỹ nhân. Đây là danh từ, nghĩa là mỹ nhân, người đẹp. Người thương của nhân vật trong bài hát.
 
 [voice/cau-19-canh-06.mp3]
-哪, Hán Việt là na. Đây là trợ từ ngữ khí, nghĩa là ơi, a, tiếng gọi, cảm thán,. Ở cuối câu này 哪 đọc nhẹ na, là trợ từ cảm thán giống 啊, không phải 哪, nǎ, nào, để hỏi.
+哪, Hán Việt là na. Đây là trợ từ ngữ khí, nghĩa là ơi, a, tiếng gọi, cảm thán,. Ở cuối câu này 哪 đọc nhẹ na, là trợ từ cảm thán giống 啊, không phải 哪, nào, để hỏi.
 
 [voice/cau-19-canh-07.mp3]
-Phần ngữ pháp nhé, 的, của, sở hữu. Cấu trúc là 我的, rồi danh từ. 的, de, đặt sau đại từ hoặc danh từ để chỉ sở hữu, 我的书, sách của tôi, 我的朋友, bạn của tôi,. Câu hát rút gọn, chỉ gọi tên mỹ nhân của ta ở phía đông, không có động từ, tạo cảm giác gọi vọng. Ví dụ, 这是我的手机。 Nghĩa là Đây là điện thoại của tôi.
+Phần ngữ pháp nhé, 的, của, sở hữu. Cấu trúc là 我的, rồi danh từ. 的 đặt sau đại từ hoặc danh từ để chỉ sở hữu, 我的书, sách của tôi, 我的朋友, bạn của tôi,. Câu hát rút gọn, chỉ gọi tên mỹ nhân của ta ở phía đông, không có động từ, tạo cảm giác gọi vọng. Ví dụ, 这是我的手机。 Nghĩa là Đây là điện thoại của tôi.
 
 [voice/cau-19-canh-08.mp3]
 Hình ảnh và văn hoá. Câu này đối xứng với câu sau 西边黄河流, phía tây sông Hoàng Hà chảy, một bên là mỹ nhân, tình yêu, một bên là sông núi, giang sơn,. Cách đặt đông - tây đối nhau là lối đối xứng quen thuộc trong thơ ca, gợi không gian rộng lớn bao quanh nhân vật.
@@ -491,13 +491,13 @@ Hình ảnh và văn hoá. Câu này đối xứng với câu sau 西边黄河�
 Câu 20. 西边黄河流. Nghĩa là Phía tây, sông Hoàng Hà chảy. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-20-canh-02.mp3]
-西边, Hán Việt là tây biên. Đây là danh từ chỉ phương hướng, nghĩa là phía tây, bên tây. 西, xī, tây, 边, bian, bên, phía. Đối với 东边, phía đông, ở câu trước.
+西边, Hán Việt là tây biên. Đây là danh từ chỉ phương hướng, nghĩa là phía tây, bên tây. 西 tây, 边 bên, phía. Đối với 东边, phía đông, ở câu trước.
 
 [voice/cau-20-canh-03.mp3]
-黄河, Hán Việt là hoàng hà. Đây là danh từ riêng, nghĩa là sông Hoàng Hà. 黄, huáng, vàng, 河, hé, sông. Tên riêng nên viết hoa pinyin, Huáng Hé.
+黄河, Hán Việt là hoàng hà. Đây là danh từ riêng, nghĩa là sông Hoàng Hà. 黄 vàng, 河 sông. Tên riêng nên viết hoa pinyin, Huáng Hé.
 
 [voice/cau-20-canh-04.mp3]
-流, Hán Việt là lưu. Đây là động từ, nghĩa là chảy. Nước chảy; cũng dùng trong 流水, liúshuǐ, dòng nước chảy, 流泪, liúlèi, chảy nước mắt,.
+流, Hán Việt là lưu. Đây là động từ, nghĩa là chảy. Nước chảy; cũng dùng trong 流水, dòng nước chảy, 流泪, chảy nước mắt,.
 
 [voice/cau-20-canh-05.mp3]
 Hình ảnh và văn hoá. 黄河, Hoàng Hà, là con sông lớn ở miền bắc Trung Quốc, được coi là cái nôi của văn minh Trung Hoa, thường gọi là sông mẹ. Đưa Hoàng Hà vào câu hát là đưa cả giang sơn, quê hương vào, đối xứng với mỹ nhân ở phía đông, một bên tình, một bên nước non.
@@ -509,19 +509,19 @@ Hình ảnh và văn hoá. 黄河, Hoàng Hà, là con sông lớn ở miền b�
 Câu 21. 来呀来个酒啊. Nghĩa là Nào, mang rượu ra đây. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-21-canh-02.mp3]
-来呀, Hán Việt là lai nha. Đây là cụm khẩu ngữ, nghĩa là nào, đến đây nào. 来, lái, đến, lại đây; 呀, ya, trợ từ giục giã, rủ rê. 来呀 là tiếng gọi hào hứng, nào nào!
+来呀, Hán Việt là lai nha. Đây là cụm khẩu ngữ, nghĩa là nào, đến đây nào. 来 đến, lại đây; 呀 trợ từ giục giã, rủ rê. 来呀 là tiếng gọi hào hứng, nào nào!
 
 [voice/cau-21-canh-03.mp3]
 来个, Hán Việt là lai cá. Đây là cụm khẩu ngữ, nghĩa là cho một.., mang một.. ra. 来, rồi 个, rồi danh từ là cách nói khẩu ngữ khi gọi món, yêu cầu mang ra, 来个酒 cho một, bầu hoặc chén, rượu.
 
 [voice/cau-21-canh-04.mp3]
-酒, Hán Việt là tửu. Đây là danh từ, nghĩa là rượu. Rượu nói chung; 喝酒, hējiǔ, là uống rượu.
+酒, Hán Việt là tửu. Đây là danh từ, nghĩa là rượu. Rượu nói chung; 喝酒 là uống rượu.
 
 [voice/cau-21-canh-05.mp3]
 啊, Hán Việt là a. Đây là trợ từ ngữ khí, nghĩa là a, nào, tiếng giục, cảm thán,. Cuối câu tăng không khí rộn ràng, trong hát ngân dài.
 
 [voice/cau-21-canh-06.mp3]
-Phần ngữ pháp nhé, 来个.., cho một.., mang ra một.. Cấu trúc là 来个, rồi danh từ. Trong khẩu ngữ, 来, lái, không chỉ là đến mà còn dùng khi gọi món, đặt yêu cầu, 来个.. nghĩa là cho tôi một.. Mẫu này rất đời thường khi đi ăn uống. Ví dụ, 老板，来个炒饭。 Nghĩa là Ông chủ, cho một phần cơm chiên.
+Phần ngữ pháp nhé, 来个.., cho một.., mang ra một.. Cấu trúc là 来个, rồi danh từ. Trong khẩu ngữ, 来 không chỉ là đến mà còn dùng khi gọi món, đặt yêu cầu, 来个.. nghĩa là cho tôi một.. Mẫu này rất đời thường khi đi ăn uống. Ví dụ, 老板，来个炒饭。 Nghĩa là Ông chủ, cho một phần cơm chiên.
 
 [voice/cau-21-canh-07.mp3]
 Hình ảnh và văn hoá. Tiếng gọi rượu 来呀来个酒啊 mang không khí quán rượu, bạn bè tụ họp của giới hào kiệt, gọi rượu to tiếng, uống hết mình. Rượu ở đây là biểu tượng của sự phóng khoáng và tình nghĩa, nối tiếp câu không say không thôi.
@@ -536,13 +536,13 @@ Câu 22. 不醉不罢休. Nghĩa là Không say không thôi. Bây giờ mình h
 不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. 不 vốn đọc bù, thanh 4, nhưng đứng trước âm thanh 4, 醉 zuì, thì biến điệu thành bú, thanh 2,.
 
 [voice/cau-22-canh-03.mp3]
-醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, táozuì, say mê,.
+醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, say mê,.
 
 [voice/cau-22-canh-04.mp3]
-不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, bà, thanh 4, nên cũng biến điệu thành bú.
+不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, thanh 4, nên cũng biến điệu thành bú.
 
 [voice/cau-22-canh-05.mp3]
-罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢, bà, dừng, 休, xiū, nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi.
+罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢 dừng, 休 nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi.
 
 [voice/cau-22-canh-06.mp3]
 Phần ngữ pháp nhé, 不..不.., không.. thì không.. Cấu trúc là 不, rồi tính từ hoặc động từ, rồi 不, rồi tính từ hoặc động từ. Cấu trúc cố định 不, rồi tính từ hoặc động từ, rồi 不, rồi tính từ hoặc động từ diễn tả điều kiện và quyết tâm, chưa đạt A thì chưa B. 不醉不罢休, chưa say thì chưa thôi. Câu này lặp lại nguyên văn câu 18, như điệp khúc nhấn mạnh quyết tâm uống cho thỏa. Lưu ý 不 biến điệu thành bú khi đứng trước thanh 4. Ví dụ, 明天八点，不见不散。 Nghĩa là Ngày mai tám giờ, không gặp không về nhé.
@@ -557,25 +557,25 @@ Hình ảnh và văn hoá. Rượu trong văn hóa Trung Hoa gắn với tình b
 Câu 23. 愁情烦事别放心头. Nghĩa là Sầu tình phiền sự, đừng để trong lòng. Bây giờ mình học từng từ trong câu nhé.
 
 [voice/cau-23-canh-02.mp3]
-愁情, Hán Việt là sầu tình. Đây là danh từ, nghĩa là nỗi sầu, tâm trạng u buồn. 愁, chóu, lo buồn, 情, qíng, tình cảm. 愁情 là nỗi buồn trong lòng.
+愁情, Hán Việt là sầu tình. Đây là danh từ, nghĩa là nỗi sầu, tâm trạng u buồn. 愁 lo buồn, 情 tình cảm. 愁情 là nỗi buồn trong lòng.
 
 [voice/cau-23-canh-03.mp3]
-烦事, Hán Việt là phiền sự. Đây là danh từ, nghĩa là việc phiền não, chuyện bực mình. 烦, fán, phiền, bực; 事, shì, việc, chuyện.
+烦事, Hán Việt là phiền sự. Đây là danh từ, nghĩa là việc phiền não, chuyện bực mình. 烦 phiền, bực; 事 việc, chuyện.
 
 [voice/cau-23-canh-04.mp3]
 别, Hán Việt là biệt. Đây là phó từ, nghĩa là đừng, chớ. 别, rồi động từ là câu khuyên ngăn, cấm đoán nhẹ nhàng, đừng làm việc gì.
 
 [voice/cau-23-canh-05.mp3]
-放, Hán Việt là phóng. Đây là động từ, nghĩa là đặt, để. Ở đây là để, trong lòng; dạng đầy đủ thường là 放在.., đặt ở..,.
+放, Hán Việt là phóng. Đây là động từ, nghĩa là đặt, để. Ở đây là để; dạng đầy đủ thường là 放在.., đặt ở..,.
 
 [voice/cau-23-canh-06.mp3]
-心头, Hán Việt là tâm đầu. Đây là danh từ, nghĩa là trong lòng, đầu tim. 心, xīn, tim, lòng; 头, tóu, đầu. 放心头 là để trong lòng, bận tâm; cách nói thường gặp là 放在心上, để trong lòng, ghi nhớ,.
+心头, Hán Việt là tâm đầu. Đây là danh từ, nghĩa là trong lòng, đầu tim. 心 tim, lòng; 头 đầu. 放心头 là để trong lòng, bận tâm; cách nói thường gặp là 放在心上, để trong lòng, ghi nhớ,.
 
 [voice/cau-23-canh-07.mp3]
-Phần ngữ pháp nhé, 别, đừng, chớ. Cấu trúc là 别, rồi động từ. 别, bié, đứng trước động từ để khuyên ngăn hoặc cấm, 别去, đừng đi, 别担心, đừng lo,. Trong câu hát, 别放心头 là lời khuyên, đừng để nỗi sầu trong lòng. Ví dụ, 别担心，我来帮你。 Nghĩa là Đừng lo, tôi giúp bạn.
+Phần ngữ pháp nhé, 别, đừng, chớ. Cấu trúc là 别, rồi động từ. 别 đứng trước động từ để khuyên ngăn hoặc cấm, 别去, đừng đi, 别担心, đừng lo,. Trong câu hát, 别放心头 là lời khuyên, đừng để nỗi sầu trong lòng. Ví dụ, 别担心，我来帮你。 Nghĩa là Đừng lo, tôi giúp bạn.
 
 [voice/cau-23-canh-08.mp3]
-Phần ngữ pháp nhé, Để trong lòng. Cấu trúc là 放在心上 / 放心头. 放, fàng, là đặt, để; 放在心上, fàng zài xīnshang, nghĩa đen đặt trên tim, nghĩa bóng là để trong lòng, bận tâm, ghi nhớ. Câu hát rút gọn thành 放心头 cho gọn nhịp, 别放心头 đừng bận lòng. Lưu ý phân biệt với 放心, fàngxīn, yên tâm,. Ví dụ, 他把这件事放在心上。 Nghĩa là Anh ấy để chuyện này trong lòng, rất bận tâm,.
+Phần ngữ pháp nhé, Để trong lòng. Cấu trúc là 放在心上 / 放心头. 放 là đặt, để; 放在心上 nghĩa đen đặt trên tim, nghĩa bóng là để trong lòng, bận tâm, ghi nhớ. Câu hát rút gọn thành 放心头 cho gọn nhịp, 别放心头 đừng bận lòng. Lưu ý phân biệt với 放心, fàngxīn, yên tâm,. Ví dụ, 他把这件事放在心上。 Nghĩa là Anh ấy để chuyện này trong lòng, rất bận tâm,.
 
 [voice/cau-23-canh-09.mp3]
 Hình ảnh và văn hoá. Câu kết của đoạn khuyên buông bỏ sầu muộn, đời ngắn, rượu ngon, mỹ nhân bên cạnh thì đừng để phiền não trong lòng. Đây là triết lý sống phóng khoáng thường gặp trong thơ rượu và ca khúc hào sảng Trung Hoa, tận hưởng hiện tại, gác lại lo âu.

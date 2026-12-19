@@ -27,7 +27,7 @@
   "line": 1,
   "scene": 5,
   "voiceFile": "voice/cau-01-canh-05.mp3",
-  "text": "Phần ngữ pháp nhé, Bổ ngữ khả năng phủ định, làm mãi không hết. Cấu trúc là động từ, rồi 不, rồi 尽 hoặc 完. Động từ, rồi 不, rồi 尽, hết, tận, hoặc 完, xong, nghĩa là làm mãi cũng không hết hoặc không xong. Đây là dạng phủ định của bổ ngữ khả năng; dạng khẳng định tương ứng là động từ, rồi 得, rồi 尽 hoặc 完. Ví dụ, 这本书的故事说不尽。 Nghĩa là Câu chuyện trong cuốn sách này kể mãi không hết."
+  "text": "Phần ngữ pháp nhé, Bổ ngữ khả năng phủ định, làm mãi không hết. Cấu trúc là động từ, rồi 不, rồi 尽 hoặc 完. Động từ, rồi 不, rồi 尽, hết, tận, hoặc 完 nghĩa là làm mãi cũng không hết hoặc không xong. Đây là dạng phủ định của bổ ngữ khả năng; dạng khẳng định tương ứng là động từ, rồi 得, rồi 尽 hoặc 完. Ví dụ, 这本书的故事说不尽。 Nghĩa là Câu chuyện trong cuốn sách này kể mãi không hết."
  },
  {
   "line": 1,
@@ -357,7 +357,7 @@
   "line": 8,
   "scene": 3,
   "voiceFile": "voice/cau-08-canh-03.mp3",
-  "text": "一辈子, Hán Việt là nhất bối tử. Đây là danh từ, nghĩa là cả một đời, suốt đời. 辈子 nghĩa là một đời người; 一辈子 nghĩa là cả đời. 一 đọc biến điệu thành yí trước thanh 4, bèi,."
+  "text": "一辈子, Hán Việt là nhất bối tử. Đây là danh từ, nghĩa là cả một đời, suốt đời. 辈子 nghĩa là một đời người; 一辈子 nghĩa là cả đời. 一 đọc biến điệu thành yí trước thanh 4."
  },
  {
   "line": 8,
@@ -645,7 +645,7 @@
   "line": 13,
   "scene": 7,
   "voiceFile": "voice/cau-13-canh-07.mp3",
-  "text": "Phần ngữ pháp nhé, 更, càng, hơn nữa. Cấu trúc là A，更 B. 更, gèng, là phó từ chỉ mức độ tăng thêm, thường đứng trước động từ hoặc tính từ. Trong câu này cấu trúc là 爱江山，更爱美人, yêu cái này, nhưng càng yêu cái kia, tức cái sau được đặt cao hơn. Ví dụ, 我喜欢茶，更喜欢咖啡。 Nghĩa là Tôi thích trà, càng thích cà phê hơn."
+  "text": "Phần ngữ pháp nhé, 更, càng, hơn nữa. Cấu trúc là A，更 B. 更 là phó từ chỉ mức độ tăng thêm, thường đứng trước động từ hoặc tính từ. Trong câu này cấu trúc là 爱江山，更爱美人, yêu cái này, nhưng càng yêu cái kia, tức cái sau được đặt cao hơn. Ví dụ, 我喜欢茶，更喜欢咖啡。 Nghĩa là Tôi thích trà, càng thích cà phê hơn."
  },
  {
   "line": 13,
@@ -669,7 +669,7 @@
   "line": 14,
   "scene": 2,
   "voiceFile": "voice/cau-14-canh-02.mp3",
-  "text": "哪个, Hán Việt là na cá. Đây là đại từ nghi vấn, nghĩa là nào, cái nào, người nào. 哪, nǎ, rồi lượng từ 个, gè, đọc nhẹ thành ge,. Ở đây hỏi tu từ, có ai đâu."
+  "text": "哪个, Hán Việt là na cá. Đây là đại từ nghi vấn, nghĩa là nào, cái nào, người nào. 哪, rồi lượng từ 个, đọc nhẹ thành ge,. Ở đây hỏi tu từ, có ai đâu."
  },
  {
   "line": 14,
@@ -687,7 +687,7 @@
   "line": 14,
   "scene": 5,
   "voiceFile": "voice/cau-14-canh-05.mp3",
-  "text": "宁愿, Hán Việt là ninh nguyện. Đây là động từ, nghĩa là thà, cam chịu, sẵn lòng. 宁, nìng, nguyện, thà chọn một điều không mong muốn. Thường đi với 也 hoặc 也不 ở vế sau."
+  "text": "宁愿, Hán Việt là ninh nguyện. Đây là động từ, nghĩa là thà, cam chịu, sẵn lòng. 宁 nguyện, thà chọn một điều không mong muốn. Thường đi với 也 hoặc 也不 ở vế sau."
  },
  {
   "line": 14,
@@ -699,13 +699,13 @@
   "line": 14,
   "scene": 7,
   "voiceFile": "voice/cau-14-canh-07.mp3",
-  "text": "Phần ngữ pháp nhé, 哪个, cái nào, người nào. Cấu trúc là 哪个, rồi danh từ. 哪, nǎ, là từ để hỏi nào, thường kết hợp với lượng từ, 哪个, nǎge, người hoặc cái nào, 哪本, nǎ běn, quyển nào. Trong bài hát đây là câu hỏi tu từ, ngụ ý phủ định, chẳng anh hùng nào muốn cô đơn cả. Ví dụ, 你喜欢哪个城市？ Nghĩa là Bạn thích thành phố nào?"
+  "text": "Phần ngữ pháp nhé, 哪个, cái nào, người nào. Cấu trúc là 哪个, rồi danh từ. 哪 là từ để hỏi nào, thường kết hợp với lượng từ, 哪个 người hoặc cái nào, 哪本 quyển nào. Trong bài hát đây là câu hỏi tu từ, ngụ ý phủ định, chẳng anh hùng nào muốn cô đơn cả. Ví dụ, 你喜欢哪个城市？ Nghĩa là Bạn thích thành phố nào?"
  },
  {
   "line": 14,
   "scene": 8,
   "voiceFile": "voice/cau-14-canh-08.mp3",
-  "text": "Phần ngữ pháp nhé, 宁愿, thà, cam chịu. Cấu trúc là 宁愿, rồi động từ hoặc tính từ. 宁愿, nìngyuàn, diễn tả sự lựa chọn bất đắc dĩ, thà làm hoặc chịu điều này. Dạng đầy đủ thường là 宁愿 A，也不 B, thà A chứ không B,. Ở câu hát chỉ nêu vế đầu, phần còn lại để người nghe tự hiểu. Ví dụ, 他宁愿走路，也不坐车。 Nghĩa là Anh ấy thà đi bộ chứ không đi xe."
+  "text": "Phần ngữ pháp nhé, 宁愿, thà, cam chịu. Cấu trúc là 宁愿, rồi động từ hoặc tính từ. 宁愿 diễn tả sự lựa chọn bất đắc dĩ, thà làm hoặc chịu điều này. Dạng đầy đủ thường là 宁愿 A，也不 B, thà A chứ không B,. Ở câu hát chỉ nêu vế đầu, phần còn lại để người nghe tự hiểu. Ví dụ, 他宁愿走路，也不坐车。 Nghĩa là Anh ấy thà đi bộ chứ không đi xe."
  },
  {
   "line": 14,
@@ -729,13 +729,13 @@
   "line": 15,
   "scene": 2,
   "voiceFile": "voice/cau-15-canh-02.mp3",
-  "text": "好儿郎, Hán Việt là hảo nhi lang. Đây là cụm danh từ, nghĩa là trai tốt, chàng trai giỏi giang. 儿郎, érláng, là chàng trai trẻ; 好儿郎 là cách gọi khen ngợi, mang màu sắc văn chương, ca khúc."
+  "text": "好儿郎, Hán Việt là hảo nhi lang. Đây là cụm danh từ, nghĩa là trai tốt, chàng trai giỏi giang. 儿郎 là chàng trai trẻ; 好儿郎 là cách gọi khen ngợi, mang màu sắc văn chương, ca khúc."
  },
  {
   "line": 15,
   "scene": 3,
   "voiceFile": "voice/cau-15-canh-03.mp3",
-  "text": "浑身, Hán Việt là hồn thân. Đây là danh từ, nghĩa là khắp người, toàn thân. 浑, hún, là toàn bộ; 浑身 thường làm chủ ngữ hoặc trạng ngữ, khắp mình."
+  "text": "浑身, Hán Việt là hồn thân. Đây là danh từ, nghĩa là khắp người, toàn thân. 浑 là toàn bộ; 浑身 thường làm chủ ngữ hoặc trạng ngữ, khắp mình."
  },
  {
   "line": 15,
@@ -777,7 +777,7 @@
   "line": 16,
   "scene": 2,
   "voiceFile": "voice/cau-16-canh-02.mp3",
-  "text": "壮志, Hán Việt là tráng chí. Đây là danh từ, nghĩa là chí lớn, hoài bão lớn. 壮, zhuàng, hùng tráng, mạnh mẽ; 志, zhì, chí hướng."
+  "text": "壮志, Hán Việt là tráng chí. Đây là danh từ, nghĩa là chí lớn, hoài bão lớn. 壮 hùng tráng, mạnh mẽ; 志 chí hướng."
  },
  {
   "line": 16,
@@ -801,7 +801,7 @@
   "line": 16,
   "scene": 6,
   "voiceFile": "voice/cau-16-canh-06.mp3",
-  "text": "名扬, Hán Việt là danh dương. Đây là cụm động từ, nghĩa là danh tiếng vang xa, nổi danh. 名, míng, danh tiếng, 扬, yáng, lan truyền, bay lên. Thành ngữ thường gặp là 名扬四海, danh vang bốn biển,."
+  "text": "名扬, Hán Việt là danh dương. Đây là cụm động từ, nghĩa là danh tiếng vang xa, nổi danh. 名 danh tiếng, 扬 lan truyền, bay lên. Thành ngữ thường gặp là 名扬四海, danh vang bốn biển,."
  },
  {
   "line": 16,
@@ -831,19 +831,19 @@
   "line": 17,
   "scene": 2,
   "voiceFile": "voice/cau-17-canh-02.mp3",
-  "text": "人生, Hán Việt là nhân sinh. Đây là danh từ, nghĩa là đời người, cuộc đời. 人, rén, người, 生, shēng, sống, sinh. Nhân sinh là cả cuộc đời con người."
+  "text": "人生, Hán Việt là nhân sinh. Đây là danh từ, nghĩa là đời người, cuộc đời. 人 người, 生 sống, sinh. Nhân sinh là cả cuộc đời con người."
  },
  {
   "line": 17,
   "scene": 3,
   "voiceFile": "voice/cau-17-canh-03.mp3",
-  "text": "短短, Hán Việt là đoản đoản. Đây là tính từ láy, nghĩa là ngắn ngủi. Lặp lại 短, duǎn, ngắn, để nhấn mạnh sự ngắn ngủi, cách nói giàu cảm xúc trong thơ ca."
+  "text": "短短, Hán Việt là đoản đoản. Đây là tính từ láy, nghĩa là ngắn ngủi. Lặp lại 短, ngắn, để nhấn mạnh sự ngắn ngủi, cách nói giàu cảm xúc trong thơ ca."
  },
  {
   "line": 17,
   "scene": 4,
   "voiceFile": "voice/cau-17-canh-04.mp3",
-  "text": "几个, Hán Việt là kỷ cá. Đây là cụm số lượng, nghĩa là mấy, vài. 几, jǐ, hỏi số lượng nhỏ, thường dưới mười; 个, gè, là lượng từ, đọc nhẹ thành ge."
+  "text": "几个, Hán Việt là kỷ cá. Đây là cụm số lượng, nghĩa là mấy, vài. 几 hỏi số lượng nhỏ, thường dưới mười; 个 là lượng từ, đọc nhẹ thành ge."
  },
  {
   "line": 17,
@@ -861,7 +861,7 @@
   "line": 17,
   "scene": 7,
   "voiceFile": "voice/cau-17-canh-07.mp3",
-  "text": "Phần ngữ pháp nhé, 几个秋, đếm năm tháng bằng mùa thu. Cấu trúc là 几个, rồi danh từ chỉ thời gian. 几, jǐ, dùng để hỏi hoặc nói số lượng ít, 几个, mấy cái, 几天, mấy ngày, 几年, mấy năm,. Trong thơ ca, 秋, mùa thu, được dùng thay cho 年, năm, vì mỗi năm một mùa thu, gợi cảm giác thời gian trôi và sự tàn phai. 几个秋 nghĩa là được mấy năm đâu. Ví dụ, 我们几年没见了？ Nghĩa là Chúng ta mấy năm rồi chưa gặp nhau?"
+  "text": "Phần ngữ pháp nhé, 几个秋, đếm năm tháng bằng mùa thu. Cấu trúc là 几个, rồi danh từ chỉ thời gian. 几 dùng để hỏi hoặc nói số lượng ít, 几个, mấy cái, 几天, mấy ngày, 几年, mấy năm,. Trong thơ ca, 秋 được dùng thay cho 年, năm, vì mỗi năm một mùa thu, gợi cảm giác thời gian trôi và sự tàn phai. 几个秋 nghĩa là được mấy năm đâu. Ví dụ, 我们几年没见了？ Nghĩa là Chúng ta mấy năm rồi chưa gặp nhau?"
  },
  {
   "line": 17,
@@ -891,19 +891,19 @@
   "line": 18,
   "scene": 3,
   "voiceFile": "voice/cau-18-canh-03.mp3",
-  "text": "醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, táozuì, say mê,."
+  "text": "醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, say mê,."
  },
  {
   "line": 18,
   "scene": 4,
   "voiceFile": "voice/cau-18-canh-04.mp3",
-  "text": "不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, bà, thanh 4, nên cũng biến điệu thành bú."
+  "text": "不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, thanh 4, nên cũng biến điệu thành bú."
  },
  {
   "line": 18,
   "scene": 5,
   "voiceFile": "voice/cau-18-canh-05.mp3",
-  "text": "罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢, bà, dừng, 休, xiū, nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi."
+  "text": "罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢 dừng, 休 nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi."
  },
  {
   "line": 18,
@@ -933,7 +933,7 @@
   "line": 19,
   "scene": 2,
   "voiceFile": "voice/cau-19-canh-02.mp3",
-  "text": "东边, Hán Việt là đông biên. Đây là danh từ chỉ phương hướng, nghĩa là phía đông, bên đông. 东, dōng, đông, 边, biān, ở đây đọc nhẹ bian, bên, phía."
+  "text": "东边, Hán Việt là đông biên. Đây là danh từ chỉ phương hướng, nghĩa là phía đông, bên đông. 东 đông, 边, ở đây đọc nhẹ bian, bên, phía."
  },
  {
   "line": 19,
@@ -957,13 +957,13 @@
   "line": 19,
   "scene": 6,
   "voiceFile": "voice/cau-19-canh-06.mp3",
-  "text": "哪, Hán Việt là na. Đây là trợ từ ngữ khí, nghĩa là ơi, a, tiếng gọi, cảm thán,. Ở cuối câu này 哪 đọc nhẹ na, là trợ từ cảm thán giống 啊, không phải 哪, nǎ, nào, để hỏi."
+  "text": "哪, Hán Việt là na. Đây là trợ từ ngữ khí, nghĩa là ơi, a, tiếng gọi, cảm thán,. Ở cuối câu này 哪 đọc nhẹ na, là trợ từ cảm thán giống 啊, không phải 哪, nào, để hỏi."
  },
  {
   "line": 19,
   "scene": 7,
   "voiceFile": "voice/cau-19-canh-07.mp3",
-  "text": "Phần ngữ pháp nhé, 的, của, sở hữu. Cấu trúc là 我的, rồi danh từ. 的, de, đặt sau đại từ hoặc danh từ để chỉ sở hữu, 我的书, sách của tôi, 我的朋友, bạn của tôi,. Câu hát rút gọn, chỉ gọi tên mỹ nhân của ta ở phía đông, không có động từ, tạo cảm giác gọi vọng. Ví dụ, 这是我的手机。 Nghĩa là Đây là điện thoại của tôi."
+  "text": "Phần ngữ pháp nhé, 的, của, sở hữu. Cấu trúc là 我的, rồi danh từ. 的 đặt sau đại từ hoặc danh từ để chỉ sở hữu, 我的书, sách của tôi, 我的朋友, bạn của tôi,. Câu hát rút gọn, chỉ gọi tên mỹ nhân của ta ở phía đông, không có động từ, tạo cảm giác gọi vọng. Ví dụ, 这是我的手机。 Nghĩa là Đây là điện thoại của tôi."
  },
  {
   "line": 19,
@@ -987,19 +987,19 @@
   "line": 20,
   "scene": 2,
   "voiceFile": "voice/cau-20-canh-02.mp3",
-  "text": "西边, Hán Việt là tây biên. Đây là danh từ chỉ phương hướng, nghĩa là phía tây, bên tây. 西, xī, tây, 边, bian, bên, phía. Đối với 东边, phía đông, ở câu trước."
+  "text": "西边, Hán Việt là tây biên. Đây là danh từ chỉ phương hướng, nghĩa là phía tây, bên tây. 西 tây, 边 bên, phía. Đối với 东边, phía đông, ở câu trước."
  },
  {
   "line": 20,
   "scene": 3,
   "voiceFile": "voice/cau-20-canh-03.mp3",
-  "text": "黄河, Hán Việt là hoàng hà. Đây là danh từ riêng, nghĩa là sông Hoàng Hà. 黄, huáng, vàng, 河, hé, sông. Tên riêng nên viết hoa pinyin, Huáng Hé."
+  "text": "黄河, Hán Việt là hoàng hà. Đây là danh từ riêng, nghĩa là sông Hoàng Hà. 黄 vàng, 河 sông. Tên riêng nên viết hoa pinyin, Huáng Hé."
  },
  {
   "line": 20,
   "scene": 4,
   "voiceFile": "voice/cau-20-canh-04.mp3",
-  "text": "流, Hán Việt là lưu. Đây là động từ, nghĩa là chảy. Nước chảy; cũng dùng trong 流水, liúshuǐ, dòng nước chảy, 流泪, liúlèi, chảy nước mắt,."
+  "text": "流, Hán Việt là lưu. Đây là động từ, nghĩa là chảy. Nước chảy; cũng dùng trong 流水, dòng nước chảy, 流泪, chảy nước mắt,."
  },
  {
   "line": 20,
@@ -1023,7 +1023,7 @@
   "line": 21,
   "scene": 2,
   "voiceFile": "voice/cau-21-canh-02.mp3",
-  "text": "来呀, Hán Việt là lai nha. Đây là cụm khẩu ngữ, nghĩa là nào, đến đây nào. 来, lái, đến, lại đây; 呀, ya, trợ từ giục giã, rủ rê. 来呀 là tiếng gọi hào hứng, nào nào!"
+  "text": "来呀, Hán Việt là lai nha. Đây là cụm khẩu ngữ, nghĩa là nào, đến đây nào. 来 đến, lại đây; 呀 trợ từ giục giã, rủ rê. 来呀 là tiếng gọi hào hứng, nào nào!"
  },
  {
   "line": 21,
@@ -1035,7 +1035,7 @@
   "line": 21,
   "scene": 4,
   "voiceFile": "voice/cau-21-canh-04.mp3",
-  "text": "酒, Hán Việt là tửu. Đây là danh từ, nghĩa là rượu. Rượu nói chung; 喝酒, hējiǔ, là uống rượu."
+  "text": "酒, Hán Việt là tửu. Đây là danh từ, nghĩa là rượu. Rượu nói chung; 喝酒 là uống rượu."
  },
  {
   "line": 21,
@@ -1047,7 +1047,7 @@
   "line": 21,
   "scene": 6,
   "voiceFile": "voice/cau-21-canh-06.mp3",
-  "text": "Phần ngữ pháp nhé, 来个.., cho một.., mang ra một.. Cấu trúc là 来个, rồi danh từ. Trong khẩu ngữ, 来, lái, không chỉ là đến mà còn dùng khi gọi món, đặt yêu cầu, 来个.. nghĩa là cho tôi một.. Mẫu này rất đời thường khi đi ăn uống. Ví dụ, 老板，来个炒饭。 Nghĩa là Ông chủ, cho một phần cơm chiên."
+  "text": "Phần ngữ pháp nhé, 来个.., cho một.., mang ra một.. Cấu trúc là 来个, rồi danh từ. Trong khẩu ngữ, 来 không chỉ là đến mà còn dùng khi gọi món, đặt yêu cầu, 来个.. nghĩa là cho tôi một.. Mẫu này rất đời thường khi đi ăn uống. Ví dụ, 老板，来个炒饭。 Nghĩa là Ông chủ, cho một phần cơm chiên."
  },
  {
   "line": 21,
@@ -1077,19 +1077,19 @@
   "line": 22,
   "scene": 3,
   "voiceFile": "voice/cau-22-canh-03.mp3",
-  "text": "醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, táozuì, say mê,."
+  "text": "醉, Hán Việt là tuý. Đây là tính từ hoặc động từ, nghĩa là say, rượu,. Say rượu; cũng dùng bóng như 陶醉, say mê,."
  },
  {
   "line": 22,
   "scene": 4,
   "voiceFile": "voice/cau-22-canh-04.mp3",
-  "text": "不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, bà, thanh 4, nên cũng biến điệu thành bú."
+  "text": "不, Hán Việt là bất. Đây là phó từ phủ định, nghĩa là không. Đứng trước 罢, thanh 4, nên cũng biến điệu thành bú."
  },
  {
   "line": 22,
   "scene": 5,
   "voiceFile": "voice/cau-22-canh-05.mp3",
-  "text": "罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢, bà, dừng, 休, xiū, nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi."
+  "text": "罢休, Hán Việt là bãi hưu. Đây là động từ, nghĩa là thôi, dừng lại, bỏ cuộc. 罢 dừng, 休 nghỉ. 罢休 thường dùng trong câu phủ định, 不罢休 là không chịu thôi."
  },
  {
   "line": 22,
@@ -1119,13 +1119,13 @@
   "line": 23,
   "scene": 2,
   "voiceFile": "voice/cau-23-canh-02.mp3",
-  "text": "愁情, Hán Việt là sầu tình. Đây là danh từ, nghĩa là nỗi sầu, tâm trạng u buồn. 愁, chóu, lo buồn, 情, qíng, tình cảm. 愁情 là nỗi buồn trong lòng."
+  "text": "愁情, Hán Việt là sầu tình. Đây là danh từ, nghĩa là nỗi sầu, tâm trạng u buồn. 愁 lo buồn, 情 tình cảm. 愁情 là nỗi buồn trong lòng."
  },
  {
   "line": 23,
   "scene": 3,
   "voiceFile": "voice/cau-23-canh-03.mp3",
-  "text": "烦事, Hán Việt là phiền sự. Đây là danh từ, nghĩa là việc phiền não, chuyện bực mình. 烦, fán, phiền, bực; 事, shì, việc, chuyện."
+  "text": "烦事, Hán Việt là phiền sự. Đây là danh từ, nghĩa là việc phiền não, chuyện bực mình. 烦 phiền, bực; 事 việc, chuyện."
  },
  {
   "line": 23,
@@ -1137,25 +1137,25 @@
   "line": 23,
   "scene": 5,
   "voiceFile": "voice/cau-23-canh-05.mp3",
-  "text": "放, Hán Việt là phóng. Đây là động từ, nghĩa là đặt, để. Ở đây là để, trong lòng; dạng đầy đủ thường là 放在.., đặt ở..,."
+  "text": "放, Hán Việt là phóng. Đây là động từ, nghĩa là đặt, để. Ở đây là để; dạng đầy đủ thường là 放在.., đặt ở..,."
  },
  {
   "line": 23,
   "scene": 6,
   "voiceFile": "voice/cau-23-canh-06.mp3",
-  "text": "心头, Hán Việt là tâm đầu. Đây là danh từ, nghĩa là trong lòng, đầu tim. 心, xīn, tim, lòng; 头, tóu, đầu. 放心头 là để trong lòng, bận tâm; cách nói thường gặp là 放在心上, để trong lòng, ghi nhớ,."
+  "text": "心头, Hán Việt là tâm đầu. Đây là danh từ, nghĩa là trong lòng, đầu tim. 心 tim, lòng; 头 đầu. 放心头 là để trong lòng, bận tâm; cách nói thường gặp là 放在心上, để trong lòng, ghi nhớ,."
  },
  {
   "line": 23,
   "scene": 7,
   "voiceFile": "voice/cau-23-canh-07.mp3",
-  "text": "Phần ngữ pháp nhé, 别, đừng, chớ. Cấu trúc là 别, rồi động từ. 别, bié, đứng trước động từ để khuyên ngăn hoặc cấm, 别去, đừng đi, 别担心, đừng lo,. Trong câu hát, 别放心头 là lời khuyên, đừng để nỗi sầu trong lòng. Ví dụ, 别担心，我来帮你。 Nghĩa là Đừng lo, tôi giúp bạn."
+  "text": "Phần ngữ pháp nhé, 别, đừng, chớ. Cấu trúc là 别, rồi động từ. 别 đứng trước động từ để khuyên ngăn hoặc cấm, 别去, đừng đi, 别担心, đừng lo,. Trong câu hát, 别放心头 là lời khuyên, đừng để nỗi sầu trong lòng. Ví dụ, 别担心，我来帮你。 Nghĩa là Đừng lo, tôi giúp bạn."
  },
  {
   "line": 23,
   "scene": 8,
   "voiceFile": "voice/cau-23-canh-08.mp3",
-  "text": "Phần ngữ pháp nhé, Để trong lòng. Cấu trúc là 放在心上 / 放心头. 放, fàng, là đặt, để; 放在心上, fàng zài xīnshang, nghĩa đen đặt trên tim, nghĩa bóng là để trong lòng, bận tâm, ghi nhớ. Câu hát rút gọn thành 放心头 cho gọn nhịp, 别放心头 đừng bận lòng. Lưu ý phân biệt với 放心, fàngxīn, yên tâm,. Ví dụ, 他把这件事放在心上。 Nghĩa là Anh ấy để chuyện này trong lòng, rất bận tâm,."
+  "text": "Phần ngữ pháp nhé, Để trong lòng. Cấu trúc là 放在心上 / 放心头. 放 là đặt, để; 放在心上 nghĩa đen đặt trên tim, nghĩa bóng là để trong lòng, bận tâm, ghi nhớ. Câu hát rút gọn thành 放心头 cho gọn nhịp, 别放心头 đừng bận lòng. Lưu ý phân biệt với 放心, fàngxīn, yên tâm,. Ví dụ, 他把这件事放在心上。 Nghĩa là Anh ấy để chuyện này trong lòng, rất bận tâm,."
  },
  {
   "line": 23,
