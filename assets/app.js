@@ -285,7 +285,7 @@ function buildScenes(l){
   list.forEach((sc,si)=>{
     sc.duration = Math.max(4.5, Math.min(13, sc.narration.length/15));
     const vf = `cau-${String(l.id).padStart(2,"0")}-canh-${String(si+1).padStart(2,"0")}.mp3`;
-    sc.voice = (S.voiceFiles||[]).includes(vf) ? "voice/"+vf+"?v=20261219e" : null;
+    sc.voice = (S.voiceFiles||[]).includes(vf) ? "voice/"+vf+"?v=20261220a" : null;
   });
   return list;
 }
